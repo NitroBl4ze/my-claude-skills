@@ -1,0 +1,3734 @@
+[
+ {
+  "slug": "0105",
+  "file": "0105.mp4",
+  "genre": "raw-clip",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Night school/college event: boys dancing in a crowd under floodlights (horizontal phone footage)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural phone, dark noisy night with blue floodlight cast",
+  "framing": "horizontal",
+  "effects": [
+   "camera shake"
+  ],
+  "transitions": [
+   "hard cut"
+  ],
+  "structure": "Starts mid-dance -> continuous crowd dancing -> music fades out",
+  "signature": "Nearly unedited 2-shot memory clip with music bed and fade-out; documentary of friends having fun."
+ },
+ {
+  "slug": "0215",
+  "file": "0215.mp4",
+  "genre": "meme-comedy",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Top-down locked-off shot of a friend sleeping while 'ghost' copies of friends jump and dance on his bed (clone/transparency effect), St. Joseph's bag in frame",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none (only OCR of printed St. Joseph's bag)",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural indoor, warm beige daylight",
+  "framing": "horizontal",
+  "effects": [
+   "masking/rotoscope",
+   "clone/ghost overlay (semi-transparent layers)",
+   "letterbox squeeze ending"
+  ],
+  "transitions": [
+   "dissolve",
+   "letterbox close to black"
+  ],
+  "structure": "Friend asleep -> translucent friends appear and dance/jump on him -> he wakes, frame squeezes into thin letterbox strip -> black",
+  "signature": "Tripod top-down clone composite (multiple semi-opaque passes of friends) as a prank gag; ends by collapsing the frame into a thin cinematic strip."
+ },
+ {
+  "slug": "0424",
+  "file": "0424.mp4",
+  "genre": "cinematic-montage",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Single locked shot of a rider on a motorcycle driving away down a green tree-tunnel road",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none (OCR only number plate)",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural bright daylight, lush greens, slightly warm",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "none (single take)"
+  ],
+  "structure": "Rider at frame centre -> rides away to vanishing point -> empty tree tunnel, music fade-out",
+  "signature": "Symmetric one-point-perspective 'ride into the distance' aesthetic shot with music; minimal editing, composition does the work."
+ },
+ {
+  "slug": "0522_1",
+  "file": "0522 (1).mp4",
+  "genre": "fan-edit",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Personal 'aura' photo edit of a young man (photos in garden, on a Royal Enfield, close portrait) with sparkle-star intro",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none (OCR caught T-shirt print)",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "boosted green/yellow, glowy with RGB-split fringes, dark vignette in close-ups",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "chromatic aberration",
+   "glow",
+   "mirror/kaleidoscope edges",
+   "overlay stickers/emoji (halftone star particles)",
+   "zoom punch",
+   "blur background"
+  ],
+  "transitions": [
+   "fade from black",
+   "zoom",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Halftone white stars twinkling on black -> stylised photo reveals with RGB split -> bike portrait -> black",
+  "signature": "Star-particle-on-black opener and heavy RGB chromatic split + mirrored edges on still photos: a CapCut-style 'aesthetic' photo edit."
+ },
+ {
+  "slug": "0528",
+  "file": "0528.mp4",
+  "genre": "meme-comedy",
+  "edit_level": 2,
+  "likely_own_work": "unsure",
+  "subject": "Car-meet / night-drive clip compilation captioned 'Life w/o girlfriend>>>'",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions"
+   ],
+   "font_class": "serif (thin, IG 'Classic'-like)",
+   "colour": "white",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "natural phone, mixed day/night, cool skies",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "speed ramp"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "whip/blur"
+  ],
+  "structure": "Caption from frame 1 -> ~0.5s rapid cuts of cars, POV steering, fireworks smoke, convoy -> ends on night convoy",
+  "signature": "Fixed single meme caption across a machine-gun 0.5s cut montage (121 cuts/min); car-culture trend format."
+ },
+ {
+  "slug": "0603",
+  "file": "0603.mp4",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Friend's birthday/childhood gag: present-day photos of a young man with his baby photos pasted over his face",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "warm natural photos, high contrast, deep blacks",
+  "framing": "picture-in-frame with black bars (letterboxed photo on black, ~50% letterbox)",
+  "effects": [
+   "photo cutouts",
+   "old-photo/polaroid frames"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom"
+  ],
+  "structure": "Normal portrait -> each beat a new photo with a tilted baby-photo cutout covering his face -> ends on last pairing",
+  "signature": "Then-vs-now comedic tribute: rotated rectangular baby-photo cutouts slapped over the face, one per ~2.7s beat (5.5 beats/shot)."
+ },
+ {
+  "slug": "0603_1",
+  "file": "0603(1).mp4",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Alternate/longer version of 0603: baby photo cutouts over friend's face, plus a beach shot",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "warm natural photos, high contrast, deep blacks",
+  "framing": "picture-in-frame with black bars (letterboxed photo on black)",
+  "effects": [
+   "photo cutouts",
+   "old-photo/polaroid frames"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom"
+  ],
+  "structure": "Portrait -> baby-face cutout series on the beat -> extra beach-shot ending",
+  "signature": "Same then-vs-now cutout gag as 0603; shows the editor iterates versions (adds a 7th shot)."
+ },
+ {
+  "slug": "0621",
+  "file": "0621.mp4",
+  "genre": "fan-edit",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Self-promo 'aura' velocity edit of the creator (beach, bikes, suit, mirror selfies) with his NSR hexagon logo",
+  "text": {
+   "present": true,
+   "roles": [
+    "handle",
+    "title"
+   ],
+   "font_class": "logo: geometric bold sans monogram 'NSR' in a hexagon",
+   "colour": "white + red (#E0201B-ish) on black",
+   "treatment": "outline (hexagon frame)",
+   "position": "center",
+   "case": "upper",
+   "size": "large"
+  },
+  "colour_look": "warm saturated teal-orange, punchy, deep blacks",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "speed ramp",
+   "overlay stickers/emoji (snow/sparkle particles)",
+   "glow",
+   "comic halftone graphic (red eye)"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Calm beach/bike shots -> comic red eye + NSR logo sting at ~3-6s -> 0.2-0.4s rapid photo/video barrage -> group selfie ending",
+  "signature": "Personal brand sting (red/white NSR hexagon + anime-style halftone eye) splitting a slow intro from a ~120 cuts/min photo barrage."
+ },
+ {
+  "slug": "0806",
+  "file": "0806.mp4",
+  "genre": "other",
+  "edit_level": 0,
+  "likely_own_work": "no",
+  "subject": "2-second Tamil film/music-video clip: man in sunglasses and jacket with mirror reflections (Saregama logo top-right)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "desaturated moody teal, dark smoky",
+  "framing": "letterboxed (2.35:1 scope)",
+  "effects": [],
+  "transitions": [
+   "none"
+  ],
+  "structure": "Single short clip, silent",
+  "signature": "Downloaded reference/source clip (label watermark), not an edit."
+ },
+ {
+  "slug": "0806_1",
+  "file": "0806 (1).mp4",
+  "genre": "meme-comedy",
+  "edit_level": 1,
+  "likely_own_work": "unsure",
+  "subject": "3-second Spider-Man (Iron Spider) film clip with Peter waving at Aunt May, captioned 'Alcohol anyone'",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions"
+   ],
+   "font_class": "plain sans (unclear, brief)",
+   "colour": "white",
+   "treatment": "none",
+   "position": "top",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "dark film grade, teal shadows, red-gold suit",
+  "framing": "horizontal (letterboxed film)",
+  "effects": [],
+  "transitions": [
+   "none"
+  ],
+  "structure": "Single meme clip with caption at start",
+  "signature": "Movie-clip reaction meme stub; likely a source clip for a larger edit."
+ },
+ {
+  "slug": "0824_3",
+  "file": "0824 (3).mp4",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "2.8s stutter fragment of a college event: guests at entrance, dark stage band, chief guest group, stage lounge",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural, some frames dimmed/underexposed purple stage light",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "freeze frame / stutter",
+   "exposure dip"
+  ],
+  "transitions": [
+   "hard cut",
+   "fade dip"
+  ],
+  "structure": "Rapid stutter through 4 event moments in under 3s, silent",
+  "signature": "Frame-stutter photo-flicker hook segment (detector counted 30 'cuts'); likely an export fragment of an event recap intro."
+ },
+ {
+  "slug": "0827",
+  "file": "0827.mov",
+  "genre": "raw-clip",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Car-follow shot: two friends on a KTM Duke riding toward camera on a city road",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none (OCR plate)",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural bright daylight, cool blue sky",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "none (single take)"
+  ],
+  "structure": "Single tracking take from a car bonnet, music bed",
+  "signature": "Bonnet-mounted chase POV of a bike; raw b-roll with music."
+ },
+ {
+  "slug": "0911_1",
+  "file": "0911 (1).mp4",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "College cultural stage: two women in Kerala kasavu sarees dancing (Onam), DSLR telephoto",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "very saturated warm magenta/red, rose stage wash (sat 167, warm +82)",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "camera shake",
+   "zoom punch"
+  ],
+  "transitions": [
+   "hard cut"
+  ],
+  "structure": "Dancers pose -> ~0.8s cuts through dance moves -> ends mid-move",
+  "signature": "Tight telephoto stage coverage chopped to ~55 cuts/min; pushed saturated rose-red stage colour."
+ },
+ {
+  "slug": "0924",
+  "file": "0924.mov",
+  "genre": "raw-clip",
+  "edit_level": 0,
+  "likely_own_work": "unsure",
+  "subject": "Old 4:3 camcorder footage of women lighting clay lamps at a temple (family footage)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "cold blue camcorder cast, blown highlights",
+  "framing": "picture-in-frame with black bars (4:3 pillarbox)",
+  "effects": [],
+  "transitions": [
+   "none (single take)"
+  ],
+  "structure": "Continuous 2.5-minute handheld take",
+  "signature": "Archival home video, unedited."
+ },
+ {
+  "slug": "0e7e73e25b8ce94447dbd2fc2b6e1073",
+  "file": "0e7e73e25b8ce94447dbd2fc2b6e1073.mp4",
+  "genre": "meme-comedy",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Breakup meme: 'How's your life going without her?' 'Good!' then flashback of the couple and 'Good?'",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions"
+   ],
+   "font_class": "geometric bold sans (Proxima Nova / Montserrat-like)",
+   "colour": "black",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "bright overcast white -> yellow/sepia tinted flashback",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "blur background (zoom blur)",
+   "colour tint shift (sepia flashback)"
+  ],
+  "transitions": [
+   "whip/blur",
+   "dissolve",
+   "fade to black"
+  ],
+  "structure": "Question caption on confident portrait -> 'Good!' -> zoom-blur into ghosted memory dissolve, yellow tint -> 'Good?' -> fade to black",
+  "signature": "Trend-format text meme with black geometric sans on bright sky; mood flip via zoom-blur and warm yellow nostalgic double exposure."
+ },
+ {
+  "slug": "1001",
+  "file": "1001.mp4",
+  "genre": "raw-clip",
+  "edit_level": 0,
+  "likely_own_work": "yes",
+  "subject": "84s selfie video of friends in a van on a trip (silent)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none (OCR U.S. Polo logo)",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural phone daylight",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "none"
+  ],
+  "structure": "Continuous selfie take",
+  "signature": "Raw trip footage (source material)."
+ },
+ {
+  "slug": "1002",
+  "file": "1002.mov",
+  "genre": "raw-clip",
+  "edit_level": 0,
+  "likely_own_work": "yes",
+  "subject": "4-minute selfie video of friends eating at a restaurant (low-res 480p)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural phone, warm indoor tungsten",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "none"
+  ],
+  "structure": "Continuous selfie take",
+  "signature": "Raw hangout footage."
+ },
+ {
+  "slug": "1003",
+  "file": "1003.mp4",
+  "genre": "other",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Product promo for a gift/hamper shop: decorated gift box with jars on artificial grass (4K)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "warm saturated, golden; one B&W beat",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "film burn",
+   "light leak",
+   "zoom punch",
+   "B&W flash frame",
+   "speed ramp"
+  ],
+  "transitions": [
+   "film burn",
+   "whip/blur",
+   "zoom",
+   "flash",
+   "fade to black"
+  ],
+  "structure": "Black -> orange/yellow film-burn burst intro -> product angles with zoom/blur transitions, one B&W beat -> wide hero -> fade out",
+  "signature": "Opens with a yellow-orange scratched film-burn overlay; quick blur/zoom transitions on product details; 2160x3840 export."
+ },
+ {
+  "slug": "1006",
+  "file": "1006.mp4",
+  "genre": "other",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Shop walkthrough promo for 'Royal Baking Mart' (baking tools, gift boxes) Chennai, 4K",
+  "text": {
+   "present": true,
+   "roles": [
+    "title"
+   ],
+   "font_class": "bold sans (brief 'YOUR...' title, unclear)",
+   "colour": "white",
+   "treatment": "none",
+   "position": "center",
+   "case": "upper",
+   "size": "medium"
+  },
+  "colour_look": "natural bright retail, clean whites",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "speed ramp"
+  ],
+  "transitions": [
+   "fade from black",
+   "whip/blur",
+   "zoom",
+   "flash"
+  ],
+  "structure": "Fade in on shop -> product shelves, owner, signage -> storefront exterior -> boxes -> owner close",
+  "signature": "Local-business promo walk-through with blur/zoom transitions and signage close-ups; delivered at 4K."
+ },
+ {
+  "slug": "1016",
+  "file": "1016.mov",
+  "genre": "raw-clip",
+  "edit_level": 0,
+  "likely_own_work": "yes",
+  "subject": "Selfie video of a young man and woman at the beach (rotated 90 degrees)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural, overcast cool",
+  "framing": "full-bleed vertical (content rotated sideways)",
+  "effects": [],
+  "transitions": [
+   "hard cut"
+  ],
+  "structure": "Continuous selfie",
+  "signature": "Raw source clip."
+ },
+ {
+  "slug": "1028",
+  "file": "1028.mov",
+  "genre": "birthday-tribute",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Couple dedication (anniversary) edit set to a Tamil song: lyric words paired with Mani Ratnam movie-poster stickers (Mouna Raagam, Iruvar, OK Kanmani, Roja, Anjali, Uyire)",
+  "text": {
+   "present": true,
+   "roles": [
+    "lyrics"
+   ],
+   "font_class": "retro script with stacked shadow (Cooper Black italic / 'Groovy' 70s display)",
+   "colour": "cream fill with stacked orange, magenta and blue offset shadows",
+   "treatment": "shadow",
+   "position": "top",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "warm golden-hour orange, faded; flicker-dim night beats",
+  "framing": "full-bleed vertical, some picture-in-frame clips on black",
+  "effects": [
+   "photo cutouts",
+   "overlay stickers/emoji",
+   "light leak",
+   "vignette",
+   "exposure flicker",
+   "blur background"
+  ],
+  "transitions": [
+   "hard cut",
+   "flash",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Dark hand-on-handlebar opener -> lyric word + poster sticker per line over couple clips -> OK Kanmani poster flicker sequence at silhouette handhold -> 'Geethanjali Neeya..' on black",
+  "signature": "Lyric words typed in retro stacked-shadow script with classic Tamil movie posters popping in as stickers; golden-hour silhouette climax with flicker."
+ },
+ {
+  "slug": "1028_1",
+  "file": "1028(1).mov",
+  "genre": "birthday-tribute",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Version 2 of the couple lyric/poster dedication (adds hand-holding car shot, Roja and Anjali posters, mall mirror selfie)",
+  "text": {
+   "present": true,
+   "roles": [
+    "lyrics"
+   ],
+   "font_class": "retro script with stacked shadow (Cooper Black italic-like)",
+   "colour": "cream fill with orange/magenta/blue stacked shadow",
+   "treatment": "shadow",
+   "position": "top",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "warm golden-hour orange, faded; dim flicker",
+  "framing": "full-bleed vertical, some picture-in-frame clips on black",
+  "effects": [
+   "photo cutouts",
+   "overlay stickers/emoji",
+   "vignette",
+   "exposure flicker",
+   "blur background"
+  ],
+  "transitions": [
+   "hard cut",
+   "flash",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Same as 1028 with re-ordered clips and Anjali poster ending before 'Geethanjali Neeya..' on black",
+  "signature": "Iterated revision of the retro-lyric + film-poster sticker concept."
+ },
+ {
+  "slug": "1028_2",
+  "file": "1028(2).mov",
+  "genre": "birthday-tribute",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Version 3 of the couple dedication: adds railway selfie 'Ooh naalum Ooh sollu..', ends with '1st Anniversary' card",
+  "text": {
+   "present": true,
+   "roles": [
+    "lyrics",
+    "end-card"
+   ],
+   "font_class": "retro script with stacked shadow; end card in thin serif",
+   "colour": "cream with orange/magenta/blue stacked shadow; end card dark navy serif on black",
+   "treatment": "shadow",
+   "position": "top",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "warm golden-hour, faded; cool overcast sky on final shots",
+  "framing": "full-bleed vertical, some picture-in-frame clips on black",
+  "effects": [
+   "photo cutouts",
+   "overlay stickers/emoji",
+   "vignette",
+   "exposure flicker",
+   "blur background"
+  ],
+  "transitions": [
+   "hard cut",
+   "flash",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Lyric/poster sequence -> silhouette handhold flicker -> 'Geethanjali Neeya..' over couple sitting on grass -> faint '1st Anniversary' fade-in on black",
+  "signature": "Adds a quiet serif '1st Anniversary' end card fading up from black, closing the dedication."
+ },
+ {
+  "slug": "1028_3",
+  "file": "1028(3).mov",
+  "genre": "birthday-tribute",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Final version of the couple anniversary lyric edit (near-identical to 1028_2, end card '1st Anniversary' with small heart/emoji)",
+  "text": {
+   "present": true,
+   "roles": [
+    "lyrics",
+    "end-card"
+   ],
+   "font_class": "retro script with stacked shadow; end card thin serif",
+   "colour": "cream with orange/magenta/blue stacked shadow; navy serif end card",
+   "treatment": "shadow",
+   "position": "top",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "warm golden-hour, faded; cool overcast sky on final shots",
+  "framing": "full-bleed vertical, some picture-in-frame clips on black",
+  "effects": [
+   "photo cutouts",
+   "overlay stickers/emoji",
+   "vignette",
+   "exposure flicker",
+   "blur background"
+  ],
+  "transitions": [
+   "hard cut",
+   "flash",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Same as 1028_2 -> '1st Anniversary' end card",
+  "signature": "Fourth revision: shows the editor polishes client/friend dedications through multiple exports."
+ },
+ {
+  "slug": "1031",
+  "file": "1031.mov",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Hatchback drifting on red-dirt ground on campus, then driver stepping out with a pose (480p export of Car_drift)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none (OCR plate)",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural, saturated orange dirt vs green trees",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "speed ramp",
+   "slow motion"
+  ],
+  "transitions": [
+   "fade from black",
+   "hard cut",
+   "fade to black"
+  ],
+  "structure": "Fade in on dark car -> 3 drift angles with dust -> black beat -> driver exits car posing -> fade to black",
+  "signature": "Short car-hype reel: dust drift beats, black pause, then 'hero' exit shot."
+ },
+ {
+  "slug": "1122",
+  "file": "1122.mov",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Travel/vibe montage: sea sunset, waterfall, bike tree road, car steering, highway, train at sunset, waves, rain street, station",
+  "text": {
+   "present": true,
+   "roles": [
+    "title"
+   ],
+   "font_class": "geometric sans (Montserrat medium) - leftover CapCut 'Default text' placeholder",
+   "colour": "white",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "natural phone, slightly muted, soft sunsets",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Sunset sea opener -> ~2.8s shots of nature/road/train/rain -> fade to black",
+  "signature": "Calm 6-beats-per-shot travel diary cut from phone clips; CapCut template origin betrayed by unedited 'Default text'."
+ },
+ {
+  "slug": "1122_1",
+  "file": "1122(1).mp4",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Duplicate export of 1122 travel/vibe montage",
+  "text": {
+   "present": true,
+   "roles": [
+    "title"
+   ],
+   "font_class": "geometric sans (Montserrat medium) - leftover 'Default text'",
+   "colour": "white",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "natural phone, slightly muted, soft sunsets",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Same as 1122",
+  "signature": "Identical to 1122 (mp4 re-export)."
+ },
+ {
+  "slug": "1201",
+  "file": "1201.mp4",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Night-and-day travel mood montage: rainy windshield, wet side mirror, roadside tea stall, headlight highway, hill view, station, puppies, sunset road",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "moody low-key night with sodium yellow and teal, then natural blue day",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "hard cut",
+   "zoom"
+  ],
+  "structure": "Rain-at-night POV opener -> road/tea/landscape beats ~2.6s -> sunset road closer",
+  "signature": "Beat-synced (57% cuts on beat vs 30% chance) 'aesthetic diary' of rain, roads and chai; lets ambience carry mood."
+ },
+ {
+  "slug": "1204_1",
+  "file": "1204_1.mp4",
+  "genre": "raw-clip",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Colour-grade test 1: Toyota Hyryder and Hyundai Creta rolling on a wet road under overcast sky",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none (OCR number plates)",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "desaturated moody, dark crushed grey, low-key",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "none (single take)"
+  ],
+  "structure": "Single car-roll shot",
+  "signature": "Dark desaturated 'moody car' grade variant."
+ },
+ {
+  "slug": "1204_2",
+  "file": "1204_2.mp4",
+  "genre": "raw-clip",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Colour-grade test 2: same Hyryder/Creta rolling shot",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "teal-green matte, faded blacks, muted",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "none (single take)"
+  ],
+  "structure": "Single car-roll shot",
+  "signature": "Green-teal matte film-look grade variant."
+ },
+ {
+  "slug": "1204_3",
+  "file": "1204_3.mp4",
+  "genre": "raw-clip",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Colour-grade test 3: same Hyryder/Creta rolling shot",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "clean cool natural, slight cyan sky",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "none (single take)"
+  ],
+  "structure": "Single car-roll shot",
+  "signature": "Neutral-cool clean grade variant."
+ },
+ {
+  "slug": "1204_4",
+  "file": "1204_4.mp4",
+  "genre": "raw-clip",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Colour-grade test 4: same Hyryder/Creta rolling shot",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "bright high-key, lavender-white sky, punchy contrast",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "none (single take)"
+  ],
+  "structure": "Single car-roll shot",
+  "signature": "High-key bright cool grade variant."
+ },
+ {
+  "slug": "1204_5",
+  "file": "1204_5.mp4",
+  "genre": "raw-clip",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Colour-grade test 5: same Hyryder/Creta rolling shot",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "neutral-cool, crisp blacks, moderate saturation",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "none (single take)"
+  ],
+  "structure": "Single car-roll shot",
+  "signature": "Crisp neutral-cool grade variant."
+ },
+ {
+  "slug": "1204_6",
+  "file": "1204_6.mp4",
+  "genre": "raw-clip",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Colour-grade test 6: same Hyryder/Creta rolling shot",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "cool blue punchy, saturated greens, deep blacks",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "none (single take)"
+  ],
+  "structure": "Single car-roll shot",
+  "signature": "Cool blue saturated grade variant; the six 1204 files are an A/B grade study of one shot."
+ },
+ {
+  "slug": "1207",
+  "file": "1207.mp4",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "unsure",
+  "subject": "Everyday aesthetic montage (pigeons on beach, car dashboard at night, dog on ground, train arriving, pink tabebuia tree, moon over sea) ending with 'Follow @her.aura_daily'",
+  "text": {
+   "present": true,
+   "roles": [
+    "handle",
+    "end-card"
+   ],
+   "font_class": "geometric medium sans (Montserrat-like)",
+   "colour": "amber orange (#FFA31A-ish)",
+   "treatment": "glow",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "natural soft daylight + very dark low-key night shots",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "glow"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Daylight beach pigeons -> night dash -> dog/train/flowers -> moonlit sea -> glowing amber 'Follow @handle' end card fading out",
+  "signature": "Quiet 'aura daily' vibe page format with an amber glowing follow-CTA end card (handle differs from the creator's own)."
+ },
+ {
+  "slug": "2EF5EF99-56EF-4495-93FB-9AA9FAEDEFAF",
+  "file": "2EF5EF99-56EF-4495-93FB-9AA9FAEDEFAF.MP4",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "'POV: You are in my Hometown' tour: campus road, basketball court, community hall, buildings, ground, tower (60fps)",
+  "text": {
+   "present": true,
+   "roles": [
+    "title"
+   ],
+   "font_class": "'POV:' condensed bold sans + script (Pacifico / Dancing Script-like)",
+   "colour": "'POV:' red (#E53935-ish), rest white",
+   "treatment": "shadow",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "natural, saturated blue sky, slightly cool",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "camera shake",
+   "zoom punch",
+   "speed ramp"
+  ],
+  "transitions": [
+   "whip/blur",
+   "zoom",
+   "hard cut"
+  ],
+  "structure": "POV title over first two shots -> ~1.4s handheld tour shots of town landmarks -> last building",
+  "signature": "Red 'POV:' + white script title trend format over shaky handheld whip-transition tour."
+ },
+ {
+  "slug": "A_night_to_Remember.mp4",
+  "file": "A night to Remember.mp4.mp4",
+  "genre": "event-recap",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "College night event recap (St. Joseph's): students eating, chatting, groups in churidars, food stalls at night",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none (OCR caught signboards only)",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "warm amber/orange night, light-leak washed",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "film burn",
+   "light leak",
+   "white flash",
+   "glow"
+  ],
+  "transitions": [
+   "film burn",
+   "flash",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Crowd wide -> yellow film-burn hit -> candid group shots with orange leak washes -> white flare flash -> quiet late-night shots -> food counter close",
+  "signature": "Signature yellow-orange scratched film-burn + amber light-leak washes over candid event footage."
+ },
+ {
+  "slug": "A_Random_Edit",
+  "file": "A Random Edit.mp4",
+  "genre": "fan-edit",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "'A Random Edit': horizontal style edit of the creator and friends in black blazers around campus, ending with aditya.nsr handle",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "handle",
+    "end-card"
+   ],
+   "font_class": "title: letter-spaced serif; handle: blackletter/decorative serif",
+   "colour": "title pink-white with pink neon glow; handle electric blue (#2A2AFF) glow on black",
+   "treatment": "glow",
+   "position": "top",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "natural, soft low-contrast daylight, lifted blacks",
+  "framing": "horizontal",
+  "effects": [
+   "white flash",
+   "glow",
+   "camera shake",
+   "speed ramp",
+   "zoom punch",
+   "blur background (motion blur)"
+  ],
+  "transitions": [
+   "flash",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "Pink neon title over blazer walk -> white flash -> fast whip cuts of poses -> blue glow handle on black mid-way -> more poses -> handle end card",
+  "signature": "Neon-glow typography (pink title, blue handle) + 15 white flashes and whip blurs; 'aditya.nsr' brand end card."
+ },
+ {
+  "slug": "aditya.nsr_SpideyEdit_1",
+  "file": "@aditya.nsr_SpideyEdit (1).mp4",
+  "genre": "fan-edit",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Spider-Man fan edit: Spider-Verse-style HUD map intro ('New sighting location found'), AI image of the creator in an Iron-Spider suit, MCU fight clips",
+  "text": {
+   "present": true,
+   "roles": [
+    "labels",
+    "handle",
+    "end-card"
+   ],
+   "font_class": "HUD: rounded pixel/UI sans; handle: bold serif",
+   "colour": "HUD cyan/orange/green UI; handle magenta (#E020E0) neon glow on black",
+   "treatment": "glow",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "high-saturation red/blue, white bloom flashes, cool cyan base",
+  "framing": "letterboxed (16:9 inside 1:1 square)",
+  "effects": [
+   "glow",
+   "white flash",
+   "speed ramp",
+   "zoom punch",
+   "motion blur",
+   "AI composite of self"
+  ],
+  "transitions": [
+   "flash",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "Animated Spider HUD map (location found) -> creator-as-Spider-Man reveal -> fast flashy MCU fight cuts on beat -> magenta neon handle end card",
+  "signature": "Inserts himself into the fandom (AI suit portrait) and signs off with the neon-glow aditya.nsr card; beat-synced flashes (42% on beat vs 23% chance)."
+ },
+ {
+  "slug": "BAHK4337",
+  "file": "BAHK4337.MP4",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Love/birthday dedication photo slideshow for a young woman (sister/friend): family selfies, red gown, saree portraits",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "quote"
+   ],
+   "font_class": "rounded bold sans (Fredoka / Baloo-like)",
+   "colour": "mint green (#7FE0B0-ish)",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "natural phone photos; one colour-splash frame (red dress on B&W)",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "colour splash (selective colour)",
+   "zoom punch",
+   "typed-text gag ('000000...' infinity)"
+  ],
+  "transitions": [
+   "fade from black",
+   "hard cut",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "'I love you for infinity!' fades in on black over photo -> string of 0s scrolls -> photo slideshow hard-cut on beat -> selfie ending",
+  "signature": "Very tight beat sync (83% cuts on beat vs 34% chance); mint rounded-sans dedication line and a selective-colour red-dress frame."
+ },
+ {
+  "slug": "Car_drift",
+  "file": "Car drift.mp4",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Hatchback drifting on red-dirt ground, driver exits posing (1080p master of 1031)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none (OCR plate)",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural, saturated orange dirt vs green trees",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "speed ramp",
+   "slow motion"
+  ],
+  "transitions": [
+   "fade from black",
+   "hard cut",
+   "fade to black"
+  ],
+  "structure": "Fade in -> drift angles -> black beat -> hero exit -> fade out",
+  "signature": "Same edit as 1031 at full resolution."
+ },
+ {
+  "slug": "Carguy_Exploring",
+  "file": "Carguy_Exploring.mp4",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Car-interior POV montage (Hyundai) captioned 'Car Guys don't Flex / Because they're busy in exploring World!'",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions",
+    "quote"
+   ],
+   "font_class": "geometric semibold sans (Montserrat-like)",
+   "colour": "white",
+   "treatment": "outline",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "crushed contrast, dark desaturated moody (bright 42), cool shadows",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "camera shake",
+   "zoom punch",
+   "blur background (zoom blur)",
+   "speed ramp"
+  ],
+  "transitions": [
+   "fade from black",
+   "zoom",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Dark dashboard + statement caption -> black beat -> punchline caption over fast POV driving cuts -> caption fades -> last shot",
+  "signature": "Two-line statement-and-punchline caption centred in white outlined sans over very dark, crushed car-interior footage."
+ },
+ {
+  "slug": "r07qxo_-_R_Download",
+  "file": "@r07qxo  - R⤓Download.MP4",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "unsure",
+  "subject": "St. Joseph's OMR media-club teaser: campus, faculty, food, statues, photographer with camera; ends 'Vlog Coming SOON....'",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "handle",
+    "end-card"
+   ],
+   "font_class": "opener thin geometric sans (Montserrat Light); end card bold serif (Playfair/Didot-like)",
+   "colour": "white; faint white '#stjosephsomr' watermark",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "natural, slightly warm, soft",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "speed ramp",
+   "B&W frame",
+   "watermark hashtag"
+  ],
+  "transitions": [
+   "fade from black",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "'EDA MONE..' (Tamil slang hook) on black -> ~1s campus/people cuts with #stjosephsomr watermark -> 'Vlog Coming SOON....' serif on black",
+  "signature": "Tanglish text hook on black + elegant serif CTA card; college-account watermark; downloaded via R Download from @r07qxo."
+ },
+ {
+  "slug": "r07qxo_-_R_Download_1",
+  "file": "@r07qxo  - R⤓Download(1).MP4",
+  "genre": "event-recap",
+  "edit_level": 3,
+  "likely_own_work": "unsure",
+  "subject": "First Year Orientation Day 2 recap: anchors in pink suits, stage dances under purple/pink lights, ends with St. Joseph's '31 Years of Excellence' logo",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "dates",
+    "end-card"
+   ],
+   "font_class": "serif (Times/Didot-like) inside thin rectangular frame",
+   "colour": "black text, black frame line",
+   "treatment": "box (outline frame)",
+   "position": "center",
+   "case": "upper",
+   "size": "large"
+  },
+  "colour_look": "neon magenta/purple stage, very saturated (sat 173), warm leaks",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "film burn",
+   "light leak",
+   "glow",
+   "speed ramp"
+  ],
+  "transitions": [
+   "film burn",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Black -> 'FIRST YEAR ORIENTATION #DAY2' boxed serif title over stage dance -> yellow film-burn -> anchor interviews -> dance highlights with film-burn hits -> logo end card",
+  "signature": "Boxed serif title card + yellow scratched film-burn transitions (same overlay as 1003 and A night to Remember); institutional logo outro."
+ },
+ {
+  "slug": "r07qxo_-_R_Download_2",
+  "file": "@r07qxo  - R⤓Download(2).MP4",
+  "genre": "motion-title",
+  "edit_level": 3,
+  "likely_own_work": "unsure",
+  "subject": "St. Joseph's College of Engineering E-Cell promo: rotate-phone prompt, 'Presents', Elon Musk quote, code screen, labs, workshops, robot head, collage wall, E-CELL logo",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "quote",
+    "labels",
+    "end-card"
+   ],
+   "font_class": "serif (Times-like) title; sans for quote/labels",
+   "colour": "white on black",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "large"
+  },
+  "colour_look": "warm muted lab footage, crushed blacks, dim dips",
+  "framing": "horizontal rotated sideways inside vertical (viewer told to rotate phone); collage ending",
+  "effects": [
+   "collage",
+   "speed ramp",
+   "zoom punch",
+   "blur background",
+   "exposure dip"
+  ],
+  "transitions": [
+   "fade from black",
+   "whip/blur",
+   "zoom",
+   "flash",
+   "fade to black"
+  ],
+  "structure": "'PLEASE ROTATE YOUR PHONE' -> college name 'Presents' -> Elon Musk quote -> code/lab/workshop b-roll -> mosaic grid of all clips -> E-CELL logo",
+  "signature": "Landscape promo delivered sideways in a vertical file with a rotate-phone prompt; quote-led intro and mosaic-wall finale."
+ },
+ {
+  "slug": "1207_2",
+  "file": "1207_2.mp4",
+  "genre": "talking-reel",
+  "edit_level": 2,
+  "likely_own_work": "unsure",
+  "subject": "Captioned version of batch1 '1207' aura montage: pigeons on beach, night car dash, dog, train platform, pink tabebuia, moon over sea, with an English monologue about someone who 'constantly checks on how we are doing'",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions",
+    "quote",
+    "handle",
+    "end-card"
+   ],
+   "font_class": "rounded geometric bold sans (Montserrat Bold-like); end card same family",
+   "colour": "white with one keyword per line highlighted cyan/teal (#3FD0C9-ish); end card amber orange (#FFA31A-ish)",
+   "treatment": "box",
+   "position": "center",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "natural soft daylight alternating with very dark low-key night shots",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "glow"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Question caption from frame 1 -> phrase-by-phrase captions over 2-4s calm shots -> moonlit sea -> amber 'Follow @her.aura_daily' end card fading out",
+  "signature": "Slow ~22 cuts/min quote reel: two-line word-group captions on a dim box with one cyan keyword per line; end CTA for a third-party 'aura' page, not the creator's handle."
+ },
+ {
+  "slug": "43646d1bdad3c672a83bf17ab16b568b",
+  "file": "43646d1bdad3c672a83bf17ab16b568b.MP4",
+  "genre": "other",
+  "edit_level": 3,
+  "likely_own_work": "no",
+  "subject": "Black Myth: Wukong game-cinematic fan edit (rotated sideways) watermarked @ZETXU.EDITX",
+  "text": {
+   "present": true,
+   "roles": [
+    "handle",
+    "end-card",
+    "title"
+   ],
+   "font_class": "watermark: small condensed sans; end card: distressed brush/graffiti display; 'WUKONG' thin letter-spaced sans",
+   "colour": "watermark white; end card red with red glow",
+   "treatment": "glow",
+   "position": "center",
+   "case": "upper",
+   "size": "small"
+  },
+  "colour_look": "cool cyan/azure misty highlights, desaturated, high key",
+  "framing": "horizontal footage rotated 90 degrees in vertical frame",
+  "effects": [
+   "white flash",
+   "camera shake",
+   "glow"
+  ],
+  "transitions": [
+   "flash",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "Close armour detail -> monkey king portrait -> wide cliff/moon shots -> red graffiti handle on black",
+  "signature": "Downloaded game edit from another creator (watermark on every frame, red brush-logo outro); reference only."
+ },
+ {
+  "slug": "COKL6277",
+  "file": "COKL6277.MP4",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Friendship nostalgia edit: darkened campus/home shots under 'Why doesn't feels like home', then group selfies and photos of the boys (beach, river, chai glasses cheers, night road, canteen)",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "quote"
+   ],
+   "font_class": "thin calligraphic script (Great Vibes / Allura-like)",
+   "colour": "pink-rose (#E0607A-ish)",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "darkened dim opener, then natural phone colour, warm saturated skin, blue skies",
+  "framing": "full-bleed vertical opener; photos as picture-in-frame over blurred zoomed copy of the same photo",
+  "effects": [
+   "blur background",
+   "photo cutouts",
+   "zoom punch"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Darkened empty places + pink script question -> burst of group photos ~1s each -> beach group photo -> black",
+  "signature": "Melancholic friendship 'miss my gang' edit: pink script hook over dimmed footage, then photos centred on blurred-fill backgrounds at ~65 cuts/min."
+ },
+ {
+  "slug": "ColorGraded_jerushaedit",
+  "file": "ColorGraded_jerushaedit.mp4",
+  "genre": "fan-edit",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Colour-graded portrait/aura edit of a young woman in a purple-and-gold saree at a college festival (holi colour on her cheek), 4K 24fps camera footage",
+  "text": {
+   "present": true,
+   "roles": [
+    "handle",
+    "end-card",
+    "names"
+   ],
+   "font_class": "handwritten brush script (Kaushan Script / Courgette-like)",
+   "colour": "white",
+   "treatment": "none",
+   "position": "center",
+   "case": "lower",
+   "size": "large"
+  },
+  "colour_look": "teal-green shadows, cool fresh greens, clean natural skin (graded)",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "slow motion",
+   "zoom punch",
+   "masking/rotoscope (red ink/silhouette wipe)",
+   "camera shake"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom",
+   "film burn/ink wipe (red)",
+   "fade to black"
+  ],
+  "structure": "Walking portrait -> over-shoulder look-back -> posed tree shots in slow motion -> red ink wipe to black -> '@aditya.nsr X @why.sheje' collab card",
+  "signature": "Collab portrait edit with a model/photographer: graded 4K slow-mo poses, red ink-mask exit, script 'X' collaboration end card."
+ },
+ {
+  "slug": "Comp_1_2",
+  "file": "Comp 1_2.mp4",
+  "genre": "cinematic-montage",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Yamaha MT-15 bike b-roll on a shaded forest road: rider walking up, wheel/engine/tank details, Yamaha logo",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "crushed moody desaturated, teal-grey shadows with warm highlights (teal-orange), deep blacks",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "disintegration/particle dispersion (bike breaks into black fragments)",
+   "zoom punch",
+   "camera shake",
+   "white flash"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "whip/blur",
+   "flash",
+   "fade to black"
+  ],
+  "structure": "Rider approaches bike -> parked hero angles -> engine/logo macro -> bike shatters into particles and reforms -> hero front angle -> black",
+  "signature": "Moody desaturated bike-detail reel with a Thanos-style particle dispersion effect as the centrepiece; macro badge shots repeat as rhythmic anchors."
+ },
+ {
+  "slug": "DPIIT_Render_1",
+  "file": "DPIIT_Render_1.mp4",
+  "genre": "event-recap",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "DPIIT-TN Global Startup Event at St. Joseph's College of Engineering (with StartupTN): cinematic title cards, speakers on stage, award handover, stalls, 'Hosted by' college logo",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "labels",
+    "end-card"
+   ],
+   "font_class": "light serif with glow (Cinzel / Trajan Regular-like); 'Hosted by' bold geometric sans",
+   "colour": "white-blue glow on deep blue; end card white",
+   "treatment": "glow",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "deep blue cinematic titles with orange sparks; event footage natural indoor, slightly cool",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "glow",
+   "overlay particles (sparks/dust)",
+   "lens flare",
+   "zoom punch"
+  ],
+  "transitions": [
+   "fade to black",
+   "whip/blur (vertical streak blur)",
+   "dissolve",
+   "hard cut"
+  ],
+  "structure": "Black -> blue-particle trailer cards ('St. Joseph's presents', 'In association with StartupTN', 'DPIIT-TN Global Startup Event') -> vertical streak-blur whip -> stage/speaker/award montage -> 'Hosted by' logo on black",
+  "signature": "Corporate trailer template (blue haze, X glyph, sparks, glowing serif) as the opener, vertical motion-blur whip into documentary event footage, logo end card."
+ },
+ {
+  "slug": "DPIIT_Render_2",
+  "file": "DPIIT_Render_2.mp4",
+  "genre": "event-recap",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Longer 88s version of the DPIIT-TN Startup Event recap with stall interviews, a speaker sound-bite and audience shots",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "labels",
+    "end-card"
+   ],
+   "font_class": "light serif with glow (Cinzel / Trajan Regular-like); 'Hosted by' bold geometric sans",
+   "colour": "white-blue glow on deep blue; end card white",
+   "treatment": "glow",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "deep blue cinematic titles with orange sparks; event footage natural indoor, dimmer audience shots",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "glow",
+   "overlay particles (sparks/dust)",
+   "lens flare",
+   "zoom punch"
+  ],
+  "transitions": [
+   "fade to black",
+   "whip/blur (vertical streak blur)",
+   "dissolve",
+   "hard cut"
+  ],
+  "structure": "Same blue trailer opener -> stage and award montage -> stall/banner interview and speaker sound-bites (long shots ~3.5s median) -> audience -> 'Hosted by' logo",
+  "signature": "Extended cut of Render_1 that slows to 15 cuts/min to hold interview sound-bites; same template opener and logo outro."
+ },
+ {
+  "slug": "Da_Boizzz",
+  "file": "Da Boizzz.mp4",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "First-year orientation 2024 (stage banner) into the boys' candid college life: suits on the terrace, office wrestling, cheek pinches, canteen, pouring drinks, dark room, car drive",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural phone, warm indoor, some very dark night clips",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "camera shake",
+   "zoom punch",
+   "white flash"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "Orientation stage banner hold -> rooftop suit group -> ~1.2s candid chaos clips -> car-drive ending, fade",
+  "signature": "Friends-gang 'da boys' recap: banner establishing shot then unpolished candid moments cut to a fast 160 BPM track."
+ },
+ {
+  "slug": "Da_Boizzz_1",
+  "file": "Da Boizzz(1).mp4",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Duplicate export of 'Da Boizzz' (identical measurements and frames): orientation 2024 into boys' candid college moments",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural phone, warm indoor, some very dark night clips",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "camera shake",
+   "zoom punch",
+   "white flash"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "Orientation stage banner hold -> rooftop suit group -> ~1.2s candid chaos clips -> car-drive ending, fade",
+  "signature": "Duplicate of Da_Boizzz."
+ },
+ {
+  "slug": "Day_1_Glimpse",
+  "file": "Day 1 Glimpse.mp4",
+  "genre": "event-recap",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Hack-O-Mania 2K24 (Dept. of CSE hackathon) Day 1 glimpse: hall full of coders, inauguration on stage, judges, teams at laptops, gold '31 Years of Excellence' logo",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "labels"
+   ],
+   "font_class": "opener: thin serif / clean sans ('Department of CSE Presents.'); 'we' small serif on shattered-glass texture; 'PLEASE ROTATE YOUR PHONE' tiny sans with vertical rule",
+   "colour": "white",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "natural indoor, cool fluorescent with warm magenta-maroon venue; dark navy end card",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "shattered-glass texture",
+   "ink/liquid white-out transition",
+   "white flash",
+   "zoom punch",
+   "freeze frame"
+  ],
+  "transitions": [
+   "fade to black",
+   "flash",
+   "whip/blur",
+   "zoom",
+   "ink/liquid wipe",
+   "hard cut"
+  ],
+  "structure": "Black with 'Department of CSE presents' -> glass-shard 'we' -> 'please rotate your phone' prompt -> event montage with stutter repeats -> white ink wipe -> gold 31-years logo on navy",
+  "signature": "Department-commissioned trailer grammar: presents-card, rotate-phone prompt (same as batch1 E-Cell promo), quick stutter repeats, ink wipe, institutional anniversary logo outro."
+ },
+ {
+  "slug": "EC742931-8353-4528-BDA1-B429D3FDC4B7",
+  "file": "EC742931-8353-4528-BDA1-B429D3FDC4B7.mov",
+  "genre": "fan-edit",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "'Same editor btw' self-promo aura edit of the creator: orange-tee beach intro, spin blur, comic halftone eye opening onto the NSR hexagon logo, then rapid portraits, bikes, college, laptop, group selfie",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions",
+    "quote"
+   ],
+   "font_class": "high-contrast italic serif (Playfair Display Bold Italic-like)",
+   "colour": "white",
+   "treatment": "shadow",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "warm saturated teal-orange, punchy, crisp highlights",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "speed ramp",
+   "comic halftone graphic (red/orange eye) with NSR hexagon logo sting",
+   "overlay stickers/emoji (snow/sparkle particles)",
+   "glow",
+   "VHS/retro (scanline glitch on monitor shot)",
+   "camera shake"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur (spin)",
+   "zoom",
+   "flash",
+   "fade to black"
+  ],
+  "structure": "Calm beach shot -> spin-blur -> comic eye zoom reveals NSR logo -> 'Same editor btw' caption locked over a ~0.35s photo/video barrage -> group selfie -> black",
+  "signature": "Personal brand sting (comic halftone eye + red/white NSR hexagon) then 100 cuts/min barrage under a fixed italic-serif 'Same editor btw' trend caption."
+ },
+ {
+  "slug": "Edit_Again",
+  "file": "Edit Again!.mp4",
+  "genre": "meme-comedy",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "'Life W/O Girlfriend>>>' montage of the creator's own college/friend life: festival crowd, bike dash, lab dance, Omegle screen, night concert, bathroom dance, metro, birthday cake, light-decor night, bike gang, chai",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions"
+   ],
+   "font_class": "black italic display sans (Gilroy Black Italic / Rubik Black Italic-like)",
+   "colour": "white",
+   "treatment": "outline",
+   "position": "center",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "natural phone, mixed day/night, warm",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "camera shake",
+   "zoom punch",
+   "speed ramp"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom"
+  ],
+  "structure": "Fixed caption from frame 1 -> 145 cuts/min machine-gun clips (~0.4s) -> chai glass ending",
+  "signature": "His own-footage remake of the 'Life w/o girlfriend>>>' trend (batch1 0528 used a thin serif); here a heavy italic sans with outline over the fastest cut rate in the batch."
+ },
+ {
+  "slug": "Edit_corrected",
+  "file": "Edit corrected.mp4",
+  "genre": "event-recap",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "St. Joseph's First Year Orientation 'The Final Day': students arriving in 30-years tees, LED stage screens, founder portrait, food menu, dance floor, speakers at podium, band performing",
+  "text": {
+   "present": true,
+   "roles": [
+    "title"
+   ],
+   "font_class": "flowing script (Great Vibes / Alex Brush-like)",
+   "colour": "pale ice blue with soft glow",
+   "treatment": "glow",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "saturated mixed: daylight arrival, then neon magenta/purple stage lights with yellow beams",
+  "framing": "full-bleed vertical mixed with horizontal clips placed top-half on black (letterboxed / picture-in-frame with black bars)",
+  "effects": [
+   "light leak",
+   "white flash",
+   "glow",
+   "zoom punch",
+   "speed ramp",
+   "freeze frame"
+  ],
+  "transitions": [
+   "hard cut",
+   "flash",
+   "whip/blur",
+   "light leak",
+   "fade to black"
+  ],
+  "structure": "Script 'The Final Day' over arrival -> stage/screen/menu montage with very fast 0.17s stutter cuts -> light-leak wash -> podium speeches -> band finale -> black",
+  "signature": "Orientation recap continuing batch1's Day-2 recap (r07qxo_1): script title, yellow light-leak washes, stutter-cut bursts, horizontal clips sitting in black bars."
+ },
+ {
+  "slug": "Edit_for_dolis_who_participated_in_aws_conference",
+  "file": "Edit for dolis who participated in aws conference .mp4",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Quick portrait montage of women students (in sarees/kurtas with lanyards) at an AWS conference: candid smiles, walking under balloon arch, writing notes, posed pair",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "camera-shot natural colour, rich saturated sarees, warm skin, slight teal shadows",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "camera shake",
+   "zoom punch",
+   "slow motion"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom"
+  ],
+  "structure": "Group portrait -> ~0.7s candid portraits on beat -> balloon arch walk -> pair portrait ending",
+  "signature": "9-second dedication for friends at an event: DSLR-quality candid portraits, heavy shake/zoom punches, no text."
+ },
+ {
+  "slug": "Edit_for_dolis_who_participated_in_aws_conference_1_1",
+  "file": "Edit for dolis who participated in aws conference  (1)(1).mp4",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Duplicate export of the AWS-conference portrait montage (identical frames and measurements)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "camera-shot natural colour, rich saturated sarees, warm skin, slight teal shadows",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "camera shake",
+   "zoom punch",
+   "slow motion"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom"
+  ],
+  "structure": "Group portrait -> ~0.7s candid portraits on beat -> balloon arch walk -> pair portrait ending",
+  "signature": "Duplicate of the AWS-conference edit."
+ },
+ {
+  "slug": "FFAN6964",
+  "file": "FFAN6964.MP4",
+  "genre": "lyric-video",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Tamil song lyric video shot around campus: people walking on paths, a food trolley by a white wall, blue staircase, with romanised lyrics ('Siruga Siruga Unnil Ennai', 'Minnum Panisaaral', 'Malligai') placed in the scene",
+  "text": {
+   "present": true,
+   "roles": [
+    "lyrics"
+   ],
+   "font_class": "rounded bold sans (Baloo / Poppins ExtraBold-like) plus plain regular sans for some lines",
+   "colour": "white on ground and sky; black on white/blue walls",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "large"
+  },
+  "colour_look": "cool punchy daylight, saturated blue sky and walls, slight teal",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "3D/tracked text",
+   "masking/rotoscope (walkers pass over text)"
+  ],
+  "transitions": [
+   "hard cut",
+   "fade to black",
+   "whip/blur"
+  ],
+  "structure": "Shirtless walker with lyric painted on the path -> black beat -> lyric lines tracked to walls, stairs and sky shot by shot -> 'Malligai' over walkers",
+  "signature": "Camera-tracked lyrics laid onto surfaces (floor, wall, stair perspective), long ~4.7s shots, each lyric line gets its own location."
+ },
+ {
+  "slug": "Fied_out_ah_da_thambi...hmmm",
+  "file": "Fied out ah da thambi...hmmm.mp4",
+  "genre": "fan-edit",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Variant of the 'Same editor btw' self-promo: beach intro, comic eye, standalone NSR logo card, then sunglasses sea portrait, suit, camera mirror, temple, monitor, bike, group selfie",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions",
+    "quote"
+   ],
+   "font_class": "high-contrast italic serif (Playfair Display Bold Italic-like)",
+   "colour": "white",
+   "treatment": "shadow",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "warm saturated teal-orange, punchy, crisp highlights",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "speed ramp",
+   "comic halftone graphic (red/orange eye) with NSR hexagon logo sting",
+   "overlay stickers/emoji (snow/sparkle particles)",
+   "glow",
+   "VHS/retro (scanline glitch on monitor shot)",
+   "camera shake"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur (spin)",
+   "zoom",
+   "flash",
+   "fade to black"
+  ],
+  "structure": "Beach shot -> spin-blur -> comic eye -> NSR hexagon on black -> 'Same editor btw' caption from the sea portrait on -> rapid barrage -> group selfie -> black",
+  "signature": "Same as EC742931 but logo sits alone on black and swaps some photos (temple, sea portrait); caption starts after the logo sting."
+ },
+ {
+  "slug": "Field_out_ah_thambi",
+  "file": "Field out ah thambi.mp4",
+  "genre": "fan-edit",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Clean (no-caption) version of the NSR self-promo aura edit: beach, comic eye, NSR logo, portraits, bikes (Royal Enfield, Pulsar), monitor, sea, group selfie",
+  "text": {
+   "present": true,
+   "roles": [
+    "handle"
+   ],
+   "font_class": "logo: geometric bold sans monogram 'NSR' in a hexagon",
+   "colour": "white + red on black",
+   "treatment": "outline (hexagon frame)",
+   "position": "center",
+   "case": "upper",
+   "size": "large"
+  },
+  "colour_look": "warm saturated teal-orange, punchy, crisp highlights",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "speed ramp",
+   "comic halftone graphic (red/orange eye) with NSR hexagon logo sting",
+   "overlay stickers/emoji (snow/sparkle particles)",
+   "glow",
+   "VHS/retro (scanline glitch on monitor shot)",
+   "camera shake"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur (spin)",
+   "zoom",
+   "flash",
+   "fade to black"
+  ],
+  "structure": "Beach shot -> spin-blur -> comic eye -> NSR hexagon -> ~0.33s photo/video barrage -> group selfie -> black",
+  "signature": "Textless master of the NSR self-promo; the logo sting alone carries the branding."
+ },
+ {
+  "slug": "Final_Edit_Motive",
+  "file": "Final Edit Motive.mp4",
+  "genre": "fan-edit",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Final version of the self-motivation montage: Jawa bike, badminton, lake portrait, laser tag, cinema, library interview, selfie, VR demo, pitch, lab record, bike ride, wave goodbye",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions",
+    "quote"
+   ],
+   "font_class": "extra-bold geometric sans (Montserrat Black / Gilroy ExtraBold-like); quote in smaller bold wide sans",
+   "colour": "white",
+   "treatment": "shadow (quote: black outline)",
+   "position": "center",
+   "case": "upper",
+   "size": "medium (quote small)"
+  },
+  "colour_look": "natural phone, clean bright daylight, mixed neon interiors",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "speed ramp"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "whip/blur"
+  ],
+  "structure": "Speech captions 'LET ME BE / VERY CLEAR / I'LL NEVER GIVE UP' -> quote 'THE ONLY TRUE FAILURE IS THE FAILURE TO TRY' locked over a 0.5s highlight barrage -> waving selfie ending",
+  "signature": "Self-brand motivation reel: punchy all-caps speech captions, then a fixed motivational quote over his own achievements (VR, hackathon, certificates)."
+ },
+ {
+  "slug": "Final_Edit_killswitch_Lullaby",
+  "file": "Final Edit_killswitch Lullaby.mp4",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Then-vs-now gag: present-day photos of a young man (forest, office, red-white check wall, corridor, beach) each with a tilted baby photo pasted over his face, set to 'Killswitch Lullaby'",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "warm natural photos, high contrast, deep blacks",
+  "framing": "letterboxed / picture-in-frame with black bars (~40% black)",
+  "effects": [
+   "photo cutouts",
+   "polaroid/photo frames"
+  ],
+  "transitions": [
+   "hard cut",
+   "fade to black"
+  ],
+  "structure": "Normal portrait -> each 2.2s beat a new photo with a rotated baby-photo cutout over his face -> beach pair -> black",
+  "signature": "Re-cut of batch1 0603's baby-cutout tribute format, steady 2.2s beat-length shots in a black letterbox."
+ },
+ {
+  "slug": "Final_edit_5",
+  "file": "Final edit 5.mp4",
+  "genre": "event-recap",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Earlier version of the St. Joseph's school summer internship promo-recap ('319 SCHOOLS', 'RS. 4,00,000 AS PRIZE MONEY')",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "labels",
+    "dates"
+   ],
+   "font_class": "classical serif caps (Trajan / Cinzel-like)",
+   "colour": "gold-orange metallic with warm glow",
+   "treatment": "glow",
+   "position": "center",
+   "case": "upper",
+   "size": "large"
+  },
+  "colour_look": "warm orange-red graded, saturated, punchy highlights",
+  "framing": "full-bleed vertical; blurred-fill bars on some photos",
+  "effects": [
+   "glow",
+   "overlay particles (embers/sparks)",
+   "blur background",
+   "zoom punch",
+   "speed ramp"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "'St. Joseph's presents' -> ember stat cards -> activity montage -> 'RS. 4,00,000 AS PRIZE MONEY' -> prize photos -> logo",
+  "signature": "Pre-correction cut of corrected_video_2 (different prize figure and a few swapped clips); same ember-gold trailer cards."
+ },
+ {
+  "slug": "audio_intro_for_ecell",
+  "file": "audio intro for ecell.mp4",
+  "genre": "motion-title",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Studio.NSR logo intro for an E-Cell film: red volumetric light-ray beams, NSR hexagon logo 'Studio.NSR / Creative Cuts by ADI', then faux studio credits ('Columbia Pictures presents', 'PlayStation Productions / 2.0 Entertainment') over long black audio bed, ending 'BASED ON A TRUE STORY.'",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "names",
+    "handle"
+   ],
+   "font_class": "logo wordmark: bold serif (Times Bold-like) with tiny serif tagline; credits: bold italic extended sans (Eurostile Bold Extended Italic-like)",
+   "colour": "white / grey on black; logo red+white",
+   "treatment": "none",
+   "position": "center",
+   "case": "upper",
+   "size": "small"
+  },
+  "colour_look": "near-black with red/salmon volumetric light rays",
+  "framing": "horizontal (2050x1080 near-scope)",
+  "effects": [
+   "glow",
+   "light rays",
+   "3D/tracked text"
+  ],
+  "transitions": [
+   "fade to black",
+   "dissolve"
+  ],
+  "structure": "Red light-ray tunnel -> Studio.NSR logo sting -> dim film-studio credit cards -> ~50s black (audio-only build) -> 'Based on a true story.'",
+  "signature": "Hollywood-trailer cold open pastiche built around the creator's own 'Studio.NSR - Creative Cuts by ADI' brand; mostly an audio intro with sparse credit cards."
+ },
+ {
+  "slug": "copy_015F5415-C1E1-4E39-A58C-65C0A3D41769",
+  "file": "copy_015F5415-C1E1-4E39-A58C-65C0A3D41769.mov",
+  "genre": "event-recap",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "'Rewind' 2023 year-recap of the creator's college life: portraits, train platform, mic stage hosting, badminton, editing desk, group photos, Chennai flood, car drive, night dance on laptop, forest walk",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "handle",
+    "end-card",
+    "labels"
+   ],
+   "font_class": "title: signature/handwritten script (Amsterdam / Hello Honey-like) + rewind emoji; end card rounded bold sans; IG mention-sticker sans",
+   "colour": "white",
+   "treatment": "shadow",
+   "position": "top",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "warm natural, slightly punchy, mixed day/night",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "glitch (RGB pixel blocks)",
+   "overlay stickers/emoji (rewind icon, IG mention sticker)",
+   "camera shake",
+   "zoom punch",
+   "speed ramp"
+  ],
+  "transitions": [
+   "whip/blur",
+   "zoom",
+   "glitch",
+   "hard cut",
+   "fade to black"
+  ],
+  "structure": "'Rewind' script title with glitch -> on-beat ~0.7s memory clips separated by vertical motion-blur whips -> sunset silhouette with '@aditya.nsr' end card",
+  "signature": "Most beat-locked edit in the batch (89% of cuts on beat, ~1 beat per shot); vertical streak-blur whips; script 'Rewind' hook and embossed handle end card."
+ },
+ {
+  "slug": "copy_1487B23A-748F-49C9-9705-BCE9593E7C0E",
+  "file": "copy_1487B23A-748F-49C9-9705-BCE9593E7C0E.mov",
+  "genre": "motion-title",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Munnar 2026 trip title shot: friends push a stalled Innova on a hill road and run across frame behind a large 'MUNNAR' title",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "dates"
+   ],
+   "font_class": "heavy high-contrast serif (Bodoni Poster / Abril Fatface-like)",
+   "colour": "pale mint-green fill with green neon glow; '2026' red",
+   "treatment": "glow",
+   "position": "center",
+   "case": "upper",
+   "size": "huge"
+  },
+  "colour_look": "muted soft overcast, slightly desaturated warm-grey with faded vignette",
+  "framing": "horizontal",
+  "effects": [
+   "masking/rotoscope (title behind running people)",
+   "3D/tracked text",
+   "glow",
+   "vignette"
+  ],
+  "transitions": [
+   "fade from black",
+   "dissolve"
+  ],
+  "structure": "Dim fade-in on locked-off road -> title grows in behind friends -> they run past -> '2026' stamps over title, fade",
+  "signature": "Text-behind-subject title reveal (roto mask) with neon-glow fat serif; locked-off comedic action as the background. Exported silent (unfinished)."
+ },
+ {
+  "slug": "copy_58A1CD60-4B57-4F99-AD5B-BD115427CE89",
+  "file": "copy_58A1CD60-4B57-4F99-AD5B-BD115427CE89.mov",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "'POV: You love Travelling' solo Kanyakumari trip: bus, railway platform selfies, beach, ferry, Thiruvalluvar statue, Vivekananda rock, sunset",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions"
+   ],
+   "font_class": "IG default sans (Instagram 'Modern'/Proxima-like) + heart emoji",
+   "colour": "white",
+   "treatment": "shadow",
+   "position": "center",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "natural bright phone daylight, blue skies, warm skin",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "camera shake",
+   "zoom punch",
+   "overlay stickers/emoji"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom"
+  ],
+  "structure": "POV caption on bus shot -> ~0.6s selfie-stick travel shots -> sea/statue -> beach at dusk",
+  "signature": "Selfie-arm travel POV trend: one small IG-style caption, fast 69 cuts/min wide-angle selfies, every shot a new location."
+ },
+ {
+  "slug": "corrected_video_2",
+  "file": "corrected video 2.mp4",
+  "genre": "event-recap",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "St. Joseph's Group of Institutions summer internship programme for school students (319 schools across Tamil Nadu): labs, VR, robotics, food, quiz, prize distribution; corrected version with 'Rs. 24,000 as prize money every week'",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "labels",
+    "dates"
+   ],
+   "font_class": "classical serif caps (Trajan / Cinzel-like)",
+   "colour": "gold-orange metallic with warm glow",
+   "treatment": "glow",
+   "position": "center",
+   "case": "upper",
+   "size": "large"
+  },
+  "colour_look": "warm orange-red graded, saturated, punchy highlights",
+  "framing": "full-bleed vertical; blurred-fill bars on some photos",
+  "effects": [
+   "glow",
+   "overlay particles (embers/sparks)",
+   "blur background",
+   "zoom punch",
+   "speed ramp"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "'St. Joseph's presents' -> ember-background stat cards ('319 SCHOOLS', 'ALL OVER TAMIL NADU') -> activity montage -> 'RS. 24,000 AS PRIZE MONEY EVERY WEEK' -> prize photos -> '30 Years of Excellence' logo",
+  "signature": "Institutional promo-recap: cinematic-trailer gold serif stat cards on dark red ember backgrounds interleaved with ~0.8s event clips."
+ },
+ {
+  "slug": "director_rocked_whole_social_media_shocked",
+  "file": "director rocked whole social media shocked.mp4",
+  "genre": "raw-clip",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Stage clip at the St. Joseph's Onam celebrations: two students (one in veshti) performing a skit/mimicry with a mic",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural indoor stage lighting, warm, slightly flat",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "hard cut"
+  ],
+  "structure": "Wide stage shot -> performers talking -> one walks off; original audio",
+  "signature": "Nearly unedited phone recording of friends on stage, trimmed into 3 pieces; meme-style filename suggests it was posted as a joke."
+ },
+ {
+  "slug": "ec73a30a-9ae1-405b-ab78-eeb263a80f5c",
+  "file": "ec73a30a-9ae1-405b-ab78-eeb263a80f5c.mp4",
+  "genre": "motion-title",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Alternate export of the Studio.NSR / faux studio-credit audio intro (near-identical to audio_intro_for_ecell, 0.8s longer)",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "names",
+    "handle"
+   ],
+   "font_class": "logo wordmark: bold serif (Times Bold-like) with tiny serif tagline; credits: bold italic extended sans (Eurostile Bold Extended Italic-like)",
+   "colour": "white / grey on black; logo red+white",
+   "treatment": "none",
+   "position": "center",
+   "case": "upper",
+   "size": "small"
+  },
+  "colour_look": "near-black with red/salmon volumetric light rays",
+  "framing": "horizontal (2050x1080 near-scope)",
+  "effects": [
+   "glow",
+   "light rays"
+  ],
+  "transitions": [
+   "fade to black",
+   "dissolve"
+  ],
+  "structure": "Red light-ray tunnel -> Studio.NSR logo sting -> studio credit cards -> long black audio bed -> 'Based on a true story.'",
+  "signature": "Duplicate/alt render of audio_intro_for_ecell."
+ },
+ {
+  "slug": "edit",
+  "file": "edit.mp4",
+  "genre": "fan-edit",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Self-motivation montage of the creator: Jawa bike, badminton, lake portrait, laser tag arena, VR demo, hackathon pitch, game rewards screen, IEEE Sathyabama certificate, bus, sea, tree-tunnel ride",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions"
+   ],
+   "font_class": "extra-bold geometric sans (Montserrat Black / Gilroy ExtraBold-like)",
+   "colour": "white",
+   "treatment": "shadow",
+   "position": "center",
+   "case": "upper",
+   "size": "medium"
+  },
+  "colour_look": "natural phone, clean bright daylight, mixed neon interiors",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "white flash",
+   "speed ramp"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "whip/blur",
+   "flash"
+  ],
+  "structure": "Speech-audio captions 'LET ME BE / VERY CLEAR / I'LL NEVER GIVE UP' over hero shots -> ~0.5s life-achievement montage -> bike ride away",
+  "signature": "Draft of Final_Edit_Motive: trend speech audio with punchy all-caps word captions, then a highlight reel of his own wins; quiet mix (-26 LUFS)."
+ },
+ {
+  "slug": "edit_1",
+  "file": "edit_1.mp4",
+  "genre": "raw-clip",
+  "edit_level": 0,
+  "likely_own_work": "yes",
+  "subject": "1.1-second clip of a black shoe being thrown into a corner of a teal room (top-down)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural indoor, flat teal and white walls",
+  "framing": "full-bleed vertical",
+  "effects": [],
+  "transitions": [
+   "none (single take)"
+  ],
+  "structure": "Shoe flies in -> hits wall -> falls",
+  "signature": "Raw insert/b-roll fragment, likely an element for a larger edit."
+ },
+ {
+  "slug": "edit_duke_200",
+  "file": "edit duke 200.mp4",
+  "genre": "cinematic-montage",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Two friends in matching purple blazers riding a KTM Duke 200 through city traffic, filmed from a car sunroof, with a 'WTF are you / Recording bruh!' caption",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions"
+   ],
+   "font_class": "geometric bold sans (Montserrat Bold-like)",
+   "colour": "amber yellow (#F2B33D-ish)",
+   "treatment": "none",
+   "position": "top",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "bright cool daylight, blue sky, slightly lifted teal",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "radial/directional zoom blur",
+   "speed ramp",
+   "camera shake",
+   "white flash"
+  ],
+  "transitions": [
+   "zoom",
+   "whip/blur",
+   "flash",
+   "hard cut"
+  ],
+  "structure": "Black -> sunroof filmer with amber caption -> riders approach -> repeated radial zoom-blur hits on beat -> riders close-up",
+  "signature": "Velocity-style bike edit of batch1 '0827' footage: heavy radial zoom-blur transitions, meme caption in amber Montserrat (his recurring amber text colour)."
+ },
+ {
+  "slug": "edit_unfinished",
+  "file": "edit unfinished.mp4",
+  "genre": "fan-edit",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Unfinished draft of the self-motivation montage (same clips as 'edit', slightly different order: selfie sky shot, double game-rewards shot)",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions"
+   ],
+   "font_class": "extra-bold geometric sans (Montserrat Black / Gilroy ExtraBold-like)",
+   "colour": "white",
+   "treatment": "shadow",
+   "position": "center",
+   "case": "upper",
+   "size": "medium"
+  },
+  "colour_look": "natural phone, clean bright daylight, mixed neon interiors",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "white flash",
+   "speed ramp"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "whip/blur",
+   "flash"
+  ],
+  "structure": "Speech captions 'LET ME BE / VERY CLEAR / I'LL NEVER GIVE UP' -> life-achievement montage -> bike ride away",
+  "signature": "Draft stage of Final_Edit_Motive; no quote overlay yet."
+ },
+ {
+  "slug": "final_edit_last",
+  "file": "final edit last.mp4",
+  "genre": "event-recap",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Stellar science fest / career guidance day for school students: faculty, packed seminar hall, editing PC, students chatting, food counter, speaker with poster, close portraits, giant group photo",
+  "text": {
+   "present": true,
+   "roles": [
+    "handle",
+    "end-card"
+   ],
+   "font_class": "heavy condensed sans caps (Anton / Bebas Neue Bold-like)",
+   "colour": "white with red outline/glow (#E0201B-ish)",
+   "treatment": "outline",
+   "position": "center",
+   "case": "upper",
+   "size": "medium"
+  },
+  "colour_look": "natural indoor, warm-neutral, crisp",
+  "framing": "full-bleed vertical; ends with stacked repeat of the group photo (3 tiles)",
+  "effects": [
+   "camera shake",
+   "zoom punch",
+   "speed ramp",
+   "stacked repeat"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom"
+  ],
+  "structure": "Faculty close-up -> crowded hall and candid clips at ~0.45s -> blur whip -> mass group photo stacked x3 with '@ADITYA.NSR' end card",
+  "signature": "Fast (104 cuts/min) shaky event recap that signs off with a red-outlined handle over a stacked triple of the group photo."
+ },
+ {
+  "slug": "final_out",
+  "file": "Final_out.mp4",
+  "genre": "birthday-tribute",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Photo dedication edit for a curly-haired young man: temple-wall portrait, suit group, desk, corridor selfie, office, neon arcade group photo (green tint), lift mirror selfie, garden selfie with B&W inset",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "mixed: B&W-to-colour reveals, desaturated whites, green-tinted night photo",
+  "framing": "picture-in-frame over blurred zoomed copy of the photo; inset photos (collage)",
+  "effects": [
+   "masking/rotoscope (brush/paint reveal edges)",
+   "selective colour (B&W to colour)",
+   "blur background",
+   "photo cutouts",
+   "clone/ghost",
+   "polaroid/photo frames"
+  ],
+  "transitions": [
+   "dissolve",
+   "hard cut",
+   "whip/blur"
+  ],
+  "structure": "Portrait revealed through painterly brush mask -> each 2s beat a new photo emerging from B&W/blur -> neon group -> garden selfie with B&W inset",
+  "signature": "Slow 2s-per-photo tribute using painterly brush-mask reveals, B&W-to-colour and blurred-fill backgrounds; no text."
+ },
+ {
+  "slug": "final_out_1",
+  "file": "final out(1).mp4",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Jawa 42 Bobber bike reel (horizontal): low-angle tank/headlight details, speedometer, rider mounting and riding down a tree-lined road",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural crisp daylight, warm dappled sun, clean whites",
+  "framing": "horizontal",
+  "effects": [
+   "camera shake",
+   "speed ramp",
+   "zoom punch"
+  ],
+  "transitions": [
+   "whip/blur",
+   "zoom",
+   "hard cut"
+  ],
+  "structure": "Tank close-up -> rapid detail angles (~0.33s) with blur whips -> speedometer -> rider mounts -> riding close-up",
+  "signature": "Short horizontal bike-detail reel at 91 cuts/min; motion-blur whips between low-angle hero details, no text."
+ },
+ {
+  "slug": "Final_out_29",
+  "file": "Final_out_29.mov",
+  "genre": "lyric-video",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "One-year anniversary edit for a couple ('Laddoo'): selfies with Snapchat dog filter, hand-holding in car, field silhouettes, mirror selfies, with classic Tamil film posters (Nayakan, Mouna Ragam, OK Kanmani, Uyire, Anjali, Gitanjali) popped in as stickers under 'En Naayagi Nee dhane..' style lyric lines",
+  "text": {
+   "present": true,
+   "roles": [
+    "lyrics",
+    "title",
+    "end-card",
+    "dates"
+   ],
+   "font_class": "lyrics: retro chunky script with stacked offset shadow (Shrikhand / Cooper-script-like); end card: hand-drawn marker caps (Rock Salt / Gloria Hallelujah-like) plus brush script (Pacifico/Damion-like)",
+   "colour": "lyrics cream/white fill with orange-brown stacked shadow and dark outline; end card white caps + yellow script (#F5D000-ish) + small white date pill",
+   "treatment": "shadow",
+   "position": "top",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "warm natural phone colour, amber-orange solid wash panels behind one lyric, golden-hour field shots; mild warm bias overall",
+  "framing": "full-bleed vertical; one shot as photo-in-frame on orange solid band; poster cutouts pinned top-left/top-centre",
+  "effects": [
+   "photo cutouts",
+   "overlay stickers/emoji (film posters, Snapchat dog filter)",
+   "zoom punch",
+   "light leak"
+  ],
+  "transitions": [
+   "hard cut",
+   "dissolve",
+   "whip/blur",
+   "flash",
+   "fade to black"
+  ],
+  "structure": "Dark POV hand-on-handlebar opener -> lyric line per shot, each line 'answered' by a Tamil film poster pop-in -> dimmed field silhouette with OK Kanmani poster flickering -> blur whip -> more posters -> black end card 'CHERISHING ONE YEAR OF TOGETHERNESS / Happy Anniversary Laddoo!! / 29-10-2025'",
+  "signature": "Lyric-driven couple tribute where each Tamil lyric word lands with a matching classic film poster sticker; retro stacked-shadow script lyrics confirmed; marker-caps + yellow script end card on black."
+ },
+ {
+  "slug": "Final_text",
+  "file": "Final_text.mp4",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Friendship/college photo montage of a group of boys (formal suits, desks, corridors, club with green light) under the fixed caption 'Two More Semesters!'",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "quote"
+   ],
+   "font_class": "chunky retro serif display (Cooper Black / Shrikhand-like) with thin dark outline",
+   "colour": "orange-amber (#F09A2A-ish) with dark outline",
+   "treatment": "outline",
+   "position": "center",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "natural phone colour, cool grey/white daylight; one club shot heavily green-tinted",
+  "framing": "photos centred as picture-in-frame over a blurred, zoomed copy of the same photo filling top and bottom",
+  "effects": [
+   "blur background",
+   "zoom punch"
+  ],
+  "transitions": [
+   "hard cut"
+  ],
+  "structure": "Single caption pinned centre for all 18 s -> one photo every ~2 s on the beat (50% on-beat vs 27% chance) -> ends on last photo",
+  "signature": "One fixed trend caption over a slow photo dump; each photo centred over its own blurred copy (confirms blurred-fill signature)."
+ },
+ {
+  "slug": "For_Janane",
+  "file": "For Janane.mov",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Short dedication for 'Janane': selfies of Janane with a friend (the creator's circle) set to the Tamil song 'Kannale Sindhama' with lyric words",
+  "text": {
+   "present": true,
+   "roles": [
+    "lyrics"
+   ],
+   "font_class": "bold high-contrast serif (DM Serif Display / Abril Fatface-like)",
+   "colour": "white",
+   "treatment": "none",
+   "position": "top",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "mostly black canvas; photos dimmed and low-saturation, some cool blue indoor selfies",
+  "framing": "small picture-in-frame photos floating on black (79% letterbox); one photo in a torn-paper scrapbook frame",
+  "effects": [
+   "polaroid/photo frames",
+   "photo cutouts",
+   "vignette"
+  ],
+  "transitions": [
+   "fade to black",
+   "hard cut",
+   "whip/blur"
+  ],
+  "structure": "Small photo on black -> lyric word per beat above a torn-paper framed photo -> quick dim selfie bursts -> final small photo on black",
+  "signature": "Minimal lyric tribute on a black canvas: torn-paper/scrapbook photo frame with one bold white serif lyric word on top."
+ },
+ {
+  "slug": "Fuel_edit",
+  "file": "Fuel edit.mp4",
+  "genre": "meme-comedy",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Royal Enfield-style motorbike POV ride down a tree-lined road; push-in to the fuel gauge reading empty, troll-face sticker as punchline",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions"
+   ],
+   "font_class": "heavy rounded display sans (Luckiest Guy / Lilita One-like)",
+   "colour": "white with dark navy outline",
+   "treatment": "outline",
+   "position": "top",
+   "case": "upper",
+   "size": "small"
+  },
+  "colour_look": "natural daylight, green canopy, untouched",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "overlay stickers/emoji (troll face meme)",
+   "camera shake"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom"
+  ],
+  "structure": "'POV: YOU DON'T HAVE GF' caption over riding POV -> slow digital zoom to speedometer -> cut to gauge close-up with troll-face sticker",
+  "signature": "Two-shot meme: trend POV caption in outlined rounded caps, zoom reveal, meme sticker punchline."
+ },
+ {
+  "slug": "Funny_and_Infotainment_Edit",
+  "file": "Funny and Infotainment Edit.mp4",
+  "genre": "meme-comedy",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "College day-in-the-life comedy skit at St. Joseph's: waking late, getting ready, walking to campus with tripod, canteen chapati, eye extreme close-ups, puff snack, ending with mock film credits",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "names",
+    "end-card",
+    "captions"
+   ],
+   "font_class": "heavy geometric sans (Montserrat Black / Arial Rounded Bold-like) for credits; 'A FEW MOMENTS LATER' SpongeBob-style card",
+   "colour": "white",
+   "treatment": "outline",
+   "position": "center",
+   "case": "upper",
+   "size": "medium"
+  },
+  "colour_look": "natural phone colour, bright cyan/teal-leaning daylight, untouched",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "camera shake",
+   "speed ramp",
+   "freeze frame"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "Slice-of-life gags with whip/zoom cuts -> dramatic extreme eye close-ups -> 'A FEW MOMENTS LATER' -> food payoff -> black credits roll: 'Directed By Aditya.NSR', 'CASTING Karston', 'CAMERAMAN Dubai bro / Tharun', 'Special thanks to'",
+  "signature": "Skit edit with movie-style credit cards on black (director credit to Aditya.NSR) and meme insert cards; dense whip/zoom transitions (29 blur, 23 zoom)."
+ },
+ {
+  "slug": "funny_edit",
+  "file": "funny edit .mp4",
+  "genre": "meme-comedy",
+  "edit_level": 1,
+  "likely_own_work": "unsure",
+  "subject": "Horizontal event photo (student with lanyard gesturing at two women in a crowd) replayed with two different songs to show how music changes the mood",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "labels"
+   ],
+   "font_class": "clean geometric sans regular weight (Gotham / Montserrat Regular-like)",
+   "colour": "white on black",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "large"
+  },
+  "colour_look": "warm red/orange stage-lit photo; second pass graded moodier/desaturated",
+  "framing": "horizontal 16:9",
+  "effects": [
+   "zoom punch"
+  ],
+  "transitions": [
+   "hard cut",
+   "fade to black"
+  ],
+  "structure": "Black title card 'Proof that song can change EVERYTHING!' -> photo with slow zoom (song 1) -> black 'Song 2' card -> same photo tighter crop, cooler grade -> black",
+  "signature": "Trend-format meme: plain white sans title cards on black bookending the same still with a Ken Burns push."
+ },
+ {
+  "slug": "Fyn_Shyttt",
+  "file": "Fyn Shyttt!!!.mp4",
+  "genre": "other",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Personal portrait photo dump of a young man (blazer poses, sunglasses, red tee by the sea, Elephanta Port restaurant, Twin Birds mall)",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural daylight portraits, slightly warm, clean",
+  "framing": "photos fitted inside vertical frame with black bars top/bottom (letterbox ~40%)",
+  "effects": [
+   "zoom punch"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur"
+  ],
+  "structure": "Portrait photos every ~0.7 s, the same 6-7 photos repeated twice in a loop -> black",
+  "signature": "No-text portrait slideshow at ~61 cuts/min, photos letterboxed on black and looped."
+ },
+ {
+  "slug": "GFXO2648",
+  "file": "GFXO2648.MP4",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "unsure",
+  "subject": "Saveetha University fest/house day: crowded balconies with house banners (RAJYAS, DHEERAS), modified cars revving, drummers, flags, crowd hype",
+  "text": {
+   "present": true,
+   "roles": [
+    "handle",
+    "labels"
+   ],
+   "font_class": "small plain sans hashtag watermark",
+   "colour": "white",
+   "treatment": "none",
+   "position": "top",
+   "case": "lower",
+   "size": "small"
+  },
+  "colour_look": "dim, slightly crushed and desaturated grade with dark vignette; overcast",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "camera shake",
+   "vignette",
+   "zoom punch"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "Top-down crowd shot with '#saveethauniversity' -> cars entering -> banner tilt -> crowd/drum bursts -> car sticker 'LOUDER THAN YOUR GIRLFRIEND LAST NIGHT' as closer -> fade",
+  "signature": "Hype recap from another campus (Saveetha), dim vignetted grade, handheld shake and blur whips; not the creator's usual St. Joseph's/Studio.NSR branding."
+ },
+ {
+  "slug": "Happy_Birthday_Janane",
+  "file": "Happy Birthday Janane.mp4",
+  "genre": "birthday-tribute",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "7.7-minute birthday wishes compilation for Janane: friends and family recording selfie-video wishes, plus a Rajinikanth press-meet meme clip",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "untouched phone colour; long stretches of black between clips",
+  "framing": "mix of full-bleed vertical selfie videos and smaller picture-in-frame clips on black",
+  "effects": [
+   "photo cutouts"
+  ],
+  "transitions": [
+   "hard cut",
+   "fade to black",
+   "whip/blur"
+  ],
+  "structure": "Selfie wish clips back-to-back with black gaps -> meme clip insert -> more wishes -> night-time closing wishes -> fade out",
+  "signature": "Long-form wish compilation, minimal editing; black separators and reframed small clips, almost no text."
+ },
+ {
+  "slug": "Happy_Birthday_Sri",
+  "file": "Happy Birthday Sri.mov",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "7.9-minute birthday wishes compilation for Sri: classmates and family wishing on camera at the campus shrine, plus a bloopers section",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions",
+    "end-card",
+    "handle"
+   ],
+   "font_class": "clean bold sans (SF Pro / Montserrat SemiBold-like) with emoji",
+   "colour": "white",
+   "treatment": "shadow",
+   "position": "center",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "natural phone colour, warm skin, red marble backdrop",
+  "framing": "full-bleed vertical (low-res 480x854 export)",
+  "effects": [
+   "VHS/retro (SMPTE colour-bar test-pattern separators)",
+   "overlay stickers/emoji"
+  ],
+  "transitions": [
+   "hard cut",
+   "fade to black",
+   "whip/blur"
+  ],
+  "structure": "Wish clips -> black gaps -> 'Bloopers on the way' segment with TV colour-bar breaks and teasing captions ('*perfect 👌 ?', '*Master pada JD daa naa😎') -> black end card 'With love, ❤️ Aditya...🦋'",
+  "signature": "Wish compilation punctuated by retro TV colour-bar test cards; personal sign-off end card 'With love, Aditya' in white with emoji."
+ },
+ {
+  "slug": "Hycross",
+  "file": "Hycross.mp4",
+  "genre": "cinematic-montage",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "White Toyota Innova Hycross (TN 19 BL 5555, flag on bonnet, blue/red grille LEDs) at dusk on highways and in city traffic",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "cool teal/blue dusk grade, crushed dark shadows, amber sunset accents (warm -20, teal-sh +19)",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "radial/directional zoom blur",
+   "camera shake",
+   "speed ramp",
+   "zoom punch"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Car beauty shots -> flicker of near-black frames (0.1 s strobes) building tension -> LED close-up -> interior driving POV -> radial tunnel zoom blur -> hero front shot -> fade",
+  "signature": "Teal-dusk car edit with ultra-short dark strobe cuts (median shot 0.13 s) and a radial zoom-blur tunnel transition."
+ },
+ {
+  "slug": "Hyundai_Verna_Edit_final",
+  "file": "Hyundai Verna_Edit_final.mp4",
+  "genre": "cinematic-montage",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Black Hyundai Verna 1.5 Turbo (PY02 X 5445) among apartment blocks at golden hour: badge, plate, tail-light, fuel-lid details",
+  "text": {
+   "present": true,
+   "roles": [
+    "handle",
+    "end-card"
+   ],
+   "font_class": "blackletter/gothic-style lowercase handle (UnifrakturMaguntia-like)",
+   "colour": "red with strong red neon glow on black",
+   "treatment": "glow",
+   "position": "center",
+   "case": "lower",
+   "size": "small"
+  },
+  "colour_look": "dark low-key, deep blacks on the black car, warm amber buildings and blue sky",
+  "framing": "full-bleed vertical; opener shot as picture-in-frame on black",
+  "effects": [
+   "zoom punch",
+   "glow",
+   "white flash",
+   "speed ramp"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "whip/blur",
+   "fade to black",
+   "flash"
+  ],
+  "structure": "Black open -> small framed car reveal -> push-in detail cuts (badge, plate, turbo badge, fuel lid) -> black beat -> hero front -> red neon 'aditya.nsr' on black",
+  "signature": "Car detail edit with punch-in zooms on badges; confirms neon-glow handle end card on black (red variant)."
+ },
+ {
+  "slug": "Illdoitmyself_2_1",
+  "file": "Illdoitmyself_2 (1).mp4",
+  "genre": "motion-title",
+  "edit_level": 3,
+  "likely_own_work": "yes",
+  "subject": "Self-promo 'RE-INTRODUCING NSR' intro template: comic-style red/orange eye opening to reveal the NSR hexagon logo, then propaganda-poster red star graphics with Aditya's cutout, 'EVERY HERO HAS A FAMILY', 'DM FOR TEMPLATE'",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "names",
+    "handle"
+   ],
+   "font_class": "tall condensed bold sans (Bebas Neue / Anton-like), set vertically",
+   "colour": "yellow (#F5C400-ish) on deep red",
+   "treatment": "none",
+   "position": "center",
+   "case": "upper",
+   "size": "huge"
+  },
+  "colour_look": "saturated red/orange/yellow monochrome poster palette on black",
+  "framing": "vertical 9:16 content pillarboxed inside a 16:9 frame; text rotated 90 degrees",
+  "effects": [
+   "comic halftone graphic (red/orange eye) with NSR hexagon logo sting",
+   "VHS/retro (horizontal line glitch)",
+   "photo cutouts",
+   "zoom punch"
+  ],
+  "transitions": [
+   "zoom",
+   "glitch",
+   "hard cut",
+   "fade to black"
+  ],
+  "structure": "Eye blinks open -> logo appears in pupil -> NSR hexagon on black -> 'RE-INTRODUCING NSR' with stars -> red star propaganda frames with cutout -> 'ADITYA' huge -> line-glitch star -> 'EVERY HERO HAS A FAMILY' -> 'DM FOR TEMPLATE' -> black",
+  "signature": "Studio.NSR brand intro/template: red-eye comic sting with NSR hexagon logo (same as earlier batches) plus Bebas-style yellow-on-red vertical titles."
+ },
+ {
+  "slug": "IMG_0936",
+  "file": "IMG_0936.MOV",
+  "genre": "other",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "'2024✅' personal year-recap barrage: the creator posing, bikes, VR headset, Thanjavur temple, beach silhouette, air-show jets, cinema lobby, neon arcade selfie, juice cheers",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "dates"
+   ],
+   "font_class": "chunky 3D bevelled sans (Bungee / Lilita-like) with emoji check",
+   "colour": "yellow-orange gradient with red outline and green check emoji",
+   "treatment": "outline",
+   "position": "top",
+   "case": "none",
+   "size": "medium"
+  },
+  "colour_look": "bright natural, saturated blues and greens, slight teal shadows",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "zoom punch",
+   "overlay stickers/emoji",
+   "speed ramp"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "whip/blur"
+  ],
+  "structure": "'2024✅' title over first photo -> 27 shots in 13 s (~116 cuts/min) of the year's moments -> fade out",
+  "signature": "Fast photo/video barrage (100+ cuts/min) under a single year title sticker, the year-recap trend."
+ },
+ {
+  "slug": "IMG_1046",
+  "file": "IMG_1046.MP4",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Promo for St. Joseph's College of Engineering E-Cell 'Josephite Mavericks': stats ('5700+ colleges', 'ranked 18th among 2000', 'selected in National Entrepreneurship Challenge') then team, labs, startup expo photos",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "captions"
+   ],
+   "font_class": "classic book serif (Times / Cormorant-like) for stat lines",
+   "colour": "white / cream",
+   "treatment": "none",
+   "position": "center",
+   "case": "mixed",
+   "size": "medium"
+  },
+  "colour_look": "opener gold/amber particle field; body photos washed-out warm, some overexposed; high orange-highlight bias",
+  "framing": "horizontal footage rotated 90 degrees in vertical frame (whole piece appears sideways)",
+  "effects": [
+   "overlay particles (embers/sparks)",
+   "zoom punch",
+   "white flash"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom",
+   "flash",
+   "fade to black"
+  ],
+  "structure": "Ember/gold particle background with serif stat lines -> college name card -> 'Also got selected in...' -> 'It's all because of. OUR TEAM - JOSEPHITE MAVERICKS' -> photo barrage of team activities -> black",
+  "signature": "Infotainment college promo using serif text over gold embers (event-trailer grammar) followed by a team photo barrage; exported rotated sideways."
+ },
+ {
+  "slug": "IMG_1078",
+  "file": "IMG_1078.MOV",
+  "genre": "raw-clip",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Selfie video of a young man in white shirt under campus trees, three takes",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "bright natural daylight, warm",
+  "framing": "vertical content shown sideways and pillarboxed inside a 16:9 frame",
+  "effects": [
+   "radial/directional zoom blur",
+   "glitch (RGB split)",
+   "white flash"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "flash",
+   "fade to black"
+  ],
+  "structure": "Selfie take -> RGB-split zoom-blur transition -> wide walking take -> selfie -> fade",
+  "signature": "Test/raw clip with a single RGB zoom-blur transition; orientation unresolved."
+ },
+ {
+  "slug": "IMG_1167",
+  "file": "IMG_1167.MOV",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Toyota Innova Hycross 'The Elephant' (TN 19 BL 5555): driver POV on the highway, then exterior roll shots",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions",
+    "title"
+   ],
+   "font_class": "casual brush script (Kaushan Script / Pacifico-like) with emoji",
+   "colour": "dark charcoal grey",
+   "treatment": "none",
+   "position": "top",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "bright cool daylight, blue sky, soft pastel sunset in exterior shots",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "speed ramp",
+   "camera shake",
+   "overlay stickers/emoji (elephant)"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "'PoV: Driving View Of an Elephant' over interior/bonnet POV -> 'The Elephant 🐘' over three roll shots -> black with lone elephant emoji",
+  "signature": "Car POV reel with dark brush-script caption and emoji tag; companion to Hycross."
+ },
+ {
+  "slug": "IMG_1320",
+  "file": "IMG_1320.MP4",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "St. Joseph's Pongal celebration: students in sarees and veshtis dancing, uri-adi pot breaking, a meme poster, crowd hype",
+  "text": {
+   "present": true,
+   "roles": [
+    "handle",
+    "end-card"
+   ],
+   "font_class": "brush/handwritten script handle (Pacifico / Yellowtail-like), slanted",
+   "colour": "magenta-violet (#C040FF-ish) with glow",
+   "treatment": "glow",
+   "position": "center",
+   "case": "lower",
+   "size": "medium"
+  },
+  "colour_look": "bright natural daylight, saturated festive colours (yellow, magenta), untouched",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "white flash",
+   "camera shake",
+   "zoom punch",
+   "speed ramp"
+  ],
+  "transitions": [
+   "flash",
+   "hard cut",
+   "zoom",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "White flash open -> dance and crowd bursts at ~89 cuts/min -> pot-breaking burst -> dancing girls -> purple glow 'aditya.nsr' on black",
+  "signature": "Festival recap with white flash open and neon-glow script handle end card on black (purple variant)."
+ },
+ {
+  "slug": "IMG_1593",
+  "file": "IMG_1593.MP4",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Temple kumbabishekam festival: kalasams, priests on scaffolding, drummers, umbrella procession, crowds, decorated deity, adorned cow",
+  "text": {
+   "present": true,
+   "roles": [
+    "handle",
+    "end-card"
+   ],
+   "font_class": "italic letter-spaced wide sans watermark (Eurostile / Montserrat Italic-like); end card NSR hexagon logo + serif 'Studio.NSR' + tiny 'Creative Cuts by ADI'",
+   "colour": "semi-transparent grey-white watermark; logo red/white/black",
+   "treatment": "none",
+   "position": "top",
+   "case": "upper",
+   "size": "small"
+  },
+  "colour_look": "overcast natural, warm saturated festive colours; one amber/orange light-leak wash",
+  "framing": "full-bleed vertical (4K)",
+  "effects": [
+   "light leak",
+   "camera shake"
+  ],
+  "transitions": [
+   "hard cut",
+   "fade to black",
+   "light leak",
+   "whip/blur"
+  ],
+  "structure": "Black with watermark -> kalasam reveal -> black beat -> procession and crowds -> amber light-leak over deity -> cow -> Studio.NSR logo end card",
+  "signature": "Studio.NSR-branded event coverage: persistent 'STUDIO.NSR' watermark, amber light-leak wash, logo end card."
+ },
+ {
+  "slug": "IMG_2152",
+  "file": "IMG_2152.MP4",
+  "genre": "motion-title",
+  "edit_level": 2,
+  "likely_own_work": "unsure",
+  "subject": "St. Joseph's Group of Institutions 30-year anniversary logo reveal: holographic blue grid planes resolve into a gold '30' emblem",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "labels"
+   ],
+   "font_class": "small clean sans (Helvetica / Montserrat Light-like) under logo",
+   "colour": "white; emblem gold",
+   "treatment": "glow",
+   "position": "center",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "dark navy/black background with cyan-blue holographic light and gold logo",
+  "framing": "horizontal 16:9",
+  "effects": [
+   "glitch (holographic line/planes)",
+   "glow",
+   "3D/tracked text",
+   "light rays"
+  ],
+  "transitions": [
+   "fade to black",
+   "dissolve"
+  ],
+  "structure": "Blue grid plane -> glitching layered planes -> gold 30 emblem forms -> rule line + institution name -> hold",
+  "signature": "Template-style holographic logo sting for the college; reads as an After Effects stock reveal."
+ },
+ {
+  "slug": "IMG_2311",
+  "file": "IMG_2311.MP4",
+  "genre": "birthday-tribute",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Childhood photos of a baby girl with the trend quote 'Who will be my best friend when I grow up?' / 'of course it will be me, silly'",
+  "text": {
+   "present": true,
+   "roles": [
+    "quote"
+   ],
+   "font_class": "bouncy script (Pacifico / Cookie-like) with quotation marks and emoji",
+   "colour": "pale pink-white with soft pink glow",
+   "treatment": "glow",
+   "position": "top",
+   "case": "lower",
+   "size": "small"
+  },
+  "colour_look": "faded old-print colour, slight purple cast, film grain and vignette",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "glow",
+   "vignette",
+   "zoom punch"
+  ],
+  "transitions": [
+   "fade from black",
+   "hard cut",
+   "fade to black"
+  ],
+  "structure": "Fade in on baby photo with question quote -> cut to second baby photo with answer quote -> hold -> fade",
+  "signature": "Two-photo nostalgia trend with pink glowing script quote on top."
+ },
+ {
+  "slug": "IMG_2491",
+  "file": "IMG_2491.MOV",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "School students visiting St. Joseph's campus: girls in uniform walking, staff in sarees posing, a group photo at the Centre, auditorium talk, team photos",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "darkened, cool/lavender low-contrast grade with dim dips between shots",
+  "framing": "full-bleed vertical; closes with three group photos stacked vertically",
+  "effects": [
+   "camera shake",
+   "zoom punch",
+   "stacked repeat"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "Handheld arrivals -> dim dip -> staff portraits -> big group photo -> auditorium -> triple-stacked team photos",
+  "signature": "Outreach event recap with a dim cool grade and a stacked three-photo closer."
+ },
+ {
+  "slug": "IMG_2823",
+  "file": "IMG_2823.MP4",
+  "genre": "other",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Behind-the-scenes edit reveal: a girl's photo/video dump (pink saree, dresses, Garfield tee) shown above the creator's Premiere Pro timeline building up",
+  "text": {
+   "present": true,
+   "roles": [
+    "labels",
+    "end-card"
+   ],
+   "font_class": "NLE UI timecode; end card NSR hexagon + serif 'Studio.NSR' + tiny 'Creative Cuts by ADI'",
+   "colour": "grey UI text; logo red/white",
+   "treatment": "none",
+   "position": "bottom",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "natural warm phone colour; blurred side-fills",
+  "framing": "split screen: vertical clip on blurred-fill backdrop on top, editing timeline below; one triptych of three phone frames",
+  "effects": [
+   "blur background",
+   "stacked repeat",
+   "photo cutouts"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom"
+  ],
+  "structure": "Clip preview + timeline grow in sync -> triptych frame -> triple-stack -> Studio.NSR logo end card",
+  "signature": "'How I edit' BTS with visible timeline; clips framed over blurred copies and Studio.NSR end card."
+ },
+ {
+  "slug": "IMG_3024",
+  "file": "IMG_3024.MOV",
+  "genre": "meme-comedy",
+  "edit_level": 1,
+  "likely_own_work": "yes",
+  "subject": "Campus lip-sync/acting skit to the 'Did you check on me?' trend audio: boys in checked shirts sulking around the EIE Laboratories block",
+  "text": {
+   "present": true,
+   "roles": [
+    "lyrics",
+    "captions"
+   ],
+   "font_class": "clean geometric sans medium (Montserrat Medium / Proxima-like)",
+   "colour": "white",
+   "treatment": "shadow",
+   "position": "center",
+   "case": "mixed",
+   "size": "small"
+  },
+  "colour_look": "warm saturated daylight with deep crushed blacks (contrast high), lush greens",
+  "framing": "footage shown rotated 90 degrees (sideways) with black side bars",
+  "effects": [
+   "camera shake"
+  ],
+  "transitions": [
+   "hard cut",
+   "fade to black"
+  ],
+  "structure": "Line-by-line lyric captions ('People', 'They don't really love you!', 'Did you check on me?') each over a new posed shot -> gate shot -> fade",
+  "signature": "Trend-audio skit with one plain white lyric line per shot."
+ },
+ {
+  "slug": "IMG_3038",
+  "file": "IMG_3038.MOV",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Friend tribute for Amrutha 'Yakshee' (Ashley): coffee cup with her name, mirror selfies, pink tent, saree portraits on campus, photo with the creator",
+  "text": {
+   "present": true,
+   "roles": [
+    "names",
+    "captions"
+   ],
+   "font_class": "heavy geometric sans (Montserrat ExtraBold-like); closing 'toma toma toma' sticker in rounded bold",
+   "colour": "white glowing name; closer red/white/yellow stacked",
+   "treatment": "glow",
+   "position": "center",
+   "case": "upper",
+   "size": "medium"
+  },
+  "colour_look": "desaturated dim grade with strong vignette, cool blue cast, one B&W selfie",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "glow",
+   "vignette",
+   "selective colour (B&W shots)",
+   "light rays",
+   "overlay stickers/emoji"
+  ],
+  "transitions": [
+   "hard cut",
+   "whip/blur",
+   "zoom",
+   "fade to black"
+  ],
+  "structure": "Cup with glowing 'ASHLEY' over handwritten name -> beat-synced photo hits (67% on-beat vs 29% chance) -> cyan light-streak overlays -> 'toma toma toma' sticker -> fade",
+  "signature": "Beat-locked friend tribute with dim vignetted grade and glowing name text."
+ },
+ {
+  "slug": "IMG_3039",
+  "file": "IMG_3039.MOV",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Companion to IMG_3038 for the same friend: meme intro 'WHEN DEY YOU WAKE UP IN THE MORNING ... MEEEE' then her photos",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions",
+    "names"
+   ],
+   "font_class": "mixed heavy sans word-stack (Montserrat Black / Bebas-like) with emoji (bed, sun)",
+   "colour": "red 'WHEN', white words, yellow 'THE MORNING', all glowing",
+   "treatment": "glow",
+   "position": "center",
+   "case": "upper",
+   "size": "small"
+  },
+  "colour_look": "very dark, desaturated, vignette, some B&W, faint snow particles",
+  "framing": "full-bleed vertical",
+  "effects": [
+   "glow",
+   "vignette",
+   "overlay particles (sparks/dust)",
+   "selective colour (B&W shots)"
+  ],
+  "transitions": [
+   "fade from black",
+   "hard cut",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Kinetic word-stack meme text on black -> 'MEEEE' -> photo hits at ~41 cuts/min -> fade to black",
+  "signature": "Glowing multicolour kinetic word-stack on black as the hook (TikTok-template look) before a dim photo set."
+ },
+ {
+  "slug": "IMG_3053",
+  "file": "IMG_3053.MOV",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Friends' photo session at the campus shrine (red marble wall, flowers): the boys posing and goofing, one walking shot",
+  "text": {
+   "present": false,
+   "roles": [],
+   "font_class": "none",
+   "colour": "none",
+   "treatment": "none",
+   "position": "none",
+   "case": "none",
+   "size": "none"
+  },
+  "colour_look": "natural bright daylight, warm marble reds, slightly lifted blacks",
+  "framing": "full-bleed vertical; opener is a diagonal cascade of photo cards on a grey gradient",
+  "effects": [
+   "photo cutouts",
+   "zoom punch",
+   "camera shake"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "whip/blur"
+  ],
+  "structure": "Diagonal cascade of stacked photo cards -> rapid photo hits (~105 cuts/min, 59% on-beat) with zoom punches -> ends on prank photo",
+  "signature": "Friend photo barrage with a diagonal photo-stack intro and on-beat zoom punches, no text."
+ },
+ {
+  "slug": "IMG_3290",
+  "file": "IMG_3290.MOV",
+  "genre": "event-recap",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Friends' day out ending at a bookstore/cafe jam session: food, selfies, metro platform, a plane overhead, guitar and mic performance, crowd",
+  "text": {
+   "present": true,
+   "roles": [
+    "end-card"
+   ],
+   "font_class": "NSR hexagon logo with serif 'Studio.NSR'",
+   "colour": "red/white logo on black",
+   "treatment": "none",
+   "position": "center",
+   "case": "none",
+   "size": "small"
+  },
+  "colour_look": "warm orange/rose indoor tones, pink-orange light leak",
+  "framing": "vertical content shown sideways and pillarboxed inside a 16:9 frame",
+  "effects": [
+   "light leak",
+   "zoom punch",
+   "speed ramp"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom",
+   "light leak",
+   "whip/blur",
+   "fade to black"
+  ],
+  "structure": "Dark open -> quick outing hits -> plane -> light-leak wash -> jam session -> Studio.NSR logo end card",
+  "signature": "Hangout recap with light-leak wash and Studio.NSR logo end card; export orientation broken (sideways)."
+ },
+ {
+  "slug": "IMG_3373",
+  "file": "IMG_3373.MOV",
+  "genre": "motion-title",
+  "edit_level": 2,
+  "likely_own_work": "unsure",
+  "subject": "Teaser for the '#JAILMATES' Instagram page: dimmed profile screen recording, then strobing reveal of a gold 'SJP' crest with lions on dark red",
+  "text": {
+   "present": true,
+   "roles": [
+    "title",
+    "handle"
+   ],
+   "font_class": "IG UI text; crest lettering engraved serif",
+   "colour": "grey UI text; gold crest",
+   "treatment": "none",
+   "position": "center",
+   "case": "upper",
+   "size": "small"
+  },
+  "colour_look": "very dark, near-monochrome; burgundy and gold crest",
+  "framing": "full-bleed vertical; crest as horizontal band on black",
+  "effects": [
+   "white flash",
+   "zoom punch"
+  ],
+  "transitions": [
+   "flash",
+   "hard cut"
+  ],
+  "structure": "Dim IG profile hold for ~14 s -> strobe of full-white frames alternating with crest zooms -> ends on white",
+  "signature": "Page-launch teaser built on hard white-flash strobes around a logo crest."
+ },
+ {
+  "slug": "IMG_3798_1",
+  "file": "IMG_3798(1).MOV",
+  "genre": "cinematic-montage",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Nostalgic tour of the Ramco Cements Alathiyur colony: empty basketball court, playground, ducks, fountain, school block, tree avenue, then dusk balcony and dog",
+  "text": {
+   "present": true,
+   "roles": [
+    "captions"
+   ],
+   "font_class": "thin clean sans caps (Montserrat Light / Helvetica-like) with diagonal rule",
+   "colour": "white",
+   "treatment": "none",
+   "position": "center",
+   "case": "upper",
+   "size": "medium"
+  },
+  "colour_look": "bright natural daylight in first half; dark blue dusk second half",
+  "framing": "full-bleed vertical, then sideways landscape shots after a 'ROTATE YOUR PHONE' prompt",
+  "effects": [
+   "freeze frame"
+  ],
+  "transitions": [
+   "hard cut",
+   "fade to black"
+  ],
+  "structure": "Shots alternating with black frames on the beat (18 black segments) -> 'ROTATE YOUR PHONE' / 'Use Headphones for better experience' over the Ramco sign -> landscape dusk shots -> fade",
+  "signature": "Place-memory montage with black-frame beat gaps and a 'rotate your phone' switch to landscape."
+ },
+ {
+  "slug": "hAPPY_bIRTHDAY_dORR",
+  "file": "hAPPY bIRTHDAY dORR.mp4",
+  "genre": "birthday-tribute",
+  "edit_level": 2,
+  "likely_own_work": "yes",
+  "subject": "Birthday countdown for a best friend: photos of the two of them going back year by year from 2024 to 2013, ending on a childhood photo 'AND FINALLY 2008!!'",
+  "text": {
+   "present": true,
+   "roles": [
+    "dates",
+    "title"
+   ],
+   "font_class": "geometric sans semibold (Poppins / Montserrat SemiBold-like)",
+   "colour": "black text on white label box",
+   "treatment": "box",
+   "position": "top",
+   "case": "upper",
+   "size": "small"
+  },
+  "colour_look": "untouched phone colour that gets older and grainier with each year",
+  "framing": "photos fitted on black (letterboxed/pillarboxed as each aspect allows); one reused IG story frame with the aditya.nsr tag",
+  "effects": [
+   "zoom punch",
+   "photo cutouts"
+  ],
+  "transitions": [
+   "hard cut",
+   "zoom"
+  ],
+  "structure": "White-box year label over each photo, counting down from 2024 to 2013 every ~1.7 s -> diagonal 'AND FINALLY 2008!!' tag over a baby photo",
+  "signature": "Reverse-chronology friendship countdown with white box year labels at the top; payoff is a childhood photo."
+ }
+]

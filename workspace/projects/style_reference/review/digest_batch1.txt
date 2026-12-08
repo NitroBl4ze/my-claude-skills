@@ -1,0 +1,350 @@
+## 0105.mp4  (slug 0105)
+1920x1080 30.0fps 21.478s | shots 2 cuts/min 2.8 median shot 10.733s p10 2.973 p90 18.493 | hook cuts(3s) 1
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.536 zoom-in 0.323 motion 1.476
+bright 45.11 contrast 35.8 black 6.15 white 135.26 sat 80.82 warm -1.83 teal-sh 3.66 orange-hi -23.3 hues ['azure', 'blue', 'cyan'] letterbox 0.0
+audio -11.4 LUFS peak -0.3 | tempo 99.4 | cut-on-beat 0.0 (chance 0.232) half 1.0 (chance 0.464) beats/shot None fade-out True
+text 0.0 pos None size None upper None caption-like None
+
+## 0215.mp4  (slug 0215)
+1920x1080 30.0fps 30.906s | shots 2 cuts/min 1.9 median shot 15.45s p10 6.53 p90 24.37 | hook cuts(3s) 0
+flashes 0 black segs 1 (end) blur-tr 0 zoom-tr 0 | shake 0.035 zoom-in 0.092 motion 0.276
+bright 95.98 contrast 38.65 black 15.12 white 159.85 sat 59.22 warm 12.76 teal-sh -1.69 orange-hi -19.33 hues ['orange', 'red', 'yellow'] letterbox 0.068
+audio -18.6 LUFS peak -2.5 | tempo 123.0 | cut-on-beat 1.0 (chance 0.287) half 1.0 (chance 0.574) beats/shot None fade-out True
+text 0.71 pos {'top': 0.569, 'middle': 0.039, 'bottom': 0.392} size 0.0519 upper 0.971 caption-like True
+on-screen: 1.0s 31 | St.JOSEPH'S / 3.0s 31 | SL.JOSEPH'S / 4.0s S.JOSEPH'S / 5.0s 3St.JOSEPH'S / 7.0s 31 | OSAH | St.JOSEPH'S / 8.0s 31 | GROUPOBSTITUTIONS | SE.JOSEPH'S / 9.0s 31 | ORQUP OFWSTTUty | St.JOSEPH'S / 10.0s St.JOSEPH'S / 11.0s GROUP OF NSITUTIONS | SE.JOSEPH'S / 12.0s GROUP OF INSTITUTIONS | St.JOSEPH'S / 13.0s C.JOSEPH'S | NOSPH'S | ROUPOF NSJITUTIONG / 14.0s JOSEPH'S | JOSRH'S | NSTITUTIONS | OFNJTITUTIO / 15.0s GRO | OFINSTITUTIONS | SEPH'S | jOSPH'S / 16.0s H'S | OFINSTITUTIONS | OSrPH'S | TUTIONB
+
+## 0424.mp4  (slug 0424)
+1080x1920 30.0fps 17.6s | shots 1 cuts/min 0.0 median shot 17.6s p10 17.6 p90 17.6 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.028 zoom-in 0.121 motion 0.178
+bright 128.12 contrast 52.95 black 34.15 white 228.61 sat 54.07 warm 14.91 teal-sh -13.11 orange-hi 12.0 hues ['yellow'] letterbox 0.0
+audio -18.4 LUFS peak 1.7 | tempo 112.3 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out True
+text 0.167 pos {'top': 0.0, 'middle': 1.0, 'bottom': 0.0} size 0.0156 upper 1.0 caption-like False
+on-screen: 1.0s H6797 | N91A / 2.0s M6797 | TN91A / 3.0s W6797
+
+## 0522 (1).mp4  (slug 0522_1)
+1080x1920 30.0fps 13.537s | shots 5 cuts/min 17.7 median shot 2.367s p10 1.447 p90 4.42 | hook cuts(3s) 0
+flashes 0 black segs 8 (start,middle,middle,middle) blur-tr 2 zoom-tr 4 | shake 0.238 zoom-in 0.181 motion 1.07
+bright 58.39 contrast 38.72 black 10.96 white 153.45 sat 42.96 warm 7.2 teal-sh -1.99 orange-hi 13.33 hues ['yellow', 'green', 'cyan'] letterbox 0.091
+audio -9.1 LUFS peak 2.6 | tempo 152.0 | cut-on-beat 0.0 (chance 0.355) half 0.5 (chance 0.709) beats/shot 6.0 fade-out True
+text 0.214 pos {'top': 0.0, 'middle': 0.4, 'bottom': 0.6} size 0.0521 upper 0.192 caption-like False
+on-screen: 4.0s Heees / 5.0s Ba / 9.0s Cloud | SiJosephs | clubs
+
+## 0528.mp4  (slug 0528)
+1080x1920 30.0fps 15.302s | shots 32 cuts/min 121.6 median shot 0.5s p10 0.467 p90 0.533 | hook cuts(3s) 5
+flashes 0 black segs 4 (middle,middle,middle,end) blur-tr 6 zoom-tr 9 | shake 0.13 zoom-in 0.284 motion 0.569
+bright 87.49 contrast 45.31 black 14.13 white 177.73 sat 52.47 warm 1.18 teal-sh -0.52 orange-hi 3.1 hues ['azure', 'orange', 'blue'] letterbox 0.022
+audio -7.9 LUFS peak 3.0 | tempo 129.2 | cut-on-beat 0.29 (chance 0.301) half 0.613 (chance 0.603) beats/shot 1.08 fade-out False
+text 1.0 pos {'top': 0.05, 'middle': 0.9, 'bottom': 0.05} size 0.0354 upper 0.125 caption-like True
+on-screen: 0.0s W/o girlfriend / 1.0s Life w/o girlfriend>>> / 2.0s Life w/o girlfriend>>> | TNG9AW6565 / 3.0s Life w/o girlfriend>>> / 5.0s Lifew | o girlfriend / 6.0s Life w/o girlfriend>>> / 8.0s Life w/o girlfriend> / 9.0s Life w/o girlfriend / 10.0s ZWIAJJIV | w/o girlfriend / 11.0s asianXpress | girlfriend> / 12.0s Life w/o girlfriend>>> | RIIRA / 13.0s Life w/o girlfkiend> / 14.0s Life w/o girlfriend>
+
+## 0603.mp4  (slug 0603)
+1080x1920 30.0fps 16.068s | shots 6 cuts/min 18.7 median shot 2.667s p10 2.667 p90 2.7 | hook cuts(3s) 1
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 2 | shake 0.0 zoom-in 0.021 motion 0.089
+bright 96.71 contrast 64.49 black 5.81 white 217.43 sat 66.78 warm 13.76 teal-sh -1.78 orange-hi 26.73 hues ['orange', 'yellow', 'red'] letterbox 0.502
+audio -11.2 LUFS peak 2.8 | tempo 123.0 | cut-on-beat 0.4 (chance 0.287) half 1.0 (chance 0.574) beats/shot 5.47 fade-out False
+text 0.0 pos None size None upper None caption-like None
+
+## 0603(1).mp4  (slug 0603_1)
+1080x1920 30.0fps 18.738s | shots 7 cuts/min 19.2 median shot 2.667s p10 2.667 p90 2.693 | hook cuts(3s) 1
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 2 | shake 0.0 zoom-in 0.031 motion 0.095
+bright 99.83 contrast 66.51 black 4.98 white 217.72 sat 63.57 warm 14.38 teal-sh -2.96 orange-hi 25.81 hues ['orange', 'red', 'yellow'] letterbox 0.431
+audio -11.0 LUFS peak 2.7 | tempo 123.0 | cut-on-beat 0.333 (chance 0.287) half 1.0 (chance 0.574) beats/shot 5.47 fade-out False
+text 0.0 pos None size None upper None caption-like None
+
+## 0621.mp4  (slug 0621)
+1080x1920 30.0fps 14.884s | shots 31 cuts/min 120.9 median shot 0.333s p10 0.067 p90 1.267 | hook cuts(3s) 2
+flashes 0 black segs 1 (end) blur-tr 4 zoom-tr 10 | shake 0.112 zoom-in 0.322 motion 0.78
+bright 100.63 contrast 55.74 black 9.19 white 207.13 sat 86.5 warm 31.82 teal-sh -12.54 orange-hi 4.4 hues ['red', 'azure', 'yellow'] letterbox 0.056
+audio -14.9 LUFS peak 2.3 | tempo 161.5 | cut-on-beat 0.367 (chance 0.377) half 0.733 (chance 0.754) beats/shot 0.81 fade-out True
+text 0.267 pos {'top': 0.4, 'middle': 0.4, 'bottom': 0.2} size 0.049 upper 1.0 caption-like False
+on-screen: 0.0s HUIANT / 2.0s BAWAS FURNITURI | TN-19AV7616 / 10.0s RE340640 / 11.0s OCFST
+
+## 0806.mp4  (slug 0806)
+2534x1080 30.0fps 2.368s | shots 1 cuts/min 0.0 median shot 2.367s p10 2.367 p90 2.367 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.077 zoom-in 0.0 motion 0.273
+bright 61.45 contrast 39.22 black 13.14 white 167.15 sat 45.66 warm -6.56 teal-sh 5.21 orange-hi -5.8 hues ['spring'] letterbox 0.0
+audio -inf LUFS peak -180.0 | tempo 0.0 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out False
+text 0.0 pos None size None upper None caption-like None
+
+## 0806 (1).mp4  (slug 0806_1)
+1920x1080 30.0fps 3.088s | shots 1 cuts/min 0.0 median shot 3.067s p10 3.067 p90 3.067 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.004 zoom-in 0.077 motion 0.364
+bright 28.09 contrast 22.15 black 0.0 white 81.68 sat 59.91 warm 8.31 teal-sh -6.28 orange-hi None hues ['yellow', 'orange'] letterbox 0.0
+audio -29.3 LUFS peak -9.2 | tempo 117.5 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out False
+text 0.333 pos {'top': 1.0, 'middle': 0.0, 'bottom': 0.0} size 0.0648 upper 0.077 caption-like False
+on-screen: 0.0s Alcohot anyone
+
+## 0824 (3).mp4  (slug 0824_3)
+1080x1920 30.0fps 2.809s | shots 31 cuts/min 640.8 median shot 0.1s p10 0.067 p90 0.1 | hook cuts(3s) 30
+flashes 0 black segs 0 () blur-tr 30 zoom-tr 0 | shake 0.0 zoom-in 0.0 motion 0.037
+bright 60.77 contrast 28.03 black 9.81 white 122.64 sat 103.91 warm 6.33 teal-sh 2.49 orange-hi 36.94 hues ['yellow', 'blue', 'spring'] letterbox 0.0
+audio -inf LUFS peak -180.0 | tempo 0.0 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out False
+text 0.0 pos None size None upper None caption-like None
+
+## 0827.mov  (slug 0827)
+1080x1920 30.0fps 18.251s | shots 1 cuts/min 0.0 median shot 18.233s p10 18.233 p90 18.233 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.074 zoom-in 0.088 motion 0.636
+bright 130.75 contrast 53.88 black 11.1 white 205.3 sat 53.48 warm -12.02 teal-sh 12.59 orange-hi -22.08 hues ['azure', 'cyan', 'green'] letterbox 0.0
+audio -17.1 LUFS peak 2.5 | tempo 129.2 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out False
+text 0.222 pos {'top': 0.5, 'middle': 0.0, 'bottom': 0.5} size 0.0209 upper 0.625 caption-like False
+on-screen: 6.0s TN·19AV·7616 / 8.0s McCofe / 9.0s da / 16.0s TN·19AV7616
+
+## 0911 (1).mp4  (slug 0911_1)
+1080x1920 30.0fps 32.415s | shots 31 cuts/min 55.5 median shot 0.8s p10 0.7 p90 1.933 | hook cuts(3s) 4
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.639 zoom-in 0.262 motion 0.856
+bright 98.44 contrast 65.6 black 19.34 white 223.36 sat 166.79 warm 82.21 teal-sh -61.21 orange-hi 104.88 hues ['red', 'rose', 'orange'] letterbox 0.0
+audio -15.7 LUFS peak -5.1 | tempo 123.0 | cut-on-beat 0.2 (chance 0.287) half 0.467 (chance 0.574) beats/shot 1.64 fade-out False
+text 0.0 pos None size None upper None caption-like None
+
+## 0924.mov  (slug 0924)
+1440x1080 30.0fps 146.889s | shots 1 cuts/min 0.0 median shot 146.867s p10 146.867 p90 146.867 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.465 zoom-in 0.23 motion 1.206
+bright 136.87 contrast 62.89 black 31.66 white 248.26 sat 104.71 warm -51.55 teal-sh 53.5 orange-hi -43.14 hues ['azure', 'blue', 'cyan'] letterbox 0.0
+audio -24.8 LUFS peak -4.4 | tempo 123.0 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out False
+text 0.007 pos {'top': 0.0, 'middle': 0.0, 'bottom': 1.0} size 0.0875 upper 1.0 caption-like False
+on-screen: 7.0s EAU
+
+## 0e7e73e25b8ce94447dbd2fc2b6e1073.mp4  (slug 0e7e73e25b8ce94447dbd2fc2b6e1073)
+1080x1920 60.0fps 17.983s | shots 4 cuts/min 10.0 median shot 3.517s p10 0.23 p90 9.557 | hook cuts(3s) 0
+flashes 0 black segs 1 (end) blur-tr 3 zoom-tr 0 | shake 0.006 zoom-in 0.108 motion 0.249
+bright 168.55 contrast 46.83 black 26.79 white 208.39 sat 68.17 warm 25.66 teal-sh -7.93 orange-hi -6.61 hues ['red', 'orange', 'azure'] letterbox 0.0
+audio -10.0 LUFS peak 2.9 | tempo 129.2 | cut-on-beat 0.0 (chance 0.301) half 0.5 (chance 0.603) beats/shot None fade-out False
+text 1.0 pos {'top': 0.44, 'middle': 0.56, 'bottom': 0.0} size 0.0594 upper 0.071 caption-like False
+on-screen: 0.0s How's your life going without her? / 4.0s Good! | How's your life going without her? / 11.0s Good?
+
+## 1001.mp4  (slug 1001)
+1080x1920 30.0fps 84.172s | shots 1 cuts/min 0.0 median shot 84.167s p10 84.167 p90 84.167 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.254 zoom-in 0.264 motion 0.874
+bright 121.83 contrast 57.33 black 10.13 white 231.76 sat 70.52 warm 7.41 teal-sh 15.29 orange-hi 13.93 hues ['spring', 'cyan', 'orange'] letterbox 0.0
+audio -inf LUFS peak -180.0 | tempo 0.0 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out False
+text 0.369 pos {'top': 0.0, 'middle': 0.0, 'bottom': 1.0} size 0.0479 upper 1.0 caption-like False
+on-screen: 0.0s USPA / 6.0s PA / 8.0s USPA / 15.0s UOPA / 16.0s USPA / 33.0s SPA / 36.0s USPA / 38.0s SPA / 39.0s USPA / 40.0s BPA / 41.0s PA
+
+## 1002.mov  (slug 1002)
+480x854 30.0fps 258.972s | shots 1 cuts/min 0.0 median shot 258.933s p10 258.933 p90 258.933 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.184 zoom-in 0.188 motion 1.046
+bright 97.86 contrast 54.69 black 12.91 white 199.37 sat 78.27 warm 26.99 teal-sh -11.61 orange-hi 8.27 hues ['red', 'orange', 'yellow'] letterbox 0.0
+audio -18.7 LUFS peak 1.5 | tempo 117.5 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out False
+text 0.093 pos {'top': 0.071, 'middle': 0.143, 'bottom': 0.786} size 0.1406 upper 0.239 caption-like False
+on-screen: 89.0s Ste / 90.0s State / 100.0s tate / 101.0s ate / 102.0s tate / 103.0s tat | te / 104.0s te / 105.0s tc / 109.0s 20 / 112.0s rC / 113.0s nte / 118.0s tate / 120.0s 1800 | Madurai In / 126.0s tate
+
+## 1003.mp4  (slug 1003)
+2160x3840 30.0fps 29.443s | shots 20 cuts/min 38.7 median shot 0.45s p10 0.097 p90 2.91 | hook cuts(3s) 7
+flashes 1 black segs 4 (start,middle,middle,end) blur-tr 18 zoom-tr 14 | shake 0.03 zoom-in 0.17 motion 0.674
+bright 113.38 contrast 43.39 black 26.67 white 188.7 sat 93.83 warm 34.3 teal-sh -14.79 orange-hi 38.3 hues ['yellow', 'orange', 'blue'] letterbox 0.0
+audio -12.9 LUFS peak 2.9 | tempo 103.4 | cut-on-beat 0.316 (chance 0.241) half 0.368 (chance 0.482) beats/shot 1.78 fade-out True
+text 0.0 pos None size None upper None caption-like None
+
+## 1006.mp4  (slug 1006)
+2160x3840 30.0fps 38.847s | shots 12 cuts/min 17.0 median shot 2.55s p10 0.263 p90 6.913 | hook cuts(3s) 1
+flashes 1 black segs 1 (start) blur-tr 9 zoom-tr 5 | shake 0.173 zoom-in 0.122 motion 0.542
+bright 113.03 contrast 53.8 black 14.91 white 211.49 sat 74.75 warm 15.68 teal-sh -8.45 orange-hi 19.33 hues ['orange', 'cyan', 'azure'] letterbox 0.0
+audio -13.5 LUFS peak 2.9 | tempo 112.3 | cut-on-beat 0.4 (chance 0.262) half 0.5 (chance 0.524) beats/shot 4.37 fade-out True
+text 0.41 pos {'top': 0.148, 'middle': 0.492, 'bottom': 0.361} size 0.0323 upper 0.387 caption-like True
+on-screen: 3.0s YOUR / 4.0s FOUR / 5.0s 05T-31AFG912302 | Ph:044-79694515 | RBM | Royal BakingMart / 6.0s GST-33AFCP122830123 | Royal BakingMart / 7.0s GST-3AFCPT2282G1Z | Royal BakingMart / 12.0s CASH | FUND | Tiger | Tiger / 13.0s BUE | Food | NO CASH | ORED | REFUND | Tiger | olou / 14.0s CREDIT | GOLDYELLOW | GelEriod | NO CASH | REFUND | TOMATO R / 19.0s +9104435522191/9043948582 | -600 007. | 97LBkd | Mart | Prop / 23.0s BM | GT-3AFCPTF2126127 | Ph:044-79694515 | Royal BakingMart / 24.0s BIOAEEUKSADVERE | G5T-31AFCP1215124 | RBM | RoyalBakingMart / 25.0s BA / 26.0s 00N | BAL / 36.0s Chennai. | Opposite road, | Purasaiwalkam Bridge | Royal Bak
+
+## 1016.mov  (slug 1016)
+1080x1920 30.0fps 15.0s | shots 2 cuts/min 4.0 median shot 7.5s p10 1.527 p90 13.473 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 1 zoom-tr 0 | shake 0.053 zoom-in 0.186 motion 0.381
+bright 135.7 contrast 64.9 black 15.7 white 233.02 sat 64.39 warm 5.91 teal-sh -11.88 orange-hi -14.99 hues ['red', 'azure', 'cyan'] letterbox 0.0
+audio -11.4 LUFS peak 2.9 | tempo 99.4 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out False
+text 0.0 pos None size None upper None caption-like None
+
+## 1028.mov  (slug 1028)
+1080x1920 30.0fps 40.286s | shots 28 cuts/min 40.2 median shot 0.167s p10 0.1 p90 3.703 | hook cuts(3s) 1
+flashes 4 black segs 3 (middle,middle,end) blur-tr 14 zoom-tr 6 | shake 0.028 zoom-in 0.053 motion 0.323
+bright 115.82 contrast 57.56 black 18.43 white 215.88 sat 65.48 warm 23.13 teal-sh -7.09 orange-hi 23.76 hues ['red', 'orange', 'yellow'] letterbox 0.062
+audio -9.3 LUFS peak 2.8 | tempo 95.7 | cut-on-beat 0.154 (chance 0.223) half 0.385 (chance 0.447) beats/shot 0.27 fade-out True
+text 0.925 pos {'top': 0.62, 'middle': 0.099, 'bottom': 0.282} size 0.0667 upper 0.231 caption-like True
+on-screen: 1.0s BLD | Gn / 2.0s Cn | qlaipaayum / 3.0s or / 4.0s ADGTGOT | op / 5.0s ADGTEOT | Nee dhane.. | or / 6.0s Kaatru | Veliyidai.. / 7.0s Gllam | Kaatru | Veliyidai.. / 8.0s Waam / 9.0s Parandhu | Yaam | selladhanee.. / 10.0s Naam | Parandhu | selladhanee.. / 11.0s Maan | P250 / 12.0s Aanaal | Maan | NAYAKAN | P250 / 13.0s Gn Yaayagi | Nee dhane. / 14.0s GnYaayagi | Wee dhane..
+
+## 1028(1).mov  (slug 1028_1)
+1080x1920 30.0fps 40.286s | shots 30 cuts/min 43.2 median shot 0.35s p10 0.133 p90 2.807 | hook cuts(3s) 1
+flashes 4 black segs 2 (middle,end) blur-tr 28 zoom-tr 3 | shake 0.029 zoom-in 0.048 motion 0.336
+bright 116.07 contrast 56.79 black 20.12 white 212.89 sat 65.73 warm 23.18 teal-sh -7.52 orange-hi 22.45 hues ['red', 'orange', 'yellow'] letterbox 0.06
+audio -9.3 LUFS peak 2.8 | tempo 95.7 | cut-on-beat 0.143 (chance 0.223) half 0.357 (chance 0.447) beats/shot 0.48 fade-out True
+text 0.925 pos {'top': 0.609, 'middle': 0.116, 'bottom': 0.275} size 0.0698 upper 0.233 caption-like True
+on-screen: 1.0s BLD | Cn / 2.0s Cn | qlaipaayum / 4.0s ADGTGOT | op / 5.0s ADGTEOT | Nee dhane.. | or / 6.0s Kaatru | Veliyiclai.. / 7.0s Gllam | Kaatru | Veliyidai.. / 8.0s Waam / 9.0s Naam | P250 | Parandhu | selladhanee. / 11.0s Maan / 12.0s Aanaal | Kaan | NAYAKAN / 13.0s Gn Yaayagi | Nee dhane. / 14.0s Gn Yaayagi | Wee dhane.. / 15.0s GnYaayagi | Wee dhane.. / 16.0s Yaan
+
+## 1028(2).mov  (slug 1028_2)
+1080x1920 30.0fps 42.469s | shots 31 cuts/min 42.4 median shot 0.4s p10 0.133 p90 2.8 | hook cuts(3s) 1
+flashes 5 black segs 2 (middle,end) blur-tr 29 zoom-tr 3 | shake 0.046 zoom-in 0.046 motion 0.317
+bright 116.64 contrast 56.76 black 20.09 white 210.91 sat 65.78 warm 22.86 teal-sh -8.3 orange-hi 21.64 hues ['red', 'orange', 'yellow'] letterbox 0.057
+audio -9.3 LUFS peak 3.1 | tempo 95.7 | cut-on-beat 0.138 (chance 0.223) half 0.345 (chance 0.447) beats/shot 1.73 fade-out True
+text 0.929 pos {'top': 0.61, 'middle': 0.143, 'bottom': 0.247} size 0.0698 upper 0.225 caption-like True
+on-screen: 1.0s BL品D | Cn / 2.0s Cn | qlaipaayum / 3.0s or / 4.0s ADGTGOT | or / 5.0s ADGTEOT | Nee dhane.. | or / 6.0s Kaatr | Veliyidlai. / 7.0s Gllam | Kaatru | Veliyiclai. / 8.0s 250 | Waam / 9.0s Jarandhu | Naam | P250 | selladhanee. / 11.0s Maan / 12.0s Aanaal | NAYAKAN | Yaan / 13.0s Gn Yaayagi | Wee dhane.. / 15.0s GnYaayagi | Wee dhane.. / 16.0s Yaan
+
+## 1028(3).mov  (slug 1028_3)
+1080x1920 30.0fps 42.469s | shots 31 cuts/min 42.4 median shot 0.4s p10 0.133 p90 2.8 | hook cuts(3s) 1
+flashes 5 black segs 2 (middle,end) blur-tr 29 zoom-tr 3 | shake 0.046 zoom-in 0.046 motion 0.317
+bright 116.62 contrast 56.75 black 20.09 white 210.84 sat 65.84 warm 22.84 teal-sh -8.29 orange-hi 21.64 hues ['red', 'orange', 'yellow'] letterbox 0.057
+audio -9.3 LUFS peak 3.1 | tempo 95.7 | cut-on-beat 0.138 (chance 0.223) half 0.345 (chance 0.447) beats/shot 1.73 fade-out True
+text 0.929 pos {'top': 0.61, 'middle': 0.143, 'bottom': 0.247} size 0.0698 upper 0.229 caption-like True
+on-screen: 1.0s BLD | Cn / 2.0s BLO | Gn | qlaipaayum / 3.0s or / 4.0s ADGTGOT | or / 5.0s ADGTEOT | Nee dhane.. | or / 6.0s Kaatru | Veliyidai / 7.0s Gllam | Kaatru | Veliyiclai / 8.0s Waam / 9.0s Jarandhu | Naam | P250 | selladhanee. / 11.0s Yaan / 12.0s Aanaal | NAYAKAN | Yaan / 13.0s Gn Yaayagi | Wee dhane.. / 15.0s GnYaayagi | Wee dhane.. / 16.0s Yaan
+
+## 1031.mov  (slug 1031)
+480x854 30.0fps 13.816s | shots 7 cuts/min 26.1 median shot 0.4s p10 0.093 p90 5.7 | hook cuts(3s) 1
+flashes 0 black segs 3 (start,middle,end) blur-tr 4 zoom-tr 3 | shake 0.163 zoom-in 0.24 motion 0.558
+bright 99.73 contrast 50.21 black 21.9 white 211.31 sat 67.43 warm 20.5 teal-sh -1.14 orange-hi 5.95 hues ['red', 'lime', 'cyan'] letterbox 0.0
+audio -10.5 LUFS peak 2.6 | tempo 95.7 | cut-on-beat 0.25 (chance 0.223) half 0.5 (chance 0.447) beats/shot 0.64 fade-out False
+text 0.071 pos {'top': 0.0, 'middle': 1.0, 'bottom': 0.0} size 0.0323 upper 0.0 caption-like False
+on-screen: 2.0s 187399141
+
+## 1122.mov  (slug 1122)
+1080x1920 30.0fps 35.085s | shots 11 cuts/min 17.1 median shot 2.8s p10 1.533 p90 3.933 | hook cuts(3s) 0
+flashes 0 black segs 1 (end) blur-tr 2 zoom-tr 1 | shake 0.051 zoom-in 0.11 motion 0.264
+bright 105.4 contrast 50.99 black 21.36 white 194.68 sat 44.4 warm 0.91 teal-sh -0.01 orange-hi 2.72 hues ['orange', 'yellow', 'azure'] letterbox 0.0
+audio -14.8 LUFS peak 2.4 | tempo 129.2 | cut-on-beat 0.2 (chance 0.301) half 0.5 (chance 0.603) beats/shot 6.03 fade-out True
+text 0.143 pos {'top': 0.0, 'middle': 0.8, 'bottom': 0.2} size 0.0521 upper 0.1 caption-like False
+on-screen: 0.0s Defait text / 2.0s Defalttext / 10.0s 39. / 18.0s 4,00
+
+## 1122(1).mp4  (slug 1122_1)
+1080x1920 30.0fps 35.085s | shots 11 cuts/min 17.1 median shot 2.8s p10 1.533 p90 3.933 | hook cuts(3s) 0
+flashes 0 black segs 1 (end) blur-tr 2 zoom-tr 1 | shake 0.05 zoom-in 0.11 motion 0.264
+bright 105.4 contrast 50.99 black 21.36 white 194.68 sat 44.4 warm 0.91 teal-sh -0.01 orange-hi 2.72 hues ['orange', 'yellow', 'azure'] letterbox 0.0
+audio -14.8 LUFS peak 2.4 | tempo 129.2 | cut-on-beat 0.2 (chance 0.301) half 0.5 (chance 0.603) beats/shot 6.03 fade-out True
+text 0.143 pos {'top': 0.0, 'middle': 0.8, 'bottom': 0.2} size 0.0521 upper 0.1 caption-like False
+on-screen: 0.0s Defait text / 2.0s Defalttext / 10.0s 39. / 18.0s 4.00
+
+## 1201.mp4  (slug 1201)
+1080x1920 30.0fps 21.223s | shots 8 cuts/min 19.8 median shot 2.633s p10 2.017 p90 3.423 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 1 | shake 0.044 zoom-in 0.138 motion 0.251
+bright 81.47 contrast 48.97 black 14.16 white 182.03 sat 84.61 warm -0.39 teal-sh 2.04 orange-hi 2.14 hues ['cyan', 'orange', 'red'] letterbox 0.22
+audio -25.1 LUFS peak -9.7 | tempo 129.2 | cut-on-beat 0.571 (chance 0.301) half 0.714 (chance 0.603) beats/shot 5.06 fade-out False
+text 0.0 pos None size None upper None caption-like None
+
+## 1204_1.mp4  (slug 1204_1)
+1080x1920 30.0fps 11.703s | shots 1 cuts/min 0.0 median shot 11.7s p10 11.7 p90 11.7 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.024 zoom-in 0.0 motion 0.117
+bright 86.27 contrast 62.05 black 1.15 white 192.48 sat 37.94 warm -3.67 teal-sh -1.08 orange-hi -1.8 hues ['magenta', 'violet'] letterbox 0.0
+audio -30.7 LUFS peak -12.5 | tempo 112.3 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out True
+text 1.0 pos {'top': 0.0, 'middle': 0.0, 'bottom': 1.0} size 0.0375 upper 1.0 caption-like True
+on-screen: 0.0s TN49CS8717 / 4.0s TN49CL8989 | TN49CS8717 / 6.0s TN49CS8717 / 7.0s TN49CL8989 | TN49CS8717 / 10.0s 9CL8989 | TN49CS8717 / 11.0s TN49CS8717
+
+## 1204_2.mp4  (slug 1204_2)
+1080x1920 30.0fps 11.703s | shots 1 cuts/min 0.0 median shot 11.7s p10 11.7 p90 11.7 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.016 zoom-in 0.0 motion 0.111
+bright 107.91 contrast 50.68 black 11.55 white 174.76 sat 70.42 warm -14.56 teal-sh 20.68 orange-hi -2.64 hues ['spring', 'cyan'] letterbox 0.0
+audio -30.7 LUFS peak -12.5 | tempo 112.3 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out True
+text 1.0 pos {'top': 0.0, 'middle': 0.0, 'bottom': 1.0} size 0.0365 upper 1.0 caption-like True
+on-screen: 0.0s TN49CS8717 / 2.0s TN49CL8989 | TN49CS8717 / 6.0s TH49CL8989 | TN49CS8717 / 7.0s TN49CL8989 | TN49CS8717 / 8.0s TH49CL8989 | TN49CS8717 / 9.0s TN49CL8989 | TN49CS8717 / 10.0s 9CL8989 | TN49CS8717 / 11.0s TN49CS8717
+
+## 1204_3.mp4  (slug 1204_3)
+1080x1920 30.0fps 11.703s | shots 1 cuts/min 0.0 median shot 11.7s p10 11.7 p90 11.7 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.016 zoom-in 0.0 motion 0.115
+bright 130.24 contrast 60.61 black 9.4 white 211.82 sat 56.52 warm -21.96 teal-sh 11.78 orange-hi -33.43 hues ['cyan'] letterbox 0.0
+audio -30.7 LUFS peak -12.5 | tempo 112.3 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out True
+text 1.0 pos {'top': 0.0, 'middle': 0.0, 'bottom': 1.0} size 0.0365 upper 1.0 caption-like True
+on-screen: 0.0s TN49CS8717 / 2.0s TN49CL8989 | TN49CS8717 / 3.0s TM49CL8989 | TN49CS8717 / 4.0s TN49CL8989 | TN49CS8717 / 10.0s 9CL8989 | TN49CS8717 / 11.0s TN49CS8717
+
+## 1204_4.mp4  (slug 1204_4)
+1080x1920 30.0fps 11.703s | shots 1 cuts/min 0.0 median shot 11.7s p10 11.7 p90 11.7 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.016 zoom-in 0.0 motion 0.119
+bright 141.67 contrast 85.56 black 6.34 white 242.44 sat 47.45 warm -21.38 teal-sh 5.95 orange-hi -28.77 hues ['azure', 'cyan'] letterbox 0.0
+audio -30.7 LUFS peak -12.5 | tempo 112.3 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out True
+text 1.0 pos {'top': 0.0, 'middle': 0.0, 'bottom': 1.0} size 0.0354 upper 1.0 caption-like False
+on-screen: 0.0s TN49CS8717 / 2.0s TN49CL8989 | TN49CS8717 / 10.0s 9CL8989 | TN49CS8717 / 11.0s TN49CS8717
+
+## 1204_5.mp4  (slug 1204_5)
+1080x1920 30.0fps 11.703s | shots 1 cuts/min 0.0 median shot 11.7s p10 11.7 p90 11.7 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.016 zoom-in 0.0 motion 0.116
+bright 110.38 contrast 61.42 black 4.02 white 195.86 sat 50.23 warm -15.86 teal-sh 3.99 orange-hi -30.85 hues ['spring', 'cyan'] letterbox 0.0
+audio -30.7 LUFS peak -12.5 | tempo 112.3 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out True
+text 1.0 pos {'top': 0.0, 'middle': 0.0, 'bottom': 1.0} size 0.0365 upper 1.0 caption-like True
+on-screen: 0.0s TN49CS8717 / 2.0s TN49CL8989 | TN49CS8717 / 8.0s TH49CL8989 | TN49CS8717 / 9.0s TN49CL8989 | TN49CS8717 / 10.0s 9CL8989 | TN49CS8717 / 11.0s TN49CS8717
+
+## 1204_6.mp4  (slug 1204_6)
+1080x1920 30.0fps 11.703s | shots 1 cuts/min 0.0 median shot 11.7s p10 11.7 p90 11.7 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.016 zoom-in 0.0 motion 0.118
+bright 127.59 contrast 67.52 black 2.65 white 218.7 sat 74.99 warm -27.21 teal-sh 22.32 orange-hi -26.97 hues ['azure'] letterbox 0.0
+audio -30.7 LUFS peak -12.5 | tempo 112.3 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out True
+text 1.0 pos {'top': 0.0, 'middle': 0.0, 'bottom': 1.0} size 0.0365 upper 1.0 caption-like False
+on-screen: 0.0s TN49CS8717 / 2.0s TN49CL8989 | TN49CS8717 / 10.0s 9CL8989 | TN49CS8717 / 11.0s TN49CS8717
+
+## 1207.mp4  (slug 1207)
+1080x1920 30.0fps 24.45s | shots 9 cuts/min 19.6 median shot 2.733s p10 0.653 p90 4.387 | hook cuts(3s) 0
+flashes 0 black segs 2 (middle,end) blur-tr 3 zoom-tr 2 | shake 0.04 zoom-in 0.185 motion 0.304
+bright 67.51 contrast 42.91 black 8.34 white 152.33 sat 65.99 warm -7.64 teal-sh -3.43 orange-hi -11.82 hues ['cyan', 'orange', 'yellow'] letterbox 0.0
+audio -17.2 LUFS peak 0.9 | tempo 143.6 | cut-on-beat 0.125 (chance 0.335) half 0.5 (chance 0.67) beats/shot 6.54 fade-out True
+text 0.208 pos {'top': 0.0, 'middle': 1.0, 'bottom': 0.0} size 0.051 upper 0.164 caption-like False
+on-screen: 8.0s 460 / 12.0s YZZS | `LCY / 21.0s @her.aura_daily | Follow
+
+## 2EF5EF99-56EF-4495-93FB-9AA9FAEDEFAF.MP4  (slug 2EF5EF99-56EF-4495-93FB-9AA9FAEDEFAF)
+1080x1920 60.0fps 19.567s | shots 11 cuts/min 30.7 median shot 1.4s p10 1.2 p90 2.333 | hook cuts(3s) 0
+flashes 0 black segs 3 (middle,middle,middle) blur-tr 9 zoom-tr 9 | shake 0.378 zoom-in 0.318 motion 1.89
+bright 87.69 contrast 44.64 black 10.78 white 164.61 sat 84.72 warm -0.1 teal-sh -8.48 orange-hi -7.67 hues ['orange', 'cyan', 'azure'] letterbox 0.0
+audio -9.6 LUFS peak 3.9 | tempo 129.2 | cut-on-beat 0.3 (chance 0.301) half 0.6 (chance 0.603) beats/shot 3.01 fade-out False
+text 0.0 pos None size None upper None caption-like None
+
+## A night to Remember.mp4.mp4  (slug A_night_to_Remember.mp4)
+1080x1920 30.0fps 23.986s | shots 16 cuts/min 37.5 median shot 2.433s p10 0.083 p90 2.633 | hook cuts(3s) 3
+flashes 4 black segs 3 (start,middle,end) blur-tr 13 zoom-tr 5 | shake 0.036 zoom-in 0.087 motion 0.321
+bright 78.46 contrast 44.88 black 12.51 white 170.04 sat 73.27 warm 16.29 teal-sh -5.69 orange-hi 30.5 hues ['orange', 'yellow', 'red'] letterbox 0.0
+audio -10.8 LUFS peak 2.5 | tempo 123.0 | cut-on-beat 0.267 (chance 0.287) half 0.667 (chance 0.574) beats/shot 2.67 fade-out True
+text 0.25 pos {'top': 0.609, 'middle': 0.391, 'bottom': 0.0} size 0.05 upper 0.728 caption-like False
+on-screen: 16.0s CEPT GIRLS | EVENING5.00 | FF&STUDENTS | O ENTRY FOR / 17.0s (EXCEPT GIRLS) | EVENING5.00 | NO ENTRYFOR | STAFF&STUDENTS / 18.0s NG5.0 | STUDENTS | TGIRLSI | TRYFOR / 21.0s RS. | St. Joseph's Colle | St.Joseph's Institu | WE MAKE YOU / 22.0s RS. | St. Joseph's College | St. Joseph's Institute | WE MAK / 23.0s St.Joseph'
+
+## A Random Edit.mp4  (slug A_Random_Edit)
+1920x1080 29.97fps 14.214s | shots 19 cuts/min 76.0 median shot 0.501s p10 0.334 p90 1.288 | hook cuts(3s) 0
+flashes 15 black segs 3 (middle,middle,end) blur-tr 18 zoom-tr 14 | shake 0.395 zoom-in 0.153 motion 0.875
+bright 108.42 contrast 44.33 black 28.28 white 176.11 sat 38.69 warm 5.73 teal-sh 4.37 orange-hi 7.51 hues ['yellow', 'azure', 'cyan'] letterbox 0.0
+audio -14.5 LUFS peak -4.5 | tempo 117.5 | cut-on-beat 0.389 (chance 0.274) half 0.389 (chance 0.548) beats/shot 0.98 fade-out True
+text 0.214 pos {'top': 0.889, 'middle': 0.111, 'bottom': 0.0} size 0.0463 upper 0.735 caption-like False
+on-screen: 0.0s ADIES | GENTS | SH ROOM | 中WASHROOM / 1.0s LADIES | Random Edit | WASHROOM | 中WASH ROOM / 2.0s Random Edit
+
+## @aditya.nsr_SpideyEdit (1).mp4  (slug aditya.nsr_SpideyEdit_1)
+720x720 30.0fps 31.467s | shots 13 cuts/min 22.9 median shot 0.6s p10 0.327 p90 2.867 | hook cuts(3s) 0
+flashes 2 black segs 1 (end) blur-tr 12 zoom-tr 11 | shake 0.04 zoom-in 0.185 motion 0.879
+bright 89.99 contrast 57.03 black 21.08 white 209.58 sat 130.55 warm -26.91 teal-sh 22.11 orange-hi 6.67 hues ['cyan', 'rose', 'azure'] letterbox 0.001
+audio -14.7 LUFS peak -2.4 | tempo 99.4 | cut-on-beat 0.417 (chance 0.232) half 0.5 (chance 0.464) beats/shot 0.99 fade-out True
+text 0.677 pos {'top': 0.361, 'middle': 0.201, 'bottom': 0.438} size 0.0352 upper 0.639 caption-like True
+on-screen: 0.0s 00:00 | 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | Allatoona | C / 1.0s 00:00 | 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | Allatoona | C / 3.0s 00:00 | 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | CENTER LOC. | / 4.0s 00:00 | 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | Bolivia | Bra / 5.0s 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | Bolivia | Brazil | CE / 6.0s 00:00 | 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | Bolivia | Bra / 7.0s 00:00 | 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | Algeria | Bol / 8.0s 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | Algeria | Angola | At / 9.0s 00:00 | 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | Algeria | Ang / 10.0s -gypt | 00:00 | 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | Angol / 11.0s 00:00 | 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | Afghanistan | / 12.0s 00:00 | 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | CENTERLOC. |  / 13.0s 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | CENTERLOC. | CHAT | C / 14.0s 00:00 | 3DVIEW | A.1 | A.2 | ARCHIVE | CENTERLOC. | CHAT | C
+
+## BAHK4337.MP4  (slug BAHK4337)
+1080x1920 30.0fps 13.045s | shots 15 cuts/min 64.4 median shot 0.567s p10 0.047 p90 2.187 | hook cuts(3s) 3
+flashes 0 black segs 3 (start,middle,end) blur-tr 11 zoom-tr 5 | shake 0.033 zoom-in 0.026 motion 0.473
+bright 92.99 contrast 48.93 black 19.75 white 188.72 sat 91.24 warm 16.65 teal-sh -5.13 orange-hi 33.64 hues ['red', 'orange', 'cyan'] letterbox 0.0
+audio -13.6 LUFS peak 0.7 | tempo 143.6 | cut-on-beat 0.833 (chance 0.335) half 0.917 (chance 0.67) beats/shot 1.36 fade-out True
+text 0.385 pos {'top': 0.0, 'middle': 1.0, 'bottom': 0.0} size 0.0464 upper 0.253 caption-like False
+on-screen: 0.0s I love you for infnity! / 1.0s I love you for infnity! | TLEAVE / 2.0s I love you for infnity! / 4.0s 0000000000000006 / 6.0s NATURAU | iesom | ￥IAM
+
+## Car drift.mp4  (slug Car_drift)
+1080x1920 30.0fps 13.816s | shots 7 cuts/min 26.1 median shot 0.4s p10 0.093 p90 5.7 | hook cuts(3s) 1
+flashes 0 black segs 3 (start,middle,end) blur-tr 4 zoom-tr 3 | shake 0.161 zoom-in 0.242 motion 0.559
+bright 99.47 contrast 50.36 black 21.13 white 211.26 sat 69.2 warm 20.36 teal-sh -0.64 orange-hi 5.79 hues ['red', 'lime', 'cyan'] letterbox 0.0
+audio -10.5 LUFS peak 2.7 | tempo 95.7 | cut-on-beat 0.25 (chance 0.223) half 0.5 (chance 0.447) beats/shot 0.64 fade-out False
+text 0.143 pos {'top': 0.0, 'middle': 1.0, 'bottom': 0.0} size 0.024 upper 1.0 caption-like False
+on-screen: 1.0s TA7309141 / 2.0s 1N739141
+
+## Carguy_Exploring.mp4  (slug Carguy_Exploring)
+1080x1920 30.0fps 15.72s | shots 17 cuts/min 61.1 median shot 0.7s p10 0.26 p90 1.433 | hook cuts(3s) 0
+flashes 0 black segs 3 (start,middle,middle) blur-tr 2 zoom-tr 9 | shake 0.344 zoom-in 0.09 motion 0.884
+bright 41.59 contrast 36.87 black 3.47 white 128.11 sat 88.97 warm 1.77 teal-sh -0.96 orange-hi 2.34 hues ['cyan', 'blue', 'red'] letterbox 0.0
+audio -9.4 LUFS peak 2.5 | tempo 107.7 | cut-on-beat 0.143 (chance 0.251) half 0.5 (chance 0.502) beats/shot 1.32 fade-out True
+text 1.0 pos {'top': 0.0, 'middle': 1.0, 'bottom': 0.0} size 0.0448 upper 0.095 caption-like True
+on-screen: 0.0s 2.5 | CarGuys don't Flex / 1.0s 1.9 | Car Guys don't Flex / 2.0s Car Guys don't Flex / 5.0s 2.8 | Car Guys don't Flex / 6.0s 2.8 | 45 | Car Guys don't Flex / 7.0s Because they're busy | in exploring World! / 10.0s Because they're busy | in exploring world! / 11.0s Because they'rebusy | in exploring World! / 12.0s Because they're busy | in exploring World! / 13.0s Because they'rebusy | in exploring World! / 14.0s Because they're busy | in exploring World!
+
+## @r07qxo  - R⤓Download.MP4  (slug r07qxo_-_R_Download)
+720x1280 30.0fps 46.066s | shots 37 cuts/min 46.9 median shot 1.133s p10 0.42 p90 2.333 | hook cuts(3s) 2
+flashes 0 black segs 2 (start,end) blur-tr 22 zoom-tr 20 | shake 0.138 zoom-in 0.265 motion 0.799
+bright 102.91 contrast 53.76 black 17.92 white 203.25 sat 61.98 warm 12.68 teal-sh -0.95 orange-hi 21.61 hues ['orange', 'yellow', 'azure'] letterbox 0.0
+audio -10.2 LUFS peak 4.0 | tempo 129.2 | cut-on-beat 0.278 (chance 0.301) half 0.667 (chance 0.603) beats/shot 2.44 fade-out True
+text 0.63 pos {'top': 0.02, 'middle': 0.922, 'bottom': 0.059} size 0.0292 upper 0.245 caption-like True
+on-screen: 0.0s EDA MONE | nsomr / 2.0s stj / 5.0s nsomi | stiosenr / 6.0s #stjoseph / 7.0s tiosephsomr / 8.0s CLUB | MEDIA | MEMBER | SOCIAL | joseph | omi / 9.0s #stjosephs / 10.0s #stjosephsomr | 01 | 121112 | Canon / 12.0s CLUB | MEMBER | SOCIAL / 17.0s #stjosephsomr / 18.0s #stjosephsomin / 20.0s #stjo / 25.0s josepe / 26.0s hsomr
+
+## @r07qxo  - R⤓Download(1).MP4  (slug r07qxo_-_R_Download_1)
+720x1280 30.0fps 45.787s | shots 16 cuts/min 19.7 median shot 0.217s p10 0.067 p90 8.967 | hook cuts(3s) 1
+flashes 0 black segs 3 (start,middle,end) blur-tr 13 zoom-tr 2 | shake 0.04 zoom-in 0.057 motion 0.406
+bright 74.93 contrast 41.86 black 10.04 white 166.22 sat 173.28 warm 9.96 teal-sh -20.77 orange-hi -5.55 hues ['azure', 'blue', 'magenta'] letterbox 0.03
+audio -14.6 LUFS peak 1.8 | tempo 92.3 | cut-on-beat 0.2 (chance 0.215) half 0.4 (chance 0.431) beats/shot 0.26 fade-out True
+text 0.435 pos {'top': 0.289, 'middle': 0.711, 'bottom': 0.0} size 0.0896 upper 0.868 caption-like True
+on-screen: 1.0s FIRST / 2.0s FIRST | ORIENTATION | YEAR / 3.0s #DAY2 | ATION | FIRSI | YEAR / 4.0s #DAY2 | FIRST | ORIENTATION | YEAR / 5.0s #DAY2 | FIR | ORIENTATIOI | YEAR / 6.0s #DAY2 | FIRST | ORIENTATION | YEAR / 31.0s OF LNGINEERIN / 32.0s NGINEERIN | OF / 33.0s OF LNGINEERIN / 34.0s NGINEERIN / 35.0s LNGINEERIN / 36.0s NGINEERIN / 37.0s NGINEI | OF / 38.0s LNGINER | OF
+
+## @r07qxo  - R⤓Download(2).MP4  (slug r07qxo_-_R_Download_2)
+720x1280 23.976fps 67.049s | shots 60 cuts/min 52.8 median shot 0.313s p10 0.083 p90 1.839 | hook cuts(3s) 0
+flashes 1 black segs 6 (start,middle,middle,middle) blur-tr 48 zoom-tr 36 | shake 0.043 zoom-in 0.093 motion 0.487
+bright 72.16 contrast 39.57 black 0.37 white 146.94 sat 56.88 warm 9.72 teal-sh -3.86 orange-hi 16.87 hues ['orange', 'cyan', 'azure'] letterbox 0.009
+audio -14.6 LUFS peak -1.0 | tempo 89.1 | cut-on-beat 0.271 (chance 0.208) half 0.475 (chance 0.416) beats/shot 0.37 fade-out True
+text 0.313 pos {'top': 0.016, 'middle': 0.852, 'bottom': 0.131} size 0.2219 upper 0.344 caption-like False
+on-screen: 0.0s PHONE | PLEASE | ROTATE YOUR / 1.0s PHONE | PLEASE | ROTATEYOUR / 7.0s St. Joseph's College of Engineering / 9.0s Pres | Sents / 10.0s Presents / 12.0s -Elon Musk | iftheoddsarenot | something is important / 13.0s -Elon Musk | When something is important enough, | you do it / 14.0s -Elon Musk | When something is important enough, | you do it / 23.0s # Generate random numbers and print then | #Sleep for a shor / 24.0s # Sleep for a short period to control the em | Generate rand / 38.0s BLOCK7 / 62.0s E-CE | JOSEPH'S COLLEGE OF ENGINEERING / 63.0s E-CELL | St.JOSEPH'S COLLEGE OFENGINEERING / 64.0s E-CELL | St.JOSEPH'S COLLEGE OF ENGINEERING
+

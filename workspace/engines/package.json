@@ -1,0 +1,25 @@
+{
+  "name": "skilled-assistant-engines",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Code-driven video engines for the Skilled Assistant: Remotion (React) and HyperFrames (HTML), plus GSAP and Three.js.",
+  "type": "module",
+  "scripts": {
+    "remotion:studio": "remotion studio remotion/index.ts",
+    "remotion:still": "remotion still remotion/index.ts",
+    "remotion:render": "remotion render remotion/index.ts",
+    "hyperframes": "hyperframes"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/media-utils": "4.0.548",
+    "@types/react": "19.3.3",
+    "gsap": "3.15.1",
+    "hyperframes": "0.10.10",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "three": "0.187.0",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.key
+# Heavy or machine-specific toolchain (rebuild locally, see workspace/README.md)
+.venv/
+envs/
+models/
+tools/
+python/
+node_modules/
+engines/remotion/public/
+projects/*/
+!projects/style_reference/
+projects/style_reference/analysis/
+__pycache__/
+*.pyc
+# Media
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3

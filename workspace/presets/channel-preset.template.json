@@ -1,0 +1,63 @@
+{
+  "_how_to_use": "Copy to presets/<channel>.json ONLY after the creator approves an edit. Fill every field from that approved edit. Put choices that applied to that one video under per_video_only. Validate against a second clip, then update from the creator's corrections (log them in history).",
+  "channel": "<channel name>",
+  "approved_from": { "project": "projects/<job>", "date": "YYYY-MM-DD", "approved_by": "<creator>" },
+
+  "trigger_phrase": "<what the user says to apply this preset, e.g. 'edit this in my reel style'>",
+
+  "delivery": {
+    "platform": "instagram-reel",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "max_length_s": 90,
+    "export_spec": "reel",
+    "codec": "h264 yuv420p, AAC 48 kHz 256 kb/s",
+    "loudness": { "integrated_lufs": -14, "true_peak_dbtp": -1.0 }
+  },
+
+  "transcription": { "language": "ta", "model": "large-v3", "prompt": "<names, brand words, Tanglish spellings>" },
+
+  "cut": {
+    "max_gap_s": 0.45,
+    "pad_s": 0.10,
+    "extra_fillers": [],
+    "keep_intentional_pauses": true,
+    "notes": "<e.g. keep the breath before the punchline; always drop restart phrases>"
+  },
+
+  "captions": {
+    "language": "en",
+    "style": "bold",
+    "font": "Anton",
+    "words_per_line": 3,
+    "position": "lower",
+    "margin_v_px": 576,
+    "active_word_colour": "&H0000D7FF",
+    "uppercase": true,
+    "tamil_script_font": "Noto Sans Tamil"
+  },
+
+  "visual": {
+    "hook_treatment": "<e.g. giant keyword behind subject for first 1.5 s>",
+    "repeatable_cue": "<the one recurring visual cue>",
+    "b_roll": { "max_insert_s": 2.5, "return_to_speaker": true, "sources": ["pexels", "pixabay"] },
+    "colour": { "grade": "<LUT/FFmpeg eq/curves values>", "palette": ["#FFD700", "#1D2B53"] }
+  },
+
+  "music": {
+    "bed_gain_db": -18,
+    "duck_ratio": 8,
+    "rises": "<where music lifts: between lines, at payoff>",
+    "sfx_policy": "<only on visible changes; max N per reel>",
+    "licensing": "<in-app Instagram audio vs licensed track>"
+  },
+
+  "per_video_only": {
+    "_note": "Choices from the approved edit that should NOT carry over",
+    "examples": []
+  },
+
+  "history": [
+    { "date": "YYYY-MM-DD", "change": "created from <job>", "reason": "approved edit" }
+  ]
+}

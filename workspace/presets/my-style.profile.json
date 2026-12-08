@@ -1,0 +1,4289 @@
+{
+  "source": "C:\\Users\\aadhi\\OneDrive\\AppData\\Desktop\\Z3Connect\\Claude Skills\\Skilled Assistant\\projects\\style_reference\\analysis",
+  "videos": 143,
+  "overall": {
+    "videos": 88,
+    "metrics": {
+      "duration": {
+        "n": 88,
+        "median": 19.633,
+        "p25": 14.851,
+        "p75": 38.034,
+        "mean": 37.168
+      },
+      "cuts_per_min": {
+        "n": 88,
+        "median": 40.8,
+        "p25": 19.775,
+        "p75": 65.825,
+        "mean": 52.14
+      },
+      "median_shot_s": {
+        "n": 88,
+        "median": 0.782,
+        "p25": 0.433,
+        "p75": 2.221,
+        "mean": 2.483
+      },
+      "asl_s": {
+        "n": 88,
+        "median": 1.404,
+        "p25": 0.859,
+        "p75": 2.676,
+        "mean": 3.051
+      },
+      "p10_shot_s": {
+        "n": 88,
+        "median": 0.27,
+        "p25": 0.1,
+        "p75": 0.7,
+        "mean": 0.939
+      },
+      "p90_shot_s": {
+        "n": 88,
+        "median": 2.697,
+        "p25": 1.532,
+        "p75": 4.395,
+        "mean": 5.493
+      },
+      "hook_cuts_first_3s": {
+        "n": 88,
+        "median": 1.0,
+        "p25": 0.0,
+        "p75": 2.0,
+        "mean": 1.568
+      },
+      "short_shot_share": {
+        "n": 88,
+        "median": 0.354,
+        "p25": 0.108,
+        "p75": 0.547,
+        "mean": 0.36
+      },
+      "white_flashes_per_min": {
+        "n": 88,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 2.646,
+        "mean": 2.458
+      },
+      "black_segments": {
+        "n": 88,
+        "median": 2.0,
+        "p25": 1.0,
+        "p75": 3.0,
+        "mean": 2.932
+      },
+      "blur_transition_share": {
+        "n": 88,
+        "median": 0.667,
+        "p25": 0.243,
+        "p75": 0.913,
+        "mean": 0.593
+      },
+      "zoom_transition_share": {
+        "n": 88,
+        "median": 0.333,
+        "p25": 0.109,
+        "p75": 0.5,
+        "mean": 0.335
+      },
+      "shake_index": {
+        "n": 88,
+        "median": 0.053,
+        "p25": 0.022,
+        "p75": 0.24,
+        "mean": 0.173
+      },
+      "zoom_in_frac": {
+        "n": 88,
+        "median": 0.109,
+        "p25": 0.048,
+        "p75": 0.218,
+        "mean": 0.138
+      },
+      "zoom_out_frac": {
+        "n": 88,
+        "median": 0.08,
+        "p25": 0.038,
+        "p75": 0.129,
+        "mean": 0.1
+      },
+      "motion_mean": {
+        "n": 88,
+        "median": 0.393,
+        "p25": 0.261,
+        "p75": 0.845,
+        "mean": 0.556
+      },
+      "brightness": {
+        "n": 88,
+        "median": 95.555,
+        "p25": 74.238,
+        "p75": 107.977,
+        "mean": 90.033
+      },
+      "contrast_std": {
+        "n": 88,
+        "median": 51.48,
+        "p25": 44.693,
+        "p75": 55.307,
+        "mean": 48.695
+      },
+      "black_level_p2": {
+        "n": 88,
+        "median": 14.145,
+        "p25": 9.81,
+        "p75": 18.883,
+        "mean": 14.0
+      },
+      "white_level_p98": {
+        "n": 88,
+        "median": 201.315,
+        "p25": 168.065,
+        "p75": 211.05,
+        "mean": 184.041
+      },
+      "saturation": {
+        "n": 88,
+        "median": 69.155,
+        "p25": 59.737,
+        "p75": 84.505,
+        "mean": 74.469
+      },
+      "warmth_r_minus_b": {
+        "n": 88,
+        "median": 8.22,
+        "p25": 1.45,
+        "p75": 17.418,
+        "mean": 10.583
+      },
+      "tint_g": {
+        "n": 88,
+        "median": -0.42,
+        "p25": -3.527,
+        "p75": 1.525,
+        "mean": -1.895
+      },
+      "teal_shadows": {
+        "n": 88,
+        "median": -2.005,
+        "p25": -7.893,
+        "p75": 0.247,
+        "mean": -3.97
+      },
+      "orange_highlights": {
+        "n": 87,
+        "median": 8.61,
+        "p25": 2.955,
+        "p75": 20.735,
+        "mean": 14.87
+      },
+      "letterbox_frac": {
+        "n": 88,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.038,
+        "mean": 0.047
+      },
+      "lufs": {
+        "n": 88,
+        "median": -13.15,
+        "p25": -14.825,
+        "p75": -9.6,
+        "mean": -Infinity
+      },
+      "peak_dbfs": {
+        "n": 88,
+        "median": 2.5,
+        "p25": 0.5,
+        "p75": 2.9,
+        "mean": -2.89
+      },
+      "tempo_bpm": {
+        "n": 88,
+        "median": 123.0,
+        "p25": 107.7,
+        "p75": 129.2,
+        "mean": 118.958
+      },
+      "cut_on_beat_frac": {
+        "n": 81,
+        "median": 0.271,
+        "p25": 0.2,
+        "p75": 0.364,
+        "mean": 0.303
+      },
+      "cut_on_beat_lift": {
+        "n": 77,
+        "median": -0.015,
+        "p25": -0.076,
+        "p75": 0.064,
+        "mean": 0.009
+      },
+      "cut_on_halfbeat_lift": {
+        "n": 77,
+        "median": -0.003,
+        "p25": -0.102,
+        "p75": 0.064,
+        "mean": -0.019
+      },
+      "beats_per_shot_median": {
+        "n": 77,
+        "median": 1.36,
+        "p25": 0.9,
+        "p75": 3.14,
+        "mean": 2.347
+      },
+      "fade_out": {
+        "n": 88,
+        "median": 1.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "mean": 0.716
+      },
+      "text_frac": {
+        "n": 88,
+        "median": 0.361,
+        "p25": 0.183,
+        "p75": 0.702,
+        "mean": 0.452
+      },
+      "text_cy_median": {
+        "n": 80,
+        "median": 0.497,
+        "p25": 0.329,
+        "p75": 0.531,
+        "mean": 0.445
+      },
+      "text_height_median": {
+        "n": 80,
+        "median": 0.049,
+        "p25": 0.039,
+        "p75": 0.067,
+        "mean": 0.077
+      },
+      "text_centered_frac": {
+        "n": 80,
+        "median": 0.5,
+        "p25": 0.261,
+        "p75": 0.794,
+        "mean": 0.517
+      },
+      "text_uppercase_frac": {
+        "n": 80,
+        "median": 0.395,
+        "p25": 0.222,
+        "p75": 0.779,
+        "mean": 0.497
+      },
+      "words_per_line": {
+        "n": 80,
+        "median": 1.0,
+        "p25": 1.0,
+        "p75": 2.0,
+        "mean": 1.488
+      },
+      "caption_like": {
+        "n": 88,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "mean": 0.443
+      },
+      "text_in_first_2s": {
+        "n": 88,
+        "median": 1.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "mean": 0.659
+      },
+      "text_in_last_2s": {
+        "n": 88,
+        "median": 1.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "mean": 0.591
+      },
+      "fps": {
+        "n": 88,
+        "median": 30.0,
+        "p25": 30.0,
+        "p75": 30.0,
+        "mean": 33.694
+      }
+    },
+    "orientation": {
+      "horizontal": 9,
+      "vertical": 78,
+      "square": 1
+    },
+    "resolution": {
+      "1080x1920": 68,
+      "1920x1080": 8,
+      "720x1280": 3,
+      "480x854": 2,
+      "2050x1080": 2
+    },
+    "fps": {
+      "30": 74,
+      "60": 10,
+      "24": 2,
+      "48": 1
+    },
+    "dominant_hues": {
+      "orange": 48,
+      "red": 38,
+      "azure": 29,
+      "cyan": 27,
+      "yellow": 16,
+      "blue": 8
+    },
+    "text_position_share": {
+      "top": 0.268,
+      "middle": 0.575,
+      "bottom": 0.158
+    },
+    "speech_languages": {}
+  },
+  "genres": {
+    "all": {
+      "videos": 33,
+      "metrics": {
+        "duration": {
+          "n": 33,
+          "median": 18.622,
+          "p25": 14.071,
+          "p75": 35.2,
+          "mean": 27.768
+        },
+        "cuts_per_min": {
+          "n": 33,
+          "median": 46.2,
+          "p25": 24.6,
+          "p75": 68.7,
+          "mean": 54.488
+        },
+        "median_shot_s": {
+          "n": 33,
+          "median": 0.767,
+          "p25": 0.433,
+          "p75": 2.033,
+          "mean": 1.6
+        },
+        "asl_s": {
+          "n": 33,
+          "median": 1.192,
+          "p25": 0.819,
+          "p75": 2.093,
+          "mean": 2.058
+        },
+        "p10_shot_s": {
+          "n": 33,
+          "median": 0.237,
+          "p25": 0.1,
+          "p75": 0.456,
+          "mean": 0.513
+        },
+        "p90_shot_s": {
+          "n": 33,
+          "median": 2.6,
+          "p25": 1.32,
+          "p75": 5.813,
+          "mean": 4.023
+        },
+        "hook_cuts_first_3s": {
+          "n": 33,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 2.0,
+          "mean": 1.455
+        },
+        "short_shot_share": {
+          "n": 33,
+          "median": 0.412,
+          "p25": 0.182,
+          "p75": 0.579,
+          "mean": 0.402
+        },
+        "white_flashes_per_min": {
+          "n": 33,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.981,
+          "mean": 1.378
+        },
+        "black_segments": {
+          "n": 33,
+          "median": 2.0,
+          "p25": 1.0,
+          "p75": 3.0,
+          "mean": 3.303
+        },
+        "blur_transition_share": {
+          "n": 33,
+          "median": 0.5,
+          "p25": 0.25,
+          "p75": 0.8,
+          "mean": 0.505
+        },
+        "zoom_transition_share": {
+          "n": 33,
+          "median": 0.292,
+          "p25": 0.143,
+          "p75": 0.5,
+          "mean": 0.327
+        },
+        "shake_index": {
+          "n": 33,
+          "median": 0.078,
+          "p25": 0.042,
+          "p75": 0.274,
+          "mean": 0.168
+        },
+        "zoom_in_frac": {
+          "n": 33,
+          "median": 0.177,
+          "p25": 0.107,
+          "p75": 0.232,
+          "mean": 0.167
+        },
+        "zoom_out_frac": {
+          "n": 33,
+          "median": 0.099,
+          "p25": 0.041,
+          "p75": 0.185,
+          "mean": 0.119
+        },
+        "motion_mean": {
+          "n": 33,
+          "median": 0.589,
+          "p25": 0.337,
+          "p75": 0.78,
+          "mean": 0.614
+        },
+        "brightness": {
+          "n": 33,
+          "median": 90.0,
+          "p25": 70.82,
+          "p75": 111.93,
+          "mean": 88.33
+        },
+        "contrast_std": {
+          "n": 33,
+          "median": 52.81,
+          "p25": 43.91,
+          "p75": 57.87,
+          "mean": 50.85
+        },
+        "black_level_p2": {
+          "n": 33,
+          "median": 10.81,
+          "p25": 7.61,
+          "p75": 15.13,
+          "mean": 11.536
+        },
+        "white_level_p98": {
+          "n": 33,
+          "median": 187.99,
+          "p25": 169.0,
+          "p75": 205.92,
+          "mean": 186.201
+        },
+        "saturation": {
+          "n": 33,
+          "median": 67.39,
+          "p25": 56.63,
+          "p75": 84.07,
+          "mean": 70.055
+        },
+        "warmth_r_minus_b": {
+          "n": 33,
+          "median": 6.79,
+          "p25": -0.45,
+          "p75": 14.93,
+          "mean": 5.389
+        },
+        "tint_g": {
+          "n": 33,
+          "median": 0.19,
+          "p25": -2.13,
+          "p75": 3.59,
+          "mean": 0.65
+        },
+        "teal_shadows": {
+          "n": 33,
+          "median": -0.41,
+          "p25": -6.14,
+          "p75": 4.82,
+          "mean": 0.27
+        },
+        "orange_highlights": {
+          "n": 32,
+          "median": 11.905,
+          "p25": 4.723,
+          "p75": 15.865,
+          "mean": 12.61
+        },
+        "letterbox_frac": {
+          "n": 33,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.034,
+          "mean": 0.058
+        },
+        "lufs": {
+          "n": 32,
+          "median": -12.55,
+          "p25": -14.55,
+          "p75": -9.95,
+          "mean": -12.012
+        },
+        "peak_dbfs": {
+          "n": 32,
+          "median": 2.65,
+          "p25": 1.0,
+          "p75": 3.3,
+          "mean": 2.016
+        },
+        "tempo_bpm": {
+          "n": 32,
+          "median": 117.5,
+          "p25": 105.625,
+          "p75": 129.2,
+          "mean": 119.05
+        },
+        "cut_on_beat_frac": {
+          "n": 32,
+          "median": 0.317,
+          "p25": 0.24,
+          "p75": 0.402,
+          "mean": 0.345
+        },
+        "cut_on_beat_lift": {
+          "n": 29,
+          "median": 0.02,
+          "p25": -0.079,
+          "p75": 0.088,
+          "mean": 0.015
+        },
+        "cut_on_halfbeat_lift": {
+          "n": 29,
+          "median": -0.003,
+          "p25": -0.066,
+          "p75": 0.064,
+          "mean": -0.02
+        },
+        "beats_per_shot_median": {
+          "n": 29,
+          "median": 1.1,
+          "p25": 0.85,
+          "p75": 2.01,
+          "mean": 2.109
+        },
+        "fade_out": {
+          "n": 32,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.656
+        },
+        "text_frac": {
+          "n": 33,
+          "median": 0.4,
+          "p25": 0.2,
+          "p75": 0.765,
+          "mean": 0.472
+        },
+        "text_cy_median": {
+          "n": 30,
+          "median": 0.483,
+          "p25": 0.334,
+          "p75": 0.525,
+          "mean": 0.446
+        },
+        "text_height_median": {
+          "n": 30,
+          "median": 0.052,
+          "p25": 0.047,
+          "p75": 0.068,
+          "mean": 0.064
+        },
+        "text_centered_frac": {
+          "n": 30,
+          "median": 0.534,
+          "p25": 0.374,
+          "p75": 0.786,
+          "mean": 0.553
+        },
+        "text_uppercase_frac": {
+          "n": 30,
+          "median": 0.604,
+          "p25": 0.302,
+          "p75": 0.908,
+          "mean": 0.572
+        },
+        "words_per_line": {
+          "n": 30,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.375,
+          "mean": 1.417
+        },
+        "caption_like": {
+          "n": 33,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.364
+        },
+        "text_in_first_2s": {
+          "n": 33,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.545
+        },
+        "text_in_last_2s": {
+          "n": 33,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.667
+        },
+        "fps": {
+          "n": 33,
+          "median": 30.0,
+          "p25": 30.0,
+          "p75": 30.07,
+          "mean": 35.201
+        }
+      },
+      "orientation": {
+        "vertical": 30,
+        "horizontal": 3
+      },
+      "resolution": {
+        "1080x1920": 27,
+        "480x854": 2,
+        "1920x1080": 1,
+        "2160x3840": 1,
+        "3840x2160": 1
+      },
+      "fps": {
+        "30": 25,
+        "60": 4,
+        "53": 1,
+        "36": 1
+      },
+      "dominant_hues": {
+        "orange": 17,
+        "azure": 14,
+        "cyan": 12,
+        "yellow": 10,
+        "red": 7,
+        "blue": 2
+      },
+      "text_position_share": {
+        "top": 0.285,
+        "middle": 0.518,
+        "bottom": 0.197
+      },
+      "speech_languages": {},
+      "exemplars": [
+        "IMG_4777.MOV",
+        "IMG_7438.MP4",
+        "IMG_5705.MP4",
+        "IMG_6558.MP4"
+      ],
+      "files": [
+        "Final_out.mp4",
+        "IMG_4050.MP4",
+        "IMG_4144.MP4",
+        "IMG_4250.MOV",
+        "IMG_4605.MOV",
+        "IMG_4648.MP4",
+        "IMG_4777.MOV",
+        "IMG_4797.MP4",
+        "IMG_5185.MP4",
+        "IMG_5231.MOV",
+        "IMG_5240.MP4",
+        "IMG_5626.MOV",
+        "IMG_5629.MP4",
+        "IMG_5705.MP4",
+        "IMG_5715.MOV",
+        "IMG_5766.MP4",
+        "IMG_5781.MP4",
+        "IMG_5816.MOV",
+        "IMG_5939.MOV",
+        "IMG_5941.MOV",
+        "IMG_5976.MOV",
+        "IMG_6305.MOV",
+        "IMG_6395.MOV",
+        "IMG_6558.MP4",
+        "IMG_6591.MP4",
+        "IMG_6856.MOV",
+        "IMG_6980.MOV",
+        "IMG_7004.MOV",
+        "IMG_7075.MP4",
+        "IMG_7201.MOV",
+        "IMG_7422.MP4",
+        "IMG_7438.MP4",
+        "IMG_7521.MP4"
+      ]
+    },
+    "event-recap": {
+      "videos": 23,
+      "metrics": {
+        "duration": {
+          "n": 23,
+          "median": 32.415,
+          "p25": 22.0,
+          "p75": 49.319,
+          "mean": 37.097
+        },
+        "cuts_per_min": {
+          "n": 23,
+          "median": 54.4,
+          "p25": 42.75,
+          "p75": 71.1,
+          "mean": 79.261
+        },
+        "median_shot_s": {
+          "n": 23,
+          "median": 0.733,
+          "p25": 0.433,
+          "p75": 1.1,
+          "mean": 0.892
+        },
+        "asl_s": {
+          "n": 23,
+          "median": 1.084,
+          "p25": 0.772,
+          "p75": 1.339,
+          "mean": 1.285
+        },
+        "p10_shot_s": {
+          "n": 23,
+          "median": 0.167,
+          "p25": 0.088,
+          "p75": 0.28,
+          "mean": 0.226
+        },
+        "p90_shot_s": {
+          "n": 23,
+          "median": 2.3,
+          "p25": 1.68,
+          "p75": 2.8,
+          "mean": 2.824
+        },
+        "hook_cuts_first_3s": {
+          "n": 23,
+          "median": 2.0,
+          "p25": 0.0,
+          "p75": 2.0,
+          "mean": 3.0
+        },
+        "short_shot_share": {
+          "n": 23,
+          "median": 0.387,
+          "p25": 0.31,
+          "p75": 0.56,
+          "mean": 0.428
+        },
+        "white_flashes_per_min": {
+          "n": 23,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.656,
+          "mean": 1.428
+        },
+        "black_segments": {
+          "n": 23,
+          "median": 3.0,
+          "p25": 1.5,
+          "p75": 4.5,
+          "mean": 3.217
+        },
+        "blur_transition_share": {
+          "n": 23,
+          "median": 0.714,
+          "p25": 0.497,
+          "p75": 0.899,
+          "mean": 0.674
+        },
+        "zoom_transition_share": {
+          "n": 23,
+          "median": 0.464,
+          "p25": 0.269,
+          "p75": 0.523,
+          "mean": 0.37
+        },
+        "shake_index": {
+          "n": 23,
+          "median": 0.122,
+          "p25": 0.03,
+          "p75": 0.632,
+          "mean": 0.299
+        },
+        "zoom_in_frac": {
+          "n": 23,
+          "median": 0.121,
+          "p25": 0.065,
+          "p75": 0.234,
+          "mean": 0.148
+        },
+        "zoom_out_frac": {
+          "n": 23,
+          "median": 0.094,
+          "p25": 0.048,
+          "p75": 0.168,
+          "mean": 0.14
+        },
+        "motion_mean": {
+          "n": 23,
+          "median": 0.656,
+          "p25": 0.293,
+          "p75": 0.935,
+          "mean": 0.703
+        },
+        "brightness": {
+          "n": 23,
+          "median": 88.3,
+          "p25": 76.695,
+          "p75": 100.615,
+          "mean": 88.484
+        },
+        "contrast_std": {
+          "n": 23,
+          "median": 49.87,
+          "p25": 44.795,
+          "p75": 54.115,
+          "mean": 48.573
+        },
+        "black_level_p2": {
+          "n": 23,
+          "median": 14.8,
+          "p25": 11.76,
+          "p75": 17.05,
+          "mean": 14.346
+        },
+        "white_level_p98": {
+          "n": 23,
+          "median": 186.48,
+          "p25": 168.475,
+          "p75": 209.235,
+          "mean": 185.009
+        },
+        "saturation": {
+          "n": 23,
+          "median": 78.14,
+          "p25": 72.6,
+          "p75": 89.77,
+          "mean": 86.469
+        },
+        "warmth_r_minus_b": {
+          "n": 23,
+          "median": 9.5,
+          "p25": 5.69,
+          "p75": 16.8,
+          "mean": 13.167
+        },
+        "tint_g": {
+          "n": 23,
+          "median": -3.67,
+          "p25": -5.065,
+          "p75": -0.46,
+          "mean": -5.148
+        },
+        "teal_shadows": {
+          "n": 23,
+          "median": -2.07,
+          "p25": -12.03,
+          "p75": 0.33,
+          "mean": -7.103
+        },
+        "orange_highlights": {
+          "n": 23,
+          "median": 14.11,
+          "p25": 7.745,
+          "p75": 26.055,
+          "mean": 20.361
+        },
+        "letterbox_frac": {
+          "n": 23,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.021,
+          "mean": 0.014
+        },
+        "lufs": {
+          "n": 23,
+          "median": -12.5,
+          "p25": -14.65,
+          "p75": -10.2,
+          "mean": -Infinity
+        },
+        "peak_dbfs": {
+          "n": 23,
+          "median": 2.5,
+          "p25": 1.2,
+          "p75": 3.1,
+          "mean": -5.796
+        },
+        "tempo_bpm": {
+          "n": 23,
+          "median": 117.5,
+          "p25": 105.85,
+          "p75": 132.6,
+          "mean": 117.126
+        },
+        "cut_on_beat_frac": {
+          "n": 22,
+          "median": 0.282,
+          "p25": 0.252,
+          "p75": 0.357,
+          "mean": 0.322
+        },
+        "cut_on_beat_lift": {
+          "n": 22,
+          "median": -0.012,
+          "p25": -0.048,
+          "p75": 0.068,
+          "mean": 0.036
+        },
+        "cut_on_halfbeat_lift": {
+          "n": 22,
+          "median": 0.016,
+          "p25": -0.024,
+          "p75": 0.076,
+          "mean": 0.036
+        },
+        "beats_per_shot_median": {
+          "n": 22,
+          "median": 1.37,
+          "p25": 0.85,
+          "p75": 2.282,
+          "mean": 1.82
+        },
+        "fade_out": {
+          "n": 23,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 0.826
+        },
+        "text_frac": {
+          "n": 23,
+          "median": 0.313,
+          "p25": 0.16,
+          "p75": 0.489,
+          "mean": 0.332
+        },
+        "text_cy_median": {
+          "n": 21,
+          "median": 0.419,
+          "p25": 0.327,
+          "p75": 0.5,
+          "mean": 0.416
+        },
+        "text_height_median": {
+          "n": 21,
+          "median": 0.048,
+          "p25": 0.034,
+          "p75": 0.09,
+          "mean": 0.084
+        },
+        "text_centered_frac": {
+          "n": 21,
+          "median": 0.358,
+          "p25": 0.154,
+          "p75": 0.517,
+          "mean": 0.363
+        },
+        "text_uppercase_frac": {
+          "n": 21,
+          "median": 0.486,
+          "p25": 0.331,
+          "p75": 0.765,
+          "mean": 0.545
+        },
+        "words_per_line": {
+          "n": 21,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.381
+        },
+        "caption_like": {
+          "n": 23,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.391
+        },
+        "text_in_first_2s": {
+          "n": 23,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.652
+        },
+        "text_in_last_2s": {
+          "n": 23,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.652
+        },
+        "fps": {
+          "n": 23,
+          "median": 30.0,
+          "p25": 30.0,
+          "p75": 30.0,
+          "mean": 33.369
+        }
+      },
+      "orientation": {
+        "vertical": 23
+      },
+      "resolution": {
+        "1080x1920": 19,
+        "720x1280": 2,
+        "2160x3840": 1,
+        "1920x1080": 1
+      },
+      "fps": {
+        "30": 20,
+        "60": 2,
+        "48": 1
+      },
+      "dominant_hues": {
+        "orange": 14,
+        "azure": 12,
+        "red": 7,
+        "cyan": 6,
+        "yellow": 3,
+        "blue": 3
+      },
+      "text_position_share": {
+        "top": 0.344,
+        "middle": 0.513,
+        "bottom": 0.144
+      },
+      "speech_languages": {},
+      "exemplars": [
+        "corrected video 2.mp4",
+        "Final edit 5.mp4",
+        "copy_015F5415-C1E1-4E39-A58C-65C0A3D41769.mov",
+        "Edit for dolis who participated in aws conference .mp4"
+      ],
+      "files": [
+        "0824 (3).mp4",
+        "0911 (1).mp4",
+        "A night to Remember.mp4.mp4",
+        "copy_015F5415-C1E1-4E39-A58C-65C0A3D41769.mov",
+        "corrected video 2.mp4",
+        "Da Boizzz.mp4",
+        "Da Boizzz(1).mp4",
+        "Day 1 Glimpse.mp4",
+        "DPIIT_Render_1.mp4",
+        "DPIIT_Render_2.mp4",
+        "Edit corrected.mp4",
+        "Edit for dolis who participated in aws conference .mp4",
+        "Edit for dolis who participated in aws conference  (1)(1).mp4",
+        "Final edit 5.mp4",
+        "final edit last.mp4",
+        "GFXO2648.MP4",
+        "IMG_1046.MP4",
+        "IMG_1320.MP4",
+        "IMG_1593.MP4",
+        "IMG_2491.MOV",
+        "IMG_3290.MOV",
+        "@r07qxo  - R⤓Download.MP4",
+        "@r07qxo  - R⤓Download(1).MP4"
+      ]
+    },
+    "birthday-tribute": {
+      "videos": 18,
+      "metrics": {
+        "duration": {
+          "n": 18,
+          "median": 18.584,
+          "p25": 13.667,
+          "p75": 40.286,
+          "mean": 71.758
+        },
+        "cuts_per_min": {
+          "n": 18,
+          "median": 36.9,
+          "p25": 18.825,
+          "p75": 43.0,
+          "mean": 37.7
+        },
+        "median_shot_s": {
+          "n": 18,
+          "median": 0.899,
+          "p25": 0.437,
+          "p75": 2.288,
+          "mean": 1.686
+        },
+        "asl_s": {
+          "n": 18,
+          "median": 1.556,
+          "p25": 1.313,
+          "p75": 2.678,
+          "mean": 2.795
+        },
+        "p10_shot_s": {
+          "n": 18,
+          "median": 0.433,
+          "p25": 0.157,
+          "p75": 1.192,
+          "mean": 0.79
+        },
+        "p90_shot_s": {
+          "n": 18,
+          "median": 2.75,
+          "p25": 2.195,
+          "p75": 3.65,
+          "mean": 5.536
+        },
+        "hook_cuts_first_3s": {
+          "n": 18,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 1.056
+        },
+        "short_shot_share": {
+          "n": 18,
+          "median": 0.31,
+          "p25": 0.0,
+          "p75": 0.516,
+          "mean": 0.29
+        },
+        "white_flashes_per_min": {
+          "n": 18,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 5.232,
+          "mean": 1.96
+        },
+        "black_segments": {
+          "n": 18,
+          "median": 2.0,
+          "p25": 1.0,
+          "p75": 2.75,
+          "mean": 3.722
+        },
+        "blur_transition_share": {
+          "n": 18,
+          "median": 0.735,
+          "p25": 0.145,
+          "p75": 0.96,
+          "mean": 0.584
+        },
+        "zoom_transition_share": {
+          "n": 18,
+          "median": 0.31,
+          "p25": 0.149,
+          "p75": 0.4,
+          "mean": 0.312
+        },
+        "shake_index": {
+          "n": 18,
+          "median": 0.014,
+          "p25": 0.0,
+          "p75": 0.043,
+          "mean": 0.036
+        },
+        "zoom_in_frac": {
+          "n": 18,
+          "median": 0.044,
+          "p25": 0.026,
+          "p75": 0.052,
+          "mean": 0.057
+        },
+        "zoom_out_frac": {
+          "n": 18,
+          "median": 0.042,
+          "p25": 0.035,
+          "p75": 0.047,
+          "mean": 0.055
+        },
+        "motion_mean": {
+          "n": 18,
+          "median": 0.298,
+          "p25": 0.115,
+          "p75": 0.367,
+          "mean": 0.299
+        },
+        "brightness": {
+          "n": 18,
+          "median": 103.8,
+          "p25": 88.5,
+          "p75": 115.545,
+          "mean": 96.446
+        },
+        "contrast_std": {
+          "n": 18,
+          "median": 55.015,
+          "p25": 48.935,
+          "p75": 60.568,
+          "mean": 53.251
+        },
+        "black_level_p2": {
+          "n": 18,
+          "median": 18.96,
+          "p25": 6.882,
+          "p75": 20.113,
+          "mean": 16.491
+        },
+        "white_level_p98": {
+          "n": 18,
+          "median": 205.565,
+          "p25": 188.338,
+          "p75": 212.395,
+          "mean": 194.176
+        },
+        "saturation": {
+          "n": 18,
+          "median": 65.16,
+          "p25": 60.5,
+          "p75": 66.545,
+          "mean": 62.556
+        },
+        "warmth_r_minus_b": {
+          "n": 18,
+          "median": 13.67,
+          "p25": 9.888,
+          "p75": 19.895,
+          "mean": 13.947
+        },
+        "tint_g": {
+          "n": 18,
+          "median": -0.59,
+          "p25": -3.525,
+          "p75": 0.2,
+          "mean": -1.356
+        },
+        "teal_shadows": {
+          "n": 18,
+          "median": -2.855,
+          "p25": -7.412,
+          "p75": -0.557,
+          "mean": -3.245
+        },
+        "orange_highlights": {
+          "n": 18,
+          "median": 20.75,
+          "p25": 11.693,
+          "p75": 23.433,
+          "mean": 18.47
+        },
+        "letterbox_frac": {
+          "n": 18,
+          "median": 0.057,
+          "p25": 0.0,
+          "p75": 0.226,
+          "mean": 0.152
+        },
+        "lufs": {
+          "n": 18,
+          "median": -11.0,
+          "p25": -14.05,
+          "p75": -9.3,
+          "mean": -12.194
+        },
+        "peak_dbfs": {
+          "n": 18,
+          "median": 2.75,
+          "p25": 2.325,
+          "p75": 3.075,
+          "mean": 2.322
+        },
+        "tempo_bpm": {
+          "n": 18,
+          "median": 123.0,
+          "p25": 107.7,
+          "p75": 127.65,
+          "mean": 119.3
+        },
+        "cut_on_beat_frac": {
+          "n": 18,
+          "median": 0.325,
+          "p25": 0.146,
+          "p75": 0.433,
+          "mean": 0.322
+        },
+        "cut_on_beat_lift": {
+          "n": 17,
+          "median": 0.046,
+          "p25": -0.076,
+          "p75": 0.113,
+          "mean": 0.066
+        },
+        "cut_on_halfbeat_lift": {
+          "n": 17,
+          "median": 0.069,
+          "p25": -0.102,
+          "p75": 0.226,
+          "mean": 0.04
+        },
+        "beats_per_shot_median": {
+          "n": 17,
+          "median": 1.73,
+          "p25": 1.09,
+          "p75": 4.16,
+          "mean": 2.991
+        },
+        "fade_out": {
+          "n": 18,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.667
+        },
+        "text_frac": {
+          "n": 18,
+          "median": 0.48,
+          "p25": 0.034,
+          "p75": 0.923,
+          "mean": 0.499
+        },
+        "text_cy_median": {
+          "n": 14,
+          "median": 0.36,
+          "p25": 0.246,
+          "p75": 0.505,
+          "mean": 0.373
+        },
+        "text_height_median": {
+          "n": 14,
+          "median": 0.051,
+          "p25": 0.043,
+          "p75": 0.067,
+          "mean": 0.053
+        },
+        "text_centered_frac": {
+          "n": 14,
+          "median": 0.478,
+          "p25": 0.26,
+          "p75": 0.584,
+          "mean": 0.464
+        },
+        "text_uppercase_frac": {
+          "n": 14,
+          "median": 0.232,
+          "p25": 0.175,
+          "p75": 0.555,
+          "mean": 0.371
+        },
+        "words_per_line": {
+          "n": 14,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.5
+        },
+        "caption_like": {
+          "n": 18,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.556
+        },
+        "text_in_first_2s": {
+          "n": 18,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.556
+        },
+        "text_in_last_2s": {
+          "n": 18,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.556
+        },
+        "fps": {
+          "n": 18,
+          "median": 30.0,
+          "p25": 30.0,
+          "p75": 30.0,
+          "mean": 33.337
+        }
+      },
+      "orientation": {
+        "vertical": 18
+      },
+      "resolution": {
+        "1080x1920": 17,
+        "480x854": 1
+      },
+      "fps": {
+        "30": 16,
+        "60": 2
+      },
+      "dominant_hues": {
+        "red": 15,
+        "orange": 12,
+        "yellow": 3,
+        "azure": 2,
+        "cyan": 2,
+        "blue": 2
+      },
+      "text_position_share": {
+        "top": 0.418,
+        "middle": 0.415,
+        "bottom": 0.167
+      },
+      "speech_languages": {},
+      "exemplars": [
+        "Final_text.mp4",
+        "1028(3).mov",
+        "1028(2).mov",
+        "1028(1).mov"
+      ],
+      "files": [
+        "0603.mp4",
+        "0603(1).mp4",
+        "1028.mov",
+        "1028(1).mov",
+        "1028(2).mov",
+        "1028(3).mov",
+        "BAHK4337.MP4",
+        "COKL6277.MP4",
+        "Final Edit_killswitch Lullaby.mp4",
+        "Final_text.mp4",
+        "For Janane.mov",
+        "hAPPY bIRTHDAY dORR.mp4",
+        "Happy Birthday Janane.mp4",
+        "Happy Birthday Sri.mov",
+        "IMG_2311.MP4",
+        "IMG_3038.MOV",
+        "IMG_3039.MOV",
+        "IMG_3053.MOV"
+      ]
+    },
+    "cinematic-montage": {
+      "videos": 17,
+      "metrics": {
+        "duration": {
+          "n": 17,
+          "median": 18.9,
+          "p25": 15.605,
+          "p75": 23.033,
+          "mean": 20.245
+        },
+        "cuts_per_min": {
+          "n": 17,
+          "median": 31.2,
+          "p25": 19.8,
+          "p75": 60.3,
+          "mean": 40.318
+        },
+        "median_shot_s": {
+          "n": 17,
+          "median": 0.7,
+          "p25": 0.4,
+          "p75": 2.633,
+          "mean": 2.194
+        },
+        "asl_s": {
+          "n": 17,
+          "median": 1.779,
+          "p25": 0.945,
+          "p75": 2.65,
+          "mean": 2.649
+        },
+        "p10_shot_s": {
+          "n": 17,
+          "median": 0.4,
+          "p25": 0.1,
+          "p75": 1.2,
+          "mean": 1.633
+        },
+        "p90_shot_s": {
+          "n": 17,
+          "median": 2.727,
+          "p25": 1.45,
+          "p75": 3.933,
+          "mean": 3.702
+        },
+        "hook_cuts_first_3s": {
+          "n": 17,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.941
+        },
+        "short_shot_share": {
+          "n": 17,
+          "median": 0.176,
+          "p25": 0.0,
+          "p75": 0.571,
+          "mean": 0.285
+        },
+        "white_flashes_per_min": {
+          "n": 17,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.77
+        },
+        "black_segments": {
+          "n": 17,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 3.0,
+          "mean": 2.765
+        },
+        "blur_transition_share": {
+          "n": 17,
+          "median": 0.667,
+          "p25": 0.2,
+          "p75": 0.895,
+          "mean": 0.532
+        },
+        "zoom_transition_share": {
+          "n": 17,
+          "median": 0.4,
+          "p25": 0.15,
+          "p75": 0.5,
+          "mean": 0.386
+        },
+        "shake_index": {
+          "n": 17,
+          "median": 0.112,
+          "p25": 0.05,
+          "p75": 0.326,
+          "mean": 0.179
+        },
+        "zoom_in_frac": {
+          "n": 17,
+          "median": 0.147,
+          "p25": 0.11,
+          "p75": 0.24,
+          "mean": 0.171
+        },
+        "zoom_out_frac": {
+          "n": 17,
+          "median": 0.1,
+          "p25": 0.062,
+          "p75": 0.138,
+          "mean": 0.112
+        },
+        "motion_mean": {
+          "n": 17,
+          "median": 0.558,
+          "p25": 0.302,
+          "p75": 0.842,
+          "mean": 0.625
+        },
+        "brightness": {
+          "n": 17,
+          "median": 99.47,
+          "p25": 67.51,
+          "p75": 107.83,
+          "mean": 91.435
+        },
+        "contrast_std": {
+          "n": 17,
+          "median": 50.99,
+          "p25": 48.97,
+          "p75": 53.29,
+          "mean": 50.279
+        },
+        "black_level_p2": {
+          "n": 17,
+          "median": 14.16,
+          "p25": 8.34,
+          "p75": 21.36,
+          "mean": 14.609
+        },
+        "white_level_p98": {
+          "n": 17,
+          "median": 201.57,
+          "p25": 168.32,
+          "p75": 211.31,
+          "mean": 187.954
+        },
+        "saturation": {
+          "n": 17,
+          "median": 65.99,
+          "p25": 54.4,
+          "p75": 78.52,
+          "mean": 66.196
+        },
+        "warmth_r_minus_b": {
+          "n": 17,
+          "median": 0.91,
+          "p25": -4.36,
+          "p75": 4.1,
+          "mean": 1.377
+        },
+        "tint_g": {
+          "n": 17,
+          "median": 1.44,
+          "p25": 0.37,
+          "p75": 2.28,
+          "mean": 1.815
+        },
+        "teal_shadows": {
+          "n": 17,
+          "median": -0.64,
+          "p25": -2.61,
+          "p75": 2.04,
+          "mean": 1.638
+        },
+        "orange_highlights": {
+          "n": 17,
+          "median": 2.72,
+          "p25": -9.59,
+          "p75": 5.79,
+          "mean": 1.774
+        },
+        "letterbox_frac": {
+          "n": 17,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.013
+        },
+        "lufs": {
+          "n": 17,
+          "median": -12.8,
+          "p25": -14.8,
+          "p75": -9.6,
+          "mean": -12.971
+        },
+        "peak_dbfs": {
+          "n": 17,
+          "median": 2.5,
+          "p25": 0.9,
+          "p75": 2.7,
+          "mean": 0.924
+        },
+        "tempo_bpm": {
+          "n": 17,
+          "median": 117.5,
+          "p25": 107.7,
+          "p75": 129.2,
+          "mean": 114.682
+        },
+        "cut_on_beat_frac": {
+          "n": 16,
+          "median": 0.25,
+          "p25": 0.186,
+          "p75": 0.286,
+          "mean": 0.241
+        },
+        "cut_on_beat_lift": {
+          "n": 16,
+          "median": -0.022,
+          "p25": -0.103,
+          "p75": 0.027,
+          "mean": -0.026
+        },
+        "cut_on_halfbeat_lift": {
+          "n": 16,
+          "median": -0.003,
+          "p25": -0.095,
+          "p75": 0.053,
+          "mean": -0.005
+        },
+        "beats_per_shot_median": {
+          "n": 16,
+          "median": 1.185,
+          "p25": 0.647,
+          "p75": 4.055,
+          "mean": 2.499
+        },
+        "fade_out": {
+          "n": 17,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.588
+        },
+        "text_frac": {
+          "n": 17,
+          "median": 0.208,
+          "p25": 0.143,
+          "p75": 0.562,
+          "mean": 0.343
+        },
+        "text_cy_median": {
+          "n": 15,
+          "median": 0.536,
+          "p25": 0.497,
+          "p75": 0.565,
+          "mean": 0.525
+        },
+        "text_height_median": {
+          "n": 15,
+          "median": 0.041,
+          "p25": 0.034,
+          "p75": 0.052,
+          "mean": 0.05
+        },
+        "text_centered_frac": {
+          "n": 15,
+          "median": 0.778,
+          "p25": 0.438,
+          "p75": 0.8,
+          "mean": 0.675
+        },
+        "text_uppercase_frac": {
+          "n": 15,
+          "median": 0.365,
+          "p25": 0.132,
+          "p75": 1.0,
+          "mean": 0.533
+        },
+        "words_per_line": {
+          "n": 15,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.25,
+          "mean": 1.5
+        },
+        "caption_like": {
+          "n": 17,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.235
+        },
+        "text_in_first_2s": {
+          "n": 17,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.647
+        },
+        "text_in_last_2s": {
+          "n": 17,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.353
+        },
+        "fps": {
+          "n": 17,
+          "median": 30.0,
+          "p25": 30.0,
+          "p75": 30.0,
+          "mean": 37.036
+        }
+      },
+      "orientation": {
+        "vertical": 16,
+        "horizontal": 1
+      },
+      "resolution": {
+        "1080x1920": 14,
+        "480x854": 1,
+        "1920x1080": 1,
+        "1584x2816": 1
+      },
+      "fps": {
+        "30": 13,
+        "60": 4
+      },
+      "dominant_hues": {
+        "cyan": 9,
+        "orange": 8,
+        "yellow": 5,
+        "azure": 4,
+        "lime": 3,
+        "red": 2
+      },
+      "text_position_share": {
+        "top": 0.079,
+        "middle": 0.735,
+        "bottom": 0.187
+      },
+      "speech_languages": {},
+      "exemplars": [
+        "Car drift.mp4",
+        "1031.mov",
+        "1207.mp4",
+        "Comp 1_2.mp4"
+      ],
+      "files": [
+        "0424.mp4",
+        "1031.mov",
+        "1122.mov",
+        "1122(1).mp4",
+        "1201.mp4",
+        "1207.mp4",
+        "2EF5EF99-56EF-4495-93FB-9AA9FAEDEFAF.MP4",
+        "Car drift.mp4",
+        "Carguy_Exploring.mp4",
+        "Comp 1_2.mp4",
+        "copy_58A1CD60-4B57-4F99-AD5B-BD115427CE89.mov",
+        "edit duke 200.mp4",
+        "final out(1).mp4",
+        "Hycross.mp4",
+        "Hyundai Verna_Edit_final.mp4",
+        "IMG_1167.MOV",
+        "IMG_3798(1).MOV"
+      ]
+    },
+    "raw-clip": {
+      "videos": 15,
+      "metrics": {
+        "duration": {
+          "n": 15,
+          "median": 15.0,
+          "p25": 11.703,
+          "p75": 19.864,
+          "mean": 43.323
+        },
+        "cuts_per_min": {
+          "n": 15,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.4,
+          "mean": 1.407
+        },
+        "median_shot_s": {
+          "n": 15,
+          "median": 11.7,
+          "p25": 9.117,
+          "p75": 14.966,
+          "mean": 40.429
+        },
+        "asl_s": {
+          "n": 15,
+          "median": 11.7,
+          "p25": 9.117,
+          "p75": 14.966,
+          "mean": 40.601
+        },
+        "p10_shot_s": {
+          "n": 15,
+          "median": 11.7,
+          "p25": 2.386,
+          "p75": 14.966,
+          "mean": 39.124
+        },
+        "p90_shot_s": {
+          "n": 15,
+          "median": 11.7,
+          "p25": 11.7,
+          "p75": 18.363,
+          "mean": 42.146
+        },
+        "hook_cuts_first_3s": {
+          "n": 15,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.067
+        },
+        "short_shot_share": {
+          "n": 15,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.033
+        },
+        "white_flashes_per_min": {
+          "n": 15,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.513
+        },
+        "black_segments": {
+          "n": 15,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.133
+        },
+        "blur_transition_share": {
+          "n": 15,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.2
+        },
+        "zoom_transition_share": {
+          "n": 15,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.033
+        },
+        "shake_index": {
+          "n": 15,
+          "median": 0.053,
+          "p25": 0.016,
+          "p75": 0.155,
+          "mean": 0.127
+        },
+        "zoom_in_frac": {
+          "n": 15,
+          "median": 0.088,
+          "p25": 0.0,
+          "p75": 0.187,
+          "mean": 0.103
+        },
+        "zoom_out_frac": {
+          "n": 15,
+          "median": 0.013,
+          "p25": 0.0,
+          "p75": 0.176,
+          "mean": 0.104
+        },
+        "motion_mean": {
+          "n": 15,
+          "median": 0.381,
+          "p25": 0.117,
+          "p75": 0.886,
+          "mean": 0.531
+        },
+        "brightness": {
+          "n": 15,
+          "median": 121.83,
+          "p25": 102.885,
+          "p75": 133.225,
+          "mean": 115.039
+        },
+        "contrast_std": {
+          "n": 15,
+          "median": 57.33,
+          "p25": 52.55,
+          "p75": 62.47,
+          "mean": 58.113
+        },
+        "black_level_p2": {
+          "n": 15,
+          "median": 11.1,
+          "p25": 6.245,
+          "p75": 14.41,
+          "mean": 13.206
+        },
+        "white_level_p98": {
+          "n": 15,
+          "median": 211.82,
+          "p25": 194.17,
+          "p75": 225.23,
+          "mean": 207.132
+        },
+        "saturation": {
+          "n": 15,
+          "median": 64.39,
+          "p25": 53.31,
+          "p75": 76.63,
+          "mean": 65.172
+        },
+        "warmth_r_minus_b": {
+          "n": 15,
+          "median": -6.86,
+          "p25": -18.62,
+          "p75": 6.66,
+          "mean": -6.622
+        },
+        "tint_g": {
+          "n": 15,
+          "median": 0.16,
+          "p25": -3.575,
+          "p75": 3.25,
+          "mean": 0.149
+        },
+        "teal_shadows": {
+          "n": 15,
+          "median": 3.99,
+          "p25": -10.99,
+          "p75": 13.94,
+          "mean": 4.022
+        },
+        "orange_highlights": {
+          "n": 15,
+          "median": -14.99,
+          "p25": -27.87,
+          "p75": 9.205,
+          "mean": -11.105
+        },
+        "letterbox_frac": {
+          "n": 15,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.0
+        },
+        "lufs": {
+          "n": 15,
+          "median": -30.7,
+          "p25": -30.7,
+          "p75": -16.95,
+          "mean": -Infinity
+        },
+        "peak_dbfs": {
+          "n": 15,
+          "median": -12.5,
+          "p25": -12.5,
+          "p75": 1.2,
+          "mean": -18.227
+        },
+        "tempo_bpm": {
+          "n": 15,
+          "median": 112.3,
+          "p25": 112.3,
+          "p75": 117.5,
+          "mean": 108.06
+        },
+        "cut_on_beat_frac": {
+          "n": 3,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.25,
+          "mean": 0.167
+        },
+        "fade_out": {
+          "n": 15,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.533
+        },
+        "text_frac": {
+          "n": 15,
+          "median": 0.369,
+          "p25": 0.004,
+          "p75": 1.0,
+          "mean": 0.513
+        },
+        "text_cy_median": {
+          "n": 11,
+          "median": 0.708,
+          "p25": 0.708,
+          "p75": 0.771,
+          "mean": 0.715
+        },
+        "text_height_median": {
+          "n": 11,
+          "median": 0.036,
+          "p25": 0.036,
+          "p75": 0.043,
+          "mean": 0.049
+        },
+        "text_centered_frac": {
+          "n": 11,
+          "median": 0.095,
+          "p25": 0.066,
+          "p75": 0.103,
+          "mean": 0.098
+        },
+        "text_uppercase_frac": {
+          "n": 11,
+          "median": 1.0,
+          "p25": 0.824,
+          "p75": 1.0,
+          "mean": 0.865
+        },
+        "words_per_line": {
+          "n": 11,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "caption_like": {
+          "n": 15,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.333
+        },
+        "text_in_first_2s": {
+          "n": 15,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.533
+        },
+        "text_in_last_2s": {
+          "n": 15,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.533
+        },
+        "fps": {
+          "n": 15,
+          "median": 30.0,
+          "p25": 30.0,
+          "p75": 30.0,
+          "mean": 30.0
+        }
+      },
+      "orientation": {
+        "horizontal": 2,
+        "vertical": 13
+      },
+      "resolution": {
+        "1080x1920": 11,
+        "1920x1080": 2,
+        "1440x1080": 1,
+        "480x854": 1
+      },
+      "fps": {
+        "30": 15
+      },
+      "dominant_hues": {
+        "cyan": 7,
+        "azure": 6,
+        "red": 4,
+        "spring": 3,
+        "blue": 2,
+        "orange": 2
+      },
+      "text_position_share": {
+        "top": 0.052,
+        "middle": 0.079,
+        "bottom": 0.87
+      },
+      "speech_languages": {},
+      "exemplars": [
+        "1001.mp4",
+        "0827.mov",
+        "1204_2.mp4",
+        "1204_3.mp4"
+      ],
+      "files": [
+        "0105.mp4",
+        "0827.mov",
+        "0924.mov",
+        "1001.mp4",
+        "1002.mov",
+        "1016.mov",
+        "1204_1.mp4",
+        "1204_2.mp4",
+        "1204_3.mp4",
+        "1204_4.mp4",
+        "1204_5.mp4",
+        "1204_6.mp4",
+        "director rocked whole social media shocked.mp4",
+        "edit_1.mp4",
+        "IMG_1078.MOV"
+      ]
+    },
+    "fan-edit": {
+      "videos": 11,
+      "metrics": {
+        "duration": {
+          "n": 11,
+          "median": 14.75,
+          "p25": 12.98,
+          "p75": 14.884,
+          "mean": 15.526
+        },
+        "cuts_per_min": {
+          "n": 11,
+          "median": 77.3,
+          "p25": 50.5,
+          "p75": 106.8,
+          "mean": 74.873
+        },
+        "median_shot_s": {
+          "n": 11,
+          "median": 0.533,
+          "p25": 0.35,
+          "p75": 0.583,
+          "mean": 0.699
+        },
+        "asl_s": {
+          "n": 11,
+          "median": 0.729,
+          "p25": 0.543,
+          "p75": 1.31,
+          "mean": 1.092
+        },
+        "p10_shot_s": {
+          "n": 11,
+          "median": 0.327,
+          "p25": 0.067,
+          "p75": 0.334,
+          "mean": 0.318
+        },
+        "p90_shot_s": {
+          "n": 11,
+          "median": 1.288,
+          "p25": 1.24,
+          "p75": 2.2,
+          "mean": 1.931
+        },
+        "hook_cuts_first_3s": {
+          "n": 11,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 2.5,
+          "mean": 1.091
+        },
+        "short_shot_share": {
+          "n": 11,
+          "median": 0.412,
+          "p25": 0.272,
+          "p75": 0.701,
+          "mean": 0.44
+        },
+        "white_flashes_per_min": {
+          "n": 11,
+          "median": 4.83,
+          "p25": 0.0,
+          "p75": 8.058,
+          "mean": 9.179
+        },
+        "black_segments": {
+          "n": 11,
+          "median": 1.0,
+          "p25": 0.5,
+          "p75": 2.0,
+          "mean": 1.818
+        },
+        "blur_transition_share": {
+          "n": 11,
+          "median": 0.5,
+          "p25": 0.192,
+          "p75": 0.767,
+          "mean": 0.49
+        },
+        "zoom_transition_share": {
+          "n": 11,
+          "median": 0.438,
+          "p25": 0.403,
+          "p75": 0.622,
+          "mean": 0.527
+        },
+        "shake_index": {
+          "n": 11,
+          "median": 0.112,
+          "p25": 0.059,
+          "p75": 0.487,
+          "mean": 0.268
+        },
+        "zoom_in_frac": {
+          "n": 11,
+          "median": 0.223,
+          "p25": 0.2,
+          "p75": 0.321,
+          "mean": 0.251
+        },
+        "zoom_out_frac": {
+          "n": 11,
+          "median": 0.1,
+          "p25": 0.081,
+          "p75": 0.114,
+          "mean": 0.095
+        },
+        "motion_mean": {
+          "n": 11,
+          "median": 0.879,
+          "p25": 0.67,
+          "p75": 1.015,
+          "mean": 0.849
+        },
+        "brightness": {
+          "n": 11,
+          "median": 100.94,
+          "p25": 100.375,
+          "p75": 111.845,
+          "mean": 101.271
+        },
+        "contrast_std": {
+          "n": 11,
+          "median": 55.03,
+          "p25": 53.82,
+          "p75": 56.385,
+          "mean": 53.084
+        },
+        "black_level_p2": {
+          "n": 11,
+          "median": 11.0,
+          "p25": 10.045,
+          "p75": 16.93,
+          "mean": 14.283
+        },
+        "white_level_p98": {
+          "n": 11,
+          "median": 206.36,
+          "p25": 204.105,
+          "p75": 213.255,
+          "mean": 201.875
+        },
+        "saturation": {
+          "n": 11,
+          "median": 81.24,
+          "p25": 70.445,
+          "p75": 85.7,
+          "mean": 77.631
+        },
+        "warmth_r_minus_b": {
+          "n": 11,
+          "median": 5.73,
+          "p25": 0.59,
+          "p75": 31.415,
+          "mean": 10.281
+        },
+        "tint_g": {
+          "n": 11,
+          "median": -0.91,
+          "p25": -9.18,
+          "p75": 1.175,
+          "mean": -2.788
+        },
+        "teal_shadows": {
+          "n": 11,
+          "median": -1.47,
+          "p25": -12.65,
+          "p75": 3.1,
+          "mean": -0.655
+        },
+        "orange_highlights": {
+          "n": 11,
+          "median": 4.85,
+          "p25": 3.64,
+          "p75": 7.09,
+          "mean": 5.812
+        },
+        "letterbox_frac": {
+          "n": 11,
+          "median": 0.001,
+          "p25": 0.0,
+          "p75": 0.056,
+          "mean": 0.029
+        },
+        "lufs": {
+          "n": 11,
+          "median": -14.7,
+          "p25": -20.45,
+          "p75": -14.55,
+          "mean": -17.064
+        },
+        "peak_dbfs": {
+          "n": 11,
+          "median": 2.3,
+          "p25": -6.0,
+          "p75": 2.65,
+          "mean": -1.209
+        },
+        "tempo_bpm": {
+          "n": 11,
+          "median": 129.2,
+          "p25": 123.35,
+          "p75": 161.5,
+          "mean": 136.536
+        },
+        "cut_on_beat_frac": {
+          "n": 11,
+          "median": 0.28,
+          "p25": 0.25,
+          "p75": 0.356,
+          "mean": 0.278
+        },
+        "cut_on_beat_lift": {
+          "n": 11,
+          "median": -0.051,
+          "p25": -0.06,
+          "p75": -0.021,
+          "mean": -0.041
+        },
+        "cut_on_halfbeat_lift": {
+          "n": 11,
+          "median": -0.159,
+          "p25": -0.317,
+          "p75": -0.008,
+          "mean": -0.156
+        },
+        "beats_per_shot_median": {
+          "n": 11,
+          "median": 0.99,
+          "p25": 0.94,
+          "p75": 1.22,
+          "mean": 1.581
+        },
+        "fade_out": {
+          "n": 11,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "text_frac": {
+          "n": 11,
+          "median": 0.667,
+          "p25": 0.24,
+          "p75": 0.755,
+          "mean": 0.511
+        },
+        "text_cy_median": {
+          "n": 11,
+          "median": 0.531,
+          "p25": 0.497,
+          "p75": 0.55,
+          "mean": 0.522
+        },
+        "text_height_median": {
+          "n": 11,
+          "median": 0.047,
+          "p25": 0.039,
+          "p75": 0.049,
+          "mean": 0.053
+        },
+        "text_centered_frac": {
+          "n": 11,
+          "median": 0.314,
+          "p25": 0.211,
+          "p75": 0.653,
+          "mean": 0.445
+        },
+        "text_uppercase_frac": {
+          "n": 11,
+          "median": 0.705,
+          "p25": 0.29,
+          "p75": 0.867,
+          "mean": 0.597
+        },
+        "words_per_line": {
+          "n": 11,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.25,
+          "mean": 1.227
+        },
+        "caption_like": {
+          "n": 11,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.545
+        },
+        "text_in_first_2s": {
+          "n": 11,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 0.818
+        },
+        "text_in_last_2s": {
+          "n": 11,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.545
+        },
+        "fps": {
+          "n": 11,
+          "median": 30.0,
+          "p25": 30.0,
+          "p75": 30.0,
+          "mean": 29.452
+        }
+      },
+      "orientation": {
+        "vertical": 9,
+        "horizontal": 1,
+        "square": 1
+      },
+      "resolution": {
+        "1080x1920": 8,
+        "1920x1080": 1,
+        "720x720": 1,
+        "2160x3840": 1
+      },
+      "fps": {
+        "30": 10,
+        "24": 1
+      },
+      "dominant_hues": {
+        "azure": 6,
+        "red": 4,
+        "cyan": 4,
+        "orange": 3,
+        "yellow": 2,
+        "green": 1
+      },
+      "text_position_share": {
+        "top": 0.245,
+        "middle": 0.557,
+        "bottom": 0.198
+      },
+      "speech_languages": {},
+      "exemplars": [
+        "EC742931-8353-4528-BDA1-B429D3FDC4B7.mov",
+        "Final Edit Motive.mp4",
+        "Fied out ah da thambi...hmmm.mp4",
+        "Field out ah thambi.mp4"
+      ],
+      "files": [
+        "0522 (1).mp4",
+        "0621.mp4",
+        "A Random Edit.mp4",
+        "@aditya.nsr_SpideyEdit (1).mp4",
+        "ColorGraded_jerushaedit.mp4",
+        "EC742931-8353-4528-BDA1-B429D3FDC4B7.mov",
+        "edit.mp4",
+        "edit unfinished.mp4",
+        "Fied out ah da thambi...hmmm.mp4",
+        "Field out ah thambi.mp4",
+        "Final Edit Motive.mp4"
+      ]
+    },
+    "meme-comedy": {
+      "videos": 9,
+      "metrics": {
+        "duration": {
+          "n": 9,
+          "median": 17.983,
+          "p25": 15.302,
+          "p75": 25.85,
+          "mean": 22.084
+        },
+        "cuts_per_min": {
+          "n": 9,
+          "median": 21.7,
+          "p25": 7.5,
+          "p75": 32.4,
+          "mean": 40.633
+        },
+        "median_shot_s": {
+          "n": 9,
+          "median": 2.133,
+          "p25": 0.767,
+          "p75": 3.517,
+          "mean": 3.467
+        },
+        "asl_s": {
+          "n": 9,
+          "median": 2.417,
+          "p25": 1.799,
+          "p75": 4.0,
+          "mean": 3.808
+        },
+        "p10_shot_s": {
+          "n": 9,
+          "median": 0.467,
+          "p25": 0.237,
+          "p75": 2.267,
+          "mean": 1.586
+        },
+        "p90_shot_s": {
+          "n": 9,
+          "median": 4.873,
+          "p25": 2.957,
+          "p75": 5.733,
+          "mean": 6.296
+        },
+        "hook_cuts_first_3s": {
+          "n": 9,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 1.333
+        },
+        "short_shot_share": {
+          "n": 9,
+          "median": 0.25,
+          "p25": 0.0,
+          "p75": 0.312,
+          "mean": 0.244
+        },
+        "white_flashes_per_min": {
+          "n": 9,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.106
+        },
+        "black_segments": {
+          "n": 9,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 3.0,
+          "mean": 2.0
+        },
+        "blur_transition_share": {
+          "n": 9,
+          "median": 0.194,
+          "p25": 0.027,
+          "p75": 0.853,
+          "mean": 0.415
+        },
+        "zoom_transition_share": {
+          "n": 9,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.216,
+          "mean": 0.131
+        },
+        "shake_index": {
+          "n": 9,
+          "median": 0.098,
+          "p25": 0.035,
+          "p75": 0.168,
+          "mean": 0.165
+        },
+        "zoom_in_frac": {
+          "n": 9,
+          "median": 0.108,
+          "p25": 0.077,
+          "p75": 0.232,
+          "mean": 0.144
+        },
+        "zoom_out_frac": {
+          "n": 9,
+          "median": 0.115,
+          "p25": 0.043,
+          "p75": 0.183,
+          "mean": 0.128
+        },
+        "motion_mean": {
+          "n": 9,
+          "median": 0.364,
+          "p25": 0.276,
+          "p75": 0.613,
+          "mean": 0.487
+        },
+        "brightness": {
+          "n": 9,
+          "median": 87.49,
+          "p25": 78.35,
+          "p75": 95.98,
+          "mean": 93.302
+        },
+        "contrast_std": {
+          "n": 9,
+          "median": 50.95,
+          "p25": 45.31,
+          "p75": 54.52,
+          "mean": 48.578
+        },
+        "black_level_p2": {
+          "n": 9,
+          "median": 11.27,
+          "p25": 9.02,
+          "p75": 15.12,
+          "mean": 11.63
+        },
+        "white_level_p98": {
+          "n": 9,
+          "median": 196.8,
+          "p25": 177.73,
+          "p75": 215.59,
+          "mean": 185.438
+        },
+        "saturation": {
+          "n": 9,
+          "median": 68.17,
+          "p25": 59.22,
+          "p75": 84.07,
+          "mean": 74.833
+        },
+        "warmth_r_minus_b": {
+          "n": 9,
+          "median": 12.76,
+          "p25": 5.49,
+          "p75": 19.79,
+          "mean": 12.071
+        },
+        "tint_g": {
+          "n": 9,
+          "median": 0.61,
+          "p25": 0.23,
+          "p75": 1.99,
+          "mean": 1.273
+        },
+        "teal_shadows": {
+          "n": 9,
+          "median": -5.42,
+          "p25": -6.96,
+          "p75": -1.69,
+          "mean": -4.188
+        },
+        "orange_highlights": {
+          "n": 8,
+          "median": 3.58,
+          "p25": -5.935,
+          "p75": 19.205,
+          "mean": 7.166
+        },
+        "letterbox_frac": {
+          "n": 9,
+          "median": 0.026,
+          "p25": 0.0,
+          "p75": 0.03,
+          "mean": 0.023
+        },
+        "lufs": {
+          "n": 9,
+          "median": -14.7,
+          "p25": -17.7,
+          "p75": -10.0,
+          "mean": -14.944
+        },
+        "peak_dbfs": {
+          "n": 9,
+          "median": 1.5,
+          "p25": -2.5,
+          "p75": 3.0,
+          "mean": -0.322
+        },
+        "tempo_bpm": {
+          "n": 9,
+          "median": 123.0,
+          "p25": 117.5,
+          "p75": 129.2,
+          "mean": 123.7
+        },
+        "cut_on_beat_frac": {
+          "n": 8,
+          "median": 0.336,
+          "p25": 0.239,
+          "p75": 0.542,
+          "mean": 0.431
+        },
+        "cut_on_beat_lift": {
+          "n": 5,
+          "median": 0.012,
+          "p25": -0.011,
+          "p75": 0.027,
+          "mean": -0.009
+        },
+        "cut_on_halfbeat_lift": {
+          "n": 5,
+          "median": -0.02,
+          "p25": -0.119,
+          "p75": -0.003,
+          "mean": -0.071
+        },
+        "beats_per_shot_median": {
+          "n": 5,
+          "median": 1.86,
+          "p25": 1.08,
+          "p75": 3.1,
+          "mean": 2.242
+        },
+        "fade_out": {
+          "n": 9,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.333
+        },
+        "text_frac": {
+          "n": 9,
+          "median": 0.75,
+          "p25": 0.333,
+          "p75": 1.0,
+          "mean": 0.682
+        },
+        "text_cy_median": {
+          "n": 9,
+          "median": 0.497,
+          "p25": 0.242,
+          "p75": 0.501,
+          "mean": 0.384
+        },
+        "text_height_median": {
+          "n": 9,
+          "median": 0.059,
+          "p25": 0.04,
+          "p75": 0.068,
+          "mean": 0.094
+        },
+        "text_centered_frac": {
+          "n": 9,
+          "median": 0.789,
+          "p25": 0.0,
+          "p75": 0.893,
+          "mean": 0.578
+        },
+        "text_uppercase_frac": {
+          "n": 9,
+          "median": 0.325,
+          "p25": 0.125,
+          "p75": 0.424,
+          "mean": 0.393
+        },
+        "words_per_line": {
+          "n": 9,
+          "median": 2.0,
+          "p25": 1.0,
+          "p75": 3.0,
+          "mean": 2.0
+        },
+        "caption_like": {
+          "n": 9,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.556
+        },
+        "text_in_first_2s": {
+          "n": 9,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 0.889
+        },
+        "text_in_last_2s": {
+          "n": 9,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.556
+        },
+        "fps": {
+          "n": 9,
+          "median": 30.0,
+          "p25": 30.0,
+          "p75": 30.0,
+          "mean": 36.667
+        }
+      },
+      "orientation": {
+        "horizontal": 3,
+        "vertical": 6
+      },
+      "resolution": {
+        "1080x1920": 6,
+        "1920x1080": 3
+      },
+      "fps": {
+        "30": 7,
+        "60": 2
+      },
+      "dominant_hues": {
+        "orange": 6,
+        "red": 4,
+        "azure": 3,
+        "yellow": 3,
+        "cyan": 1,
+        "spring": 1
+      },
+      "text_position_share": {
+        "top": 0.322,
+        "middle": 0.593,
+        "bottom": 0.085
+      },
+      "speech_languages": {},
+      "exemplars": [
+        "Fuel edit.mp4",
+        "Funny and Infotainment Edit.mp4",
+        "funny edit .mp4",
+        "0528.mp4"
+      ],
+      "files": [
+        "0215.mp4",
+        "0528.mp4",
+        "0806 (1).mp4",
+        "0e7e73e25b8ce94447dbd2fc2b6e1073.mp4",
+        "Edit Again!.mp4",
+        "Fuel edit.mp4",
+        "Funny and Infotainment Edit.mp4",
+        "funny edit .mp4",
+        "IMG_3024.MOV"
+      ]
+    },
+    "other": {
+      "videos": 7,
+      "metrics": {
+        "duration": {
+          "n": 7,
+          "median": 18.367,
+          "p25": 14.572,
+          "p75": 30.388,
+          "mean": 21.357
+        },
+        "cuts_per_min": {
+          "n": 7,
+          "median": 28.7,
+          "p25": 16.65,
+          "p75": 49.85,
+          "mean": 39.729
+        },
+        "median_shot_s": {
+          "n": 7,
+          "median": 1.95,
+          "p25": 0.6,
+          "p75": 2.458,
+          "mean": 1.675
+        },
+        "asl_s": {
+          "n": 7,
+          "median": 1.958,
+          "p25": 1.199,
+          "p75": 2.717,
+          "mean": 1.932
+        },
+        "p10_shot_s": {
+          "n": 7,
+          "median": 0.384,
+          "p25": 0.18,
+          "p75": 0.584,
+          "mean": 0.621
+        },
+        "p90_shot_s": {
+          "n": 7,
+          "median": 2.91,
+          "p25": 1.657,
+          "p75": 4.447,
+          "mean": 3.252
+        },
+        "hook_cuts_first_3s": {
+          "n": 7,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 1.286
+        },
+        "short_shot_share": {
+          "n": 7,
+          "median": 0.167,
+          "p25": 0.092,
+          "p75": 0.324,
+          "mean": 0.221
+        },
+        "white_flashes_per_min": {
+          "n": 7,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.791,
+          "mean": 3.778
+        },
+        "black_segments": {
+          "n": 7,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "blur_transition_share": {
+          "n": 7,
+          "median": 0.8,
+          "p25": 0.135,
+          "p75": 0.883,
+          "mean": 0.548
+        },
+        "zoom_transition_share": {
+          "n": 7,
+          "median": 0.4,
+          "p25": 0.168,
+          "p75": 0.446,
+          "mean": 0.338
+        },
+        "shake_index": {
+          "n": 7,
+          "median": 0.077,
+          "p25": 0.028,
+          "p75": 0.137,
+          "mean": 0.09
+        },
+        "zoom_in_frac": {
+          "n": 7,
+          "median": 0.076,
+          "p25": 0.06,
+          "p75": 0.105,
+          "mean": 0.082
+        },
+        "zoom_out_frac": {
+          "n": 7,
+          "median": 0.155,
+          "p25": 0.091,
+          "p75": 0.309,
+          "mean": 0.231
+        },
+        "motion_mean": {
+          "n": 7,
+          "median": 0.659,
+          "p25": 0.409,
+          "p75": 0.682,
+          "mean": 0.565
+        },
+        "brightness": {
+          "n": 7,
+          "median": 113.03,
+          "p25": 91.18,
+          "p75": 120.245,
+          "mean": 104.54
+        },
+        "contrast_std": {
+          "n": 7,
+          "median": 53.8,
+          "p25": 47.57,
+          "p75": 65.355,
+          "mean": 55.82
+        },
+        "black_level_p2": {
+          "n": 7,
+          "median": 14.91,
+          "p25": 12.11,
+          "p75": 15.36,
+          "mean": 14.846
+        },
+        "white_level_p98": {
+          "n": 7,
+          "median": 211.49,
+          "p25": 193.085,
+          "p75": 227.685,
+          "mean": 208.26
+        },
+        "saturation": {
+          "n": 7,
+          "median": 68.08,
+          "p25": 55.59,
+          "p75": 76.575,
+          "mean": 67.414
+        },
+        "warmth_r_minus_b": {
+          "n": 7,
+          "median": 7.05,
+          "p25": -6.685,
+          "p75": 12.13,
+          "mean": 4.447
+        },
+        "tint_g": {
+          "n": 7,
+          "median": 1.7,
+          "p25": 0.375,
+          "p75": 4.485,
+          "mean": 2.446
+        },
+        "teal_shadows": {
+          "n": 7,
+          "median": -2.24,
+          "p25": -5.67,
+          "p75": 6.0,
+          "mean": -0.491
+        },
+        "orange_highlights": {
+          "n": 7,
+          "median": 7.95,
+          "p25": -4.29,
+          "p75": 15.12,
+          "mean": 5.396
+        },
+        "letterbox_frac": {
+          "n": 7,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.059
+        },
+        "lufs": {
+          "n": 7,
+          "median": -14.5,
+          "p25": -15.15,
+          "p75": -13.2,
+          "mean": -Infinity
+        },
+        "peak_dbfs": {
+          "n": 7,
+          "median": 0.5,
+          "p25": -0.65,
+          "p75": 2.9,
+          "mean": -24.529
+        },
+        "tempo_bpm": {
+          "n": 7,
+          "median": 112.3,
+          "p25": 101.4,
+          "p75": 136.4,
+          "mean": 108.6
+        },
+        "cut_on_beat_frac": {
+          "n": 6,
+          "median": 0.346,
+          "p25": 0.229,
+          "p75": 0.394,
+          "mean": 0.307
+        },
+        "cut_on_beat_lift": {
+          "n": 6,
+          "median": 0.019,
+          "p25": -0.031,
+          "p75": 0.073,
+          "mean": 0.012
+        },
+        "cut_on_halfbeat_lift": {
+          "n": 6,
+          "median": -0.069,
+          "p25": -0.163,
+          "p75": 0.041,
+          "mean": -0.075
+        },
+        "beats_per_shot_median": {
+          "n": 6,
+          "median": 3.19,
+          "p25": 1.837,
+          "p75": 4.595,
+          "mean": 3.218
+        },
+        "fade_out": {
+          "n": 7,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.429
+        },
+        "text_frac": {
+          "n": 7,
+          "median": 0.355,
+          "p25": 0.094,
+          "p75": 0.474,
+          "mean": 0.34
+        },
+        "text_cy_median": {
+          "n": 5,
+          "median": 0.512,
+          "p25": 0.394,
+          "p75": 0.557,
+          "mean": 0.503
+        },
+        "text_height_median": {
+          "n": 5,
+          "median": 0.032,
+          "p25": 0.019,
+          "p75": 0.045,
+          "mean": 0.035
+        },
+        "text_centered_frac": {
+          "n": 5,
+          "median": 0.333,
+          "p25": 0.059,
+          "p75": 0.444,
+          "mean": 0.259
+        },
+        "text_uppercase_frac": {
+          "n": 5,
+          "median": 0.517,
+          "p25": 0.387,
+          "p75": 1.0,
+          "mean": 0.638
+        },
+        "words_per_line": {
+          "n": 5,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.2
+        },
+        "caption_like": {
+          "n": 7,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.429
+        },
+        "text_in_first_2s": {
+          "n": 7,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.429
+        },
+        "text_in_last_2s": {
+          "n": 7,
+          "median": 1.0,
+          "p25": 0.0,
+          "p75": 1.0,
+          "mean": 0.571
+        },
+        "fps": {
+          "n": 7,
+          "median": 30.0,
+          "p25": 30.0,
+          "p75": 30.0,
+          "mean": 29.992
+        }
+      },
+      "orientation": {
+        "horizontal": 1,
+        "vertical": 6
+      },
+      "resolution": {
+        "2160x3840": 2,
+        "1080x1920": 2,
+        "2534x1080": 1,
+        "720x1280": 1,
+        "1080x1908": 1
+      },
+      "fps": {
+        "30": 7
+      },
+      "dominant_hues": {
+        "orange": 4,
+        "cyan": 4,
+        "yellow": 2,
+        "azure": 2,
+        "spring": 1
+      },
+      "text_position_share": {
+        "top": 0.253,
+        "middle": 0.488,
+        "bottom": 0.259
+      },
+      "speech_languages": {},
+      "exemplars": [
+        "IMG_2823.MP4",
+        "1006.mp4",
+        "Fyn Shyttt!!!.mp4",
+        "1003.mp4"
+      ],
+      "files": [
+        "0806.mp4",
+        "1003.mp4",
+        "1006.mp4",
+        "43646d1bdad3c672a83bf17ab16b568b.MP4",
+        "Fyn Shyttt!!!.mp4",
+        "IMG_0936.MOV",
+        "IMG_2823.MP4"
+      ]
+    },
+    "motion-title": {
+      "videos": 7,
+      "metrics": {
+        "duration": {
+          "n": 7,
+          "median": 39.667,
+          "p25": 15.91,
+          "p75": 71.385,
+          "mean": 42.679
+        },
+        "cuts_per_min": {
+          "n": 7,
+          "median": 14.9,
+          "p25": 4.15,
+          "p75": 33.45,
+          "mean": 20.529
+        },
+        "median_shot_s": {
+          "n": 7,
+          "median": 1.633,
+          "p25": 0.281,
+          "p75": 20.927,
+          "mean": 11.767
+        },
+        "asl_s": {
+          "n": 7,
+          "median": 3.025,
+          "p25": 1.938,
+          "p75": 20.927,
+          "mean": 12.586
+        },
+        "p10_shot_s": {
+          "n": 7,
+          "median": 0.167,
+          "p25": 0.125,
+          "p75": 4.239,
+          "mean": 2.381
+        },
+        "p90_shot_s": {
+          "n": 7,
+          "median": 7.181,
+          "p25": 4.386,
+          "p75": 38.205,
+          "mean": 23.093
+        },
+        "hook_cuts_first_3s": {
+          "n": 7,
+          "median": 1.0,
+          "p25": 0.5,
+          "p75": 1.5,
+          "mean": 1.286
+        },
+        "short_shot_share": {
+          "n": 7,
+          "median": 0.5,
+          "p25": 0.5,
+          "p75": 0.65,
+          "mean": 0.573
+        },
+        "white_flashes_per_min": {
+          "n": 7,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.447,
+          "mean": 3.609
+        },
+        "black_segments": {
+          "n": 7,
+          "median": 3.0,
+          "p25": 2.0,
+          "p75": 4.5,
+          "mean": 3.571
+        },
+        "blur_transition_share": {
+          "n": 7,
+          "median": 1.0,
+          "p25": 0.907,
+          "p75": 1.0,
+          "mean": 0.912
+        },
+        "zoom_transition_share": {
+          "n": 7,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.305,
+          "mean": 0.189
+        },
+        "shake_index": {
+          "n": 7,
+          "median": 0.004,
+          "p25": 0.0,
+          "p75": 0.029,
+          "mean": 0.016
+        },
+        "zoom_in_frac": {
+          "n": 7,
+          "median": 0.018,
+          "p25": 0.015,
+          "p75": 0.071,
+          "mean": 0.058
+        },
+        "zoom_out_frac": {
+          "n": 7,
+          "median": 0.018,
+          "p25": 0.018,
+          "p75": 0.05,
+          "mean": 0.046
+        },
+        "motion_mean": {
+          "n": 7,
+          "median": 0.115,
+          "p25": 0.039,
+          "p75": 0.335,
+          "mean": 0.313
+        },
+        "brightness": {
+          "n": 7,
+          "median": 27.43,
+          "p25": 9.39,
+          "p75": 68.58,
+          "mean": 50.139
+        },
+        "contrast_std": {
+          "n": 7,
+          "median": 17.78,
+          "p25": 11.735,
+          "p75": 39.39,
+          "mean": 25.256
+        },
+        "black_level_p2": {
+          "n": 7,
+          "median": 2.51,
+          "p25": 0.185,
+          "p75": 17.455,
+          "mean": 8.081
+        },
+        "white_level_p98": {
+          "n": 7,
+          "median": 105.25,
+          "p25": 42.585,
+          "p75": 161.245,
+          "mean": 107.93
+        },
+        "saturation": {
+          "n": 7,
+          "median": 37.62,
+          "p25": 13.93,
+          "p75": 131.68,
+          "mean": 80.831
+        },
+        "warmth_r_minus_b": {
+          "n": 7,
+          "median": 1.64,
+          "p25": 1.55,
+          "p75": 13.52,
+          "mean": 20.611
+        },
+        "tint_g": {
+          "n": 7,
+          "median": -0.4,
+          "p25": -0.725,
+          "p75": 1.555,
+          "mean": -5.469
+        },
+        "teal_shadows": {
+          "n": 7,
+          "median": -1.73,
+          "p25": -10.74,
+          "p75": -1.185,
+          "mean": -16.386
+        },
+        "orange_highlights": {
+          "n": 7,
+          "median": 16.87,
+          "p25": 7.59,
+          "p75": 69.82,
+          "mean": 52.029
+        },
+        "letterbox_frac": {
+          "n": 7,
+          "median": 0.011,
+          "p25": 0.004,
+          "p75": 0.037,
+          "mean": 0.043
+        },
+        "lufs": {
+          "n": 7,
+          "median": -14.4,
+          "p25": -16.45,
+          "p75": -12.65,
+          "mean": -Infinity
+        },
+        "peak_dbfs": {
+          "n": 7,
+          "median": 0.2,
+          "p25": -0.5,
+          "p75": 2.8,
+          "mean": -24.457
+        },
+        "tempo_bpm": {
+          "n": 7,
+          "median": 129.2,
+          "p25": 92.4,
+          "p75": 132.6,
+          "mean": 103.257
+        },
+        "cut_on_beat_frac": {
+          "n": 3,
+          "median": 0.231,
+          "p25": 0.116,
+          "p75": 0.251,
+          "mean": 0.167
+        },
+        "cut_on_beat_lift": {
+          "n": 3,
+          "median": -0.104,
+          "p25": -0.164,
+          "p75": -0.02,
+          "mean": -0.088
+        },
+        "cut_on_halfbeat_lift": {
+          "n": 3,
+          "median": -0.208,
+          "p25": -0.328,
+          "p75": -0.075,
+          "mean": -0.199
+        },
+        "beats_per_shot_median": {
+          "n": 3,
+          "median": 0.37,
+          "p25": 0.32,
+          "p75": 2.495,
+          "mean": 1.753
+        },
+        "fade_out": {
+          "n": 7,
+          "median": 1.0,
+          "p25": 0.5,
+          "p75": 1.0,
+          "mean": 0.714
+        },
+        "text_frac": {
+          "n": 7,
+          "median": 0.313,
+          "p25": 0.23,
+          "p75": 0.438,
+          "mean": 0.371
+        },
+        "text_cy_median": {
+          "n": 7,
+          "median": 0.505,
+          "p25": 0.475,
+          "p75": 0.544,
+          "mean": 0.472
+        },
+        "text_height_median": {
+          "n": 7,
+          "median": 0.054,
+          "p25": 0.051,
+          "p75": 0.173,
+          "mean": 0.186
+        },
+        "text_centered_frac": {
+          "n": 7,
+          "median": 1.0,
+          "p25": 0.496,
+          "p75": 1.0,
+          "mean": 0.733
+        },
+        "text_uppercase_frac": {
+          "n": 7,
+          "median": 0.734,
+          "p25": 0.422,
+          "p75": 0.871,
+          "mean": 0.643
+        },
+        "words_per_line": {
+          "n": 7,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.5,
+          "mean": 1.429
+        },
+        "caption_like": {
+          "n": 7,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.5,
+          "mean": 0.286
+        },
+        "text_in_first_2s": {
+          "n": 7,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.5,
+          "mean": 0.286
+        },
+        "text_in_last_2s": {
+          "n": 7,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "fps": {
+          "n": 7,
+          "median": 30.0,
+          "p25": 29.985,
+          "p75": 30.0,
+          "mean": 29.135
+        }
+      },
+      "orientation": {
+        "horizontal": 4,
+        "vertical": 3
+      },
+      "resolution": {
+        "2050x1080": 2,
+        "1920x1080": 2,
+        "1918x1080": 1,
+        "1080x1920": 1,
+        "720x1280": 1
+      },
+      "fps": {
+        "30": 6,
+        "24": 1
+      },
+      "dominant_hues": {
+        "red": 5,
+        "orange": 3,
+        "cyan": 3,
+        "blue": 2,
+        "azure": 1
+      },
+      "text_position_share": {
+        "top": 0.118,
+        "middle": 0.734,
+        "bottom": 0.148
+      },
+      "speech_languages": {},
+      "exemplars": [
+        "IMG_2152.MP4",
+        "@r07qxo  - R⤓Download(2).MP4",
+        "Illdoitmyself_2 (1).mp4",
+        "audio intro for ecell.mp4"
+      ],
+      "files": [
+        "audio intro for ecell.mp4",
+        "copy_1487B23A-748F-49C9-9705-BCE9593E7C0E.mov",
+        "ec73a30a-9ae1-405b-ab78-eeb263a80f5c.mp4",
+        "Illdoitmyself_2 (1).mp4",
+        "IMG_2152.MP4",
+        "IMG_3373.MOV",
+        "@r07qxo  - R⤓Download(2).MP4"
+      ]
+    },
+    "lyric-video": {
+      "videos": 2,
+      "metrics": {
+        "duration": {
+          "n": 2,
+          "median": 44.513,
+          "p25": 40.263,
+          "p75": 48.762,
+          "mean": 44.513
+        },
+        "cuts_per_min": {
+          "n": 2,
+          "median": 23.1,
+          "p25": 16.55,
+          "p75": 29.65,
+          "mean": 23.1
+        },
+        "median_shot_s": {
+          "n": 2,
+          "median": 3.4,
+          "p25": 2.75,
+          "p75": 4.05,
+          "mean": 3.4
+        },
+        "asl_s": {
+          "n": 2,
+          "median": 3.374,
+          "p25": 2.49,
+          "p75": 4.259,
+          "mean": 3.374
+        },
+        "p10_shot_s": {
+          "n": 2,
+          "median": 0.19,
+          "p25": 0.149,
+          "p75": 0.232,
+          "mean": 0.19
+        },
+        "p90_shot_s": {
+          "n": 2,
+          "median": 6.043,
+          "p25": 4.452,
+          "p75": 7.635,
+          "mean": 6.043
+        },
+        "hook_cuts_first_3s": {
+          "n": 2,
+          "median": 0.5,
+          "p25": 0.25,
+          "p75": 0.75,
+          "mean": 0.5
+        },
+        "short_shot_share": {
+          "n": 2,
+          "median": 0.37,
+          "p25": 0.328,
+          "p75": 0.412,
+          "mean": 0.37
+        },
+        "white_flashes_per_min": {
+          "n": 2,
+          "median": 3.961,
+          "p25": 1.981,
+          "p75": 5.942,
+          "mean": 3.961
+        },
+        "black_segments": {
+          "n": 2,
+          "median": 2.5,
+          "p25": 2.25,
+          "p75": 2.75,
+          "mean": 2.5
+        },
+        "blur_transition_share": {
+          "n": 2,
+          "median": 0.714,
+          "p25": 0.654,
+          "p75": 0.773,
+          "mean": 0.714
+        },
+        "zoom_transition_share": {
+          "n": 2,
+          "median": 0.193,
+          "p25": 0.18,
+          "p75": 0.206,
+          "mean": 0.193
+        },
+        "shake_index": {
+          "n": 2,
+          "median": 0.025,
+          "p25": 0.021,
+          "p75": 0.029,
+          "mean": 0.025
+        },
+        "zoom_in_frac": {
+          "n": 2,
+          "median": 0.071,
+          "p25": 0.058,
+          "p75": 0.083,
+          "mean": 0.071
+        },
+        "zoom_out_frac": {
+          "n": 2,
+          "median": 0.044,
+          "p25": 0.037,
+          "p75": 0.051,
+          "mean": 0.044
+        },
+        "motion_mean": {
+          "n": 2,
+          "median": 0.259,
+          "p25": 0.254,
+          "p75": 0.263,
+          "mean": 0.259
+        },
+        "brightness": {
+          "n": 2,
+          "median": 112.955,
+          "p25": 112.012,
+          "p75": 113.898,
+          "mean": 112.955
+        },
+        "contrast_std": {
+          "n": 2,
+          "median": 55.54,
+          "p25": 54.89,
+          "p75": 56.19,
+          "mean": 55.54
+        },
+        "black_level_p2": {
+          "n": 2,
+          "median": 15.875,
+          "p25": 14.633,
+          "p75": 17.117,
+          "mean": 15.875
+        },
+        "white_level_p98": {
+          "n": 2,
+          "median": 223.73,
+          "p25": 219.34,
+          "p75": 228.12,
+          "mean": 223.73
+        },
+        "saturation": {
+          "n": 2,
+          "median": 77.13,
+          "p25": 70.435,
+          "p75": 83.825,
+          "mean": 77.13
+        },
+        "warmth_r_minus_b": {
+          "n": 2,
+          "median": -2.265,
+          "p25": -15.303,
+          "p75": 10.772,
+          "mean": -2.265
+        },
+        "tint_g": {
+          "n": 2,
+          "median": 0.6,
+          "p25": 0.115,
+          "p75": 1.085,
+          "mean": 0.6
+        },
+        "teal_shadows": {
+          "n": 2,
+          "median": 3.52,
+          "p25": -2.315,
+          "p75": 9.355,
+          "mean": 3.52
+        },
+        "orange_highlights": {
+          "n": 2,
+          "median": -6.595,
+          "p25": -21.852,
+          "p75": 8.663,
+          "mean": -6.595
+        },
+        "letterbox_frac": {
+          "n": 2,
+          "median": 0.025,
+          "p25": 0.013,
+          "p75": 0.038,
+          "mean": 0.025
+        },
+        "lufs": {
+          "n": 2,
+          "median": -9.8,
+          "p25": -10.0,
+          "p75": -9.6,
+          "mean": -9.8
+        },
+        "peak_dbfs": {
+          "n": 2,
+          "median": 3.0,
+          "p25": 2.9,
+          "p75": 3.1,
+          "mean": 3.0
+        },
+        "tempo_bpm": {
+          "n": 2,
+          "median": 101.7,
+          "p25": 98.7,
+          "p75": 104.7,
+          "mean": 101.7
+        },
+        "cut_on_beat_frac": {
+          "n": 2,
+          "median": 0.164,
+          "p25": 0.163,
+          "p75": 0.166,
+          "mean": 0.164
+        },
+        "cut_on_beat_lift": {
+          "n": 2,
+          "median": -0.073,
+          "p25": -0.078,
+          "p75": -0.068,
+          "mean": -0.073
+        },
+        "cut_on_halfbeat_lift": {
+          "n": 2,
+          "median": -0.114,
+          "p25": -0.142,
+          "p75": -0.087,
+          "mean": -0.114
+        },
+        "beats_per_shot_median": {
+          "n": 2,
+          "median": 5.38,
+          "p25": 4.27,
+          "p75": 6.49,
+          "mean": 5.38
+        },
+        "fade_out": {
+          "n": 2,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "text_frac": {
+          "n": 2,
+          "median": 0.972,
+          "p25": 0.957,
+          "p75": 0.986,
+          "mean": 0.972
+        },
+        "text_cy_median": {
+          "n": 2,
+          "median": 0.371,
+          "p25": 0.32,
+          "p75": 0.423,
+          "mean": 0.371
+        },
+        "text_height_median": {
+          "n": 2,
+          "median": 0.068,
+          "p25": 0.067,
+          "p75": 0.07,
+          "mean": 0.068
+        },
+        "text_centered_frac": {
+          "n": 2,
+          "median": 0.472,
+          "p25": 0.412,
+          "p75": 0.533,
+          "mean": 0.472
+        },
+        "text_uppercase_frac": {
+          "n": 2,
+          "median": 0.245,
+          "p25": 0.194,
+          "p75": 0.297,
+          "mean": 0.245
+        },
+        "words_per_line": {
+          "n": 2,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "caption_like": {
+          "n": 2,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "text_in_first_2s": {
+          "n": 2,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "text_in_last_2s": {
+          "n": 2,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "fps": {
+          "n": 2,
+          "median": 40.0,
+          "p25": 35.0,
+          "p75": 45.0,
+          "mean": 40.0
+        }
+      },
+      "orientation": {
+        "vertical": 2
+      },
+      "resolution": {
+        "1080x1920": 2
+      },
+      "fps": {
+        "50": 1,
+        "30": 1
+      },
+      "dominant_hues": {
+        "azure": 1,
+        "cyan": 1,
+        "orange": 1,
+        "red": 1
+      },
+      "text_position_share": {
+        "top": 0.379,
+        "middle": 0.384,
+        "bottom": 0.236
+      },
+      "speech_languages": {},
+      "exemplars": [
+        "FFAN6964.MP4",
+        "Final_out_29.mov"
+      ],
+      "files": [
+        "FFAN6964.MP4",
+        "Final_out_29.mov"
+      ]
+    },
+    "talking-reel": {
+      "videos": 1,
+      "metrics": {
+        "duration": {
+          "n": 1,
+          "median": 24.474,
+          "p25": 24.474,
+          "p75": 24.474,
+          "mean": 24.474
+        },
+        "cuts_per_min": {
+          "n": 1,
+          "median": 22.1,
+          "p25": 22.1,
+          "p75": 22.1,
+          "mean": 22.1
+        },
+        "median_shot_s": {
+          "n": 1,
+          "median": 2.283,
+          "p25": 2.283,
+          "p75": 2.283,
+          "mean": 2.283
+        },
+        "asl_s": {
+          "n": 1,
+          "median": 2.447,
+          "p25": 2.447,
+          "p75": 2.447,
+          "mean": 2.447
+        },
+        "p10_shot_s": {
+          "n": 1,
+          "median": 0.68,
+          "p25": 0.68,
+          "p75": 0.68,
+          "mean": 0.68
+        },
+        "p90_shot_s": {
+          "n": 1,
+          "median": 4.193,
+          "p25": 4.193,
+          "p75": 4.193,
+          "mean": 4.193
+        },
+        "hook_cuts_first_3s": {
+          "n": 1,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.0
+        },
+        "short_shot_share": {
+          "n": 1,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.0
+        },
+        "white_flashes_per_min": {
+          "n": 1,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.0
+        },
+        "black_segments": {
+          "n": 1,
+          "median": 2.0,
+          "p25": 2.0,
+          "p75": 2.0,
+          "mean": 2.0
+        },
+        "blur_transition_share": {
+          "n": 1,
+          "median": 0.222,
+          "p25": 0.222,
+          "p75": 0.222,
+          "mean": 0.222
+        },
+        "zoom_transition_share": {
+          "n": 1,
+          "median": 0.111,
+          "p25": 0.111,
+          "p75": 0.111,
+          "mean": 0.111
+        },
+        "shake_index": {
+          "n": 1,
+          "median": 0.026,
+          "p25": 0.026,
+          "p75": 0.026,
+          "mean": 0.026
+        },
+        "zoom_in_frac": {
+          "n": 1,
+          "median": 0.181,
+          "p25": 0.181,
+          "p75": 0.181,
+          "mean": 0.181
+        },
+        "zoom_out_frac": {
+          "n": 1,
+          "median": 0.054,
+          "p25": 0.054,
+          "p75": 0.054,
+          "mean": 0.054
+        },
+        "motion_mean": {
+          "n": 1,
+          "median": 0.279,
+          "p25": 0.279,
+          "p75": 0.279,
+          "mean": 0.279
+        },
+        "brightness": {
+          "n": 1,
+          "median": 66.76,
+          "p25": 66.76,
+          "p75": 66.76,
+          "mean": 66.76
+        },
+        "contrast_std": {
+          "n": 1,
+          "median": 45.74,
+          "p25": 45.74,
+          "p75": 45.74,
+          "mean": 45.74
+        },
+        "black_level_p2": {
+          "n": 1,
+          "median": 6.8,
+          "p25": 6.8,
+          "p75": 6.8,
+          "mean": 6.8
+        },
+        "white_level_p98": {
+          "n": 1,
+          "median": 157.54,
+          "p25": 157.54,
+          "p75": 157.54,
+          "mean": 157.54
+        },
+        "saturation": {
+          "n": 1,
+          "median": 65.58,
+          "p25": 65.58,
+          "p75": 65.58,
+          "mean": 65.58
+        },
+        "warmth_r_minus_b": {
+          "n": 1,
+          "median": -7.45,
+          "p25": -7.45,
+          "p75": -7.45,
+          "mean": -7.45
+        },
+        "tint_g": {
+          "n": 1,
+          "median": 1.52,
+          "p25": 1.52,
+          "p75": 1.52,
+          "mean": 1.52
+        },
+        "teal_shadows": {
+          "n": 1,
+          "median": -2.88,
+          "p25": -2.88,
+          "p75": -2.88,
+          "mean": -2.88
+        },
+        "orange_highlights": {
+          "n": 1,
+          "median": -9.5,
+          "p25": -9.5,
+          "p75": -9.5,
+          "mean": -9.5
+        },
+        "letterbox_frac": {
+          "n": 1,
+          "median": 0.0,
+          "p25": 0.0,
+          "p75": 0.0,
+          "mean": 0.0
+        },
+        "lufs": {
+          "n": 1,
+          "median": -14.6,
+          "p25": -14.6,
+          "p75": -14.6,
+          "mean": -14.6
+        },
+        "peak_dbfs": {
+          "n": 1,
+          "median": 2.9,
+          "p25": 2.9,
+          "p75": 2.9,
+          "mean": 2.9
+        },
+        "tempo_bpm": {
+          "n": 1,
+          "median": 136.0,
+          "p25": 136.0,
+          "p75": 136.0,
+          "mean": 136.0
+        },
+        "cut_on_beat_frac": {
+          "n": 1,
+          "median": 0.444,
+          "p25": 0.444,
+          "p75": 0.444,
+          "mean": 0.444
+        },
+        "cut_on_beat_lift": {
+          "n": 1,
+          "median": 0.127,
+          "p25": 0.127,
+          "p75": 0.127,
+          "mean": 0.127
+        },
+        "cut_on_halfbeat_lift": {
+          "n": 1,
+          "median": 0.032,
+          "p25": 0.032,
+          "p75": 0.032,
+          "mean": 0.032
+        },
+        "beats_per_shot_median": {
+          "n": 1,
+          "median": 5.18,
+          "p25": 5.18,
+          "p75": 5.18,
+          "mean": 5.18
+        },
+        "fade_out": {
+          "n": 1,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "text_frac": {
+          "n": 1,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "text_cy_median": {
+          "n": 1,
+          "median": 0.502,
+          "p25": 0.502,
+          "p75": 0.502,
+          "mean": 0.502
+        },
+        "text_height_median": {
+          "n": 1,
+          "median": 0.04,
+          "p25": 0.04,
+          "p75": 0.04,
+          "mean": 0.04
+        },
+        "text_centered_frac": {
+          "n": 1,
+          "median": 0.946,
+          "p25": 0.946,
+          "p75": 0.946,
+          "mean": 0.946
+        },
+        "text_uppercase_frac": {
+          "n": 1,
+          "median": 0.033,
+          "p25": 0.033,
+          "p75": 0.033,
+          "mean": 0.033
+        },
+        "words_per_line": {
+          "n": 1,
+          "median": 3.0,
+          "p25": 3.0,
+          "p75": 3.0,
+          "mean": 3.0
+        },
+        "caption_like": {
+          "n": 1,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "text_in_first_2s": {
+          "n": 1,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "text_in_last_2s": {
+          "n": 1,
+          "median": 1.0,
+          "p25": 1.0,
+          "p75": 1.0,
+          "mean": 1.0
+        },
+        "fps": {
+          "n": 1,
+          "median": 30.0,
+          "p25": 30.0,
+          "p75": 30.0,
+          "mean": 30.0
+        }
+      },
+      "orientation": {
+        "vertical": 1
+      },
+      "resolution": {
+        "1080x1920": 1
+      },
+      "fps": {
+        "30": 1
+      },
+      "dominant_hues": {
+        "cyan": 1,
+        "orange": 1
+      },
+      "text_position_share": {
+        "top": 0.0,
+        "middle": 1.0,
+        "bottom": 0.0
+      },
+      "speech_languages": {},
+      "exemplars": [
+        "1207_2.mp4"
+      ],
+      "files": [
+        "1207_2.mp4"
+      ]
+    }
+  }
+}

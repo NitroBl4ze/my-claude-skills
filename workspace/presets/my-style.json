@@ -1,0 +1,144 @@
+{
+  "_about": "aditya.nsr / Studio.NSR editing style, learned from 189 reference edits (projects/style_reference). Used by scripts/style_edit.py. Each look is one genre of the user's work. Numbers in _measured are medians from the analysis; the look values are tuned to reproduce them.",
+  "channel": "aditya.nsr",
+  "brand": {"handle": "aditya.nsr", "studio": "Studio.NSR", "tagline": "Creative Cuts by ADI", "logo": "red/white NSR hexagon monogram"},
+  "default_look": "trip",
+  "approved_from": {"project": "projects/style_reference", "date": "2026-12-03", "approved_by": "pending: confirm after the first edit in this style"},
+  "trigger_phrase": "edit this in my style",
+
+  "house_rules": {
+    "always": [
+      "vertical 1080x1920, 30 fps, full-bleed",
+      "fade in from black and fade out to black (or end on a black end card)",
+      "text on screen in the first 2 seconds (title, hook or trend caption)",
+      "end on the handle or a dedication on black",
+      "warm grade: red over blue, orange highlights, slightly lifted blacks",
+      "zoom punches, whip/blur transitions and shake on the energetic moments",
+      "music fades out at the end"
+    ],
+    "never": [
+      "boxed karaoke captions on montages (captions only on talking reels)",
+      "cold/blue grades on people edits",
+      "ending on a hard cut with no fade or card"
+    ]
+  },
+
+  "looks": {
+    "trip": {
+      "_about": "cinematic-montage: travel, car, bike, nature b-roll to music (Car drift, Comp 1_2, Madurai Trip, Mumbai)",
+      "_measured": {"duration_s": 17.6, "cuts_per_min": 26, "median_shot_s": 1.4, "shake": 0.16, "warmth": 0.9, "saturation": 67},
+      "duration_s": 18,
+      "start": "fade_black", "end": "fade_black", "end_card_s": 1.6,
+      "rhythm": {"hook_s": 2.5, "hook_beats": 2, "body_beats": 2, "drop_beats": 1, "drop_bars": 2, "min_shot_s": 0.5, "max_shot_s": 3.4, "last_hold_s": 2.2},
+      "grade": {"contrast": 1.08, "saturation": 0.92, "warmth": -0.02, "teal_orange": 0.04, "matte": 0.02},
+      "fx": {"zoom_punch_prob": 0.2, "zoom_punch": 0.14, "shake_prob": 0.15, "whip_prob": 0.25, "whip_angle": 90,
+             "ramp_prob": 0.3, "flash_on_drop": false, "burn_on_drop": true, "burn_prob": 0.0, "burn_strength": 0.6, "vignette": 0.15},
+      "text": {
+        "title": {"font": "Great Vibes", "size": 210, "colour": "FFFFFF", "shadow": 5, "back_colour": "000000", "back_alpha": "70", "bold": false,
+                  "uppercase": false, "y": 0.40, "anim": "fade", "dur": 2.4, "spacing": 0},
+        "subtitle": {"font": "Montserrat", "size": 46, "colour": "FFFFFF", "shadow": 2, "y": 0.47, "uppercase": false, "spacing": 1},
+        "end": {"font": "UnifrakturMaguntia", "size": 108, "colour": "E8E8FF", "glow": "2A2AFF", "glow_size": 7, "bold": false}
+      }
+    },
+
+    "aura": {
+      "_about": "fan-edit / self 'aura' edits: hype, velocity, flashes (A Random Edit, Same editor btw set, Final Edit Motive)",
+      "_measured": {"duration_s": 14.8, "cuts_per_min": 77, "median_shot_s": 0.55, "white_flashes_per_min": 4.8, "shake": 0.16, "zoom_in_frac": 0.22},
+      "duration_s": 15,
+      "start": "fade_black", "end": "fade_black", "end_card_s": 1.8,
+      "rhythm": {"hook_s": 2.0, "hook_beats": 2, "body_beats": 1, "drop_beats": 0.5, "drop_bars": 2, "min_shot_s": 0.25, "max_shot_s": 2.0, "last_hold_s": 1.6},
+      "grade": {"contrast": 1.12, "saturation": 1.08, "warmth": 0.03, "teal_orange": 0.15, "matte": 0.0},
+      "fx": {"zoom_punch_prob": 0.45, "zoom_punch": 0.2, "shake_prob": 0.3, "shake_px": 20, "whip_prob": 0.3, "whip_angle": 90,
+             "ramp_prob": 0.35, "flash_on_drop": true, "flash_every": 6, "rgb_split_prob": 0.08, "glow": 0.18, "vignette": 0.2,
+             "gap_prob": 0.06},
+      "text": {
+        "title": {"font": "Playfair Display", "size": 96, "colour": "FFE6F0", "glow": "FF4FA3", "glow_size": 6, "bold": false,
+                  "uppercase": false, "y": 0.10, "anim": "fade", "dur": 2.0, "spacing": 4},
+        "end": {"font": "UnifrakturMaguntia", "size": 108, "colour": "E8E8FF", "glow": "2A2AFF", "glow_size": 7, "bold": false}
+      }
+    },
+
+    "event": {
+      "_about": "event-recap trailer for college clubs and events (corrected video 2, Final edit 5, DPIIT renders, Orientation, E-Cell)",
+      "_measured": {"duration_s": 38, "cuts_per_min": 53, "median_shot_s": 0.8, "saturation": 78, "orange_highlights": 15.5},
+      "duration_s": 35,
+      "start": "fade_black", "end": "fade_black", "end_card_s": 2.0, "intro_card_s": 1.8,
+      "card_bg": "ember", "card_min_s": 1.5,
+      "rhythm": {"hook_s": 3.0, "hook_beats": 2, "body_beats": 1, "drop_beats": 0.5, "drop_bars": 2, "min_shot_s": 0.3, "max_shot_s": 2.4, "last_hold_s": 2.0},
+      "grade": {"contrast": 1.08, "saturation": 1.15, "warmth": 0.06, "teal_orange": 0.1, "matte": 0.02},
+      "fx": {"zoom_punch_prob": 0.3, "zoom_punch": 0.16, "shake_prob": 0.1, "whip_prob": 0.35, "whip_angle": 90,
+             "ramp_prob": 0.15, "flash_on_drop": true, "burn_on_drop": true, "burn_prob": 0.1, "vignette": 0.15},
+      "text": {
+        "intro": {"font": "Playfair Display", "size": 60, "colour": "FFFFFF", "italic": true, "bold": false, "anim": "track", "spacing": 3},
+        "title": {"font": "Cinzel", "size": 128, "colour": "F2C46B", "glow": "FF7A1A", "glow_size": 3, "uppercase": true,
+                  "y": 0.46, "anim": "rise", "dur": 2.4, "spacing": 4},
+        "subtitle": {"font": "Cinzel", "size": 50, "colour": "FFFFFF", "uppercase": true, "y": 0.53, "spacing": 6, "bold": false},
+        "card": {"font": "Cinzel", "size": 150, "colour": "F5CF7A", "glow": "FF6A10", "glow_size": 3, "uppercase": true, "y": 0.48,
+                 "anim": "rise", "spacing": 3},
+        "end": {"font": "Cinzel", "size": 70, "colour": "F5CF7A", "glow": "FF6A10", "glow_size": 3, "uppercase": true, "spacing": 4}
+      }
+    },
+
+    "tribute": {
+      "_about": "birthday / anniversary / friendship / dedication edits (1028 series, For Janane, hAPPY bIRTHDAY dORR, 0603)",
+      "_measured": {"duration_s": 18.7, "cuts_per_min": 42, "asl_s": 1.37, "warmth": 16.7, "orange_highlights": 23.8, "black_level": 18.4},
+      "duration_s": 20,
+      "start": "fade_black", "end": "fade_black", "end_card_s": 2.2,
+      "rhythm": {"hook_s": 3.0, "hook_beats": 4, "body_beats": 2, "drop_beats": 1, "drop_bars": 2, "min_shot_s": 0.5, "max_shot_s": 3.5, "last_hold_s": 2.6},
+      "grade": {"contrast": 1.04, "saturation": 1.08, "warmth": 0.1, "teal_orange": 0.05, "matte": 0.06, "highlight_roll": 0.02},
+      "fx": {"zoom_punch_prob": 0.1, "push_in": 0.05, "shake_prob": 0.0, "whip_prob": 0.1, "burn_prob": 0.22, "burn_on_drop": true,
+             "light_leak": 0.1, "vignette": 0.3, "flash_on_drop": false, "ramp_prob": 0.0},
+      "text": {
+        "title": {"font": "Shrikhand", "size": 120, "colour": "FFF3DC", "stack": ["FF8A3D", "E0408A", "3A7BD5"], "stack_step": 5,
+                  "bold": false, "uppercase": false, "y": 0.30, "anim": "pop", "dur": 2.6},
+        "subtitle": {"font": "Shrikhand", "size": 80, "colour": "FFF3DC", "stack": ["FF8A3D", "E0408A", "3A7BD5"], "stack_step": 4,
+                     "bold": false, "y": 0.36, "anim": "pop"},
+        "lyric": {"font": "Shrikhand", "size": 84, "colour": "FFF3DC", "stack": ["FF8A3D", "E0408A", "3A7BD5"], "stack_step": 4,
+                  "bold": false, "y": 0.20, "x": 0.38, "anim": "pop"},
+        "end": {"font": "Playfair Display", "size": 78, "colour": "FFF3DC", "bold": false, "italic": false, "anim": "track", "spacing": 2}
+      }
+    },
+
+    "moody": {
+      "_about": "dark car / night b-roll: crushed, desaturated, teal shadows (Carguy_Exploring, 1201, 1204 grade tests)",
+      "_measured": {"note": "subset of cinematic-montage with crushed contrast"},
+      "duration_s": 16,
+      "start": "fade_black", "end": "fade_black", "end_card_s": 1.6,
+      "rhythm": {"hook_s": 2.5, "hook_beats": 2, "body_beats": 2, "drop_beats": 1, "drop_bars": 2, "min_shot_s": 0.4, "max_shot_s": 3.0, "last_hold_s": 2.0},
+      "grade": {"contrast": 1.16, "brightness": -0.04, "saturation": 0.82, "warmth": -0.02, "teal_orange": 0.22, "matte": 0.0},
+      "fx": {"zoom_punch_prob": 0.25, "shake_prob": 0.2, "whip_prob": 0.25, "ramp_prob": 0.3, "flash_on_drop": true, "vignette": 0.35, "grain": 6,
+             "gap_prob": 0.1},
+      "text": {
+        "title": {"font": "Bebas Neue", "size": 170, "colour": "FFFFFF", "outline_colour": "D01818", "outline": 3, "bold": false,
+                  "uppercase": true, "y": 0.42, "anim": "slam", "dur": 1.8, "spacing": 8},
+        "end": {"font": "Bebas Neue", "size": 110, "colour": "FFFFFF", "outline_colour": "D01818", "outline": 2, "bold": false, "spacing": 6}
+      }
+    },
+
+    "trend": {
+      "_about": "fast barrage under one fixed trend caption (Edit Again!, 0528 'Life w/o girlfriend>>>', 'Same editor btw')",
+      "_measured": {"cuts_per_min": "100-145", "median_shot_s": 0.4},
+      "duration_s": 12,
+      "start": "cut", "end": "fade_black", "end_card_s": 0,
+      "rhythm": {"hook_s": 0.0, "hook_beats": 1, "body_beats": 0.5, "drop_beats": 0.5, "drop_bars": 1, "min_shot_s": 0.25, "max_shot_s": 1.0, "last_hold_s": 1.2},
+      "grade": {"contrast": 1.08, "saturation": 1.1, "warmth": 0.05},
+      "fx": {"zoom_punch_prob": 0.35, "shake_prob": 0.2, "whip_prob": 0.15, "flash_on_drop": true, "gap_prob": 0.05},
+      "text": {
+        "title": {"font": "Playfair Display", "size": 74, "colour": "FFFFFF", "italic": true, "bold": false, "shadow": 3,
+                  "uppercase": false, "y": 0.22, "anim": "fade", "dur": 999, "spacing": 0}
+      }
+    }
+  },
+
+  "end_card_variants": {
+    "_note": "the handle card seen in the references, pick with --set text.end.glow=... / text.end.font=...",
+    "blue_blackletter": {"font": "UnifrakturMaguntia", "glow": "2A2AFF"},
+    "red_blackletter": {"font": "UnifrakturMaguntia", "glow": "E01818"},
+    "magenta_script": {"font": "Kaushan Script", "glow": "C020E0"},
+    "studio_nsr": {"text": "Studio.NSR\nCreative Cuts by ADI", "font": "Playfair Display", "note": "the real card uses the red/white NSR hexagon logo: ask for the logo file"}
+  },
+  "captions": {"style": "aura", "note": "talking reels only: white Montserrat Bold on a soft dark box, one teal/cyan active word, centred (Reel2_HADaily_Sub, 1207_2)"},
+  "delivery": {"platform": "instagram-reel", "resolution": "1080x1920", "fps": 30, "export_spec": "reel", "loudness": {"integrated_lufs": -14, "true_peak_dbtp": -1.0},
+               "note": "the reference exports average -13.5 LUFS with peaks above 0 dBFS (clipping); keep -14 LUFS / -1 dBTP"},
+  "history": [{"date": "2026-12-03", "change": "created from 189 reference edits", "reason": "user asked to learn their style"}]
+}

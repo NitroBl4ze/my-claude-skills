@@ -1,0 +1,278 @@
+## 1207_2.mp4  (slug 1207_2)
+1080x1920 30.0fps 24.474s | shots 10 cuts/min 22.1 median shot 2.283s p10 0.68 p90 4.193 | hook cuts(3s) 0
+flashes 0 black segs 2 (middle,end) blur-tr 2 zoom-tr 1 | shake 0.026 zoom-in 0.181 motion 0.279
+bright 66.76 contrast 45.74 black 6.8 white 157.54 sat 65.58 warm -7.45 teal-sh -2.88 orange-hi -9.5 hues ['cyan', 'orange', 'yellow'] letterbox 0.0
+audio -14.6 LUFS peak 2.9 | tempo 136.0 | cut-on-beat 0.444 (chance 0.317) half 0.667 (chance 0.635) beats/shot 5.18 fade-out True
+text 1.0 pos {'top': 0.0, 'middle': 1.0, 'bottom': 0.0} size 0.0396 upper 0.033 caption-like True
+on-screen: 0.0s Who doesn't | have problems in / 1.0s life here, tell me? But, / 3.0s even beyond that, / 4.0s if someone | really cares about us / 5.0s constantly checks on / 6.0s 25 | constantly checks on | or / 7.0s 330 | how we are doing, / 8.0s doesn't mean they are / 10.0s desperate or anything. / 12.0s LC | They | YLLJ | are just trying to fix / 13.0s something | that they never broke / 14.0s in the first place. / 16.0s far as I'm concerned, / 18.0s more beautiful | there's nothing
+
+## 43646d1bdad3c672a83bf17ab16b568b.MP4  (slug 43646d1bdad3c672a83bf17ab16b568b)
+720x1280 29.946fps 18.367s | shots 6 cuts/min 16.3 median shot 3.206s p10 0.384 p90 5.61 | hook cuts(3s) 0
+flashes 7 black segs 1 (end) blur-tr 4 zoom-tr 2 | shake 0.208 zoom-in 0.05 motion 0.843
+bright 127.11 contrast 71.87 black 15.43 white 237.64 sat 62.04 warm -21.11 teal-sh 6.79 orange-hi -30.14 hues ['cyan', 'azure', 'red'] letterbox 0.0
+audio -15.4 LUFS peak -0.6 | tempo 99.4 | cut-on-beat 0.2 (chance 0.232) half 0.2 (chance 0.464) beats/shot 5.48 fade-out False
+text 0.889 pos {'top': 0.444, 'middle': 0.556, 'bottom': 0.0} size 0.0188 upper 1.0 caption-like True
+on-screen: 1.0s @ZETXU.EDITX / 3.0s ③ZETXU.EDITX / 5.0s ENZOO. / 6.0s ENZOO-BLOL / 7.0s ZETXU.EDITX / 8.0s TEN | ③ZETXU.EDITX / 9.0s ZETXU.EDIT / 10.0s ZETXU.EDITX / 11.0s ③ZETXU.EDITX / 12.0s GZETXU.ED / 13.0s ZETXU.EDITX / 14.0s BZETXU. / 15.0s BZETXU | WUKON / 16.0s @ZETXU.EDITX
+
+## audio intro for ecell.mp4  (slug audio_intro_for_ecell)
+2050x1080 30.0fps 75.72s | shots 2 cuts/min 0.8 median shot 37.85s p10 7.65 p90 68.05 | hook cuts(3s) 1
+flashes 0 black segs 3 (start,middle,end) blur-tr 1 zoom-tr 0 | shake 0.0 zoom-in 0.018 motion 0.035
+bright 2.13 contrast 6.16 black 0.0 white 20.28 sat 11.82 warm 1.56 teal-sh -1.19 orange-hi 7.59 hues ['red', 'blue', 'rose'] letterbox 0.011
+audio -14.4 LUFS peak 2.8 | tempo 129.2 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out True
+text 0.237 pos {'top': 0.0, 'middle': 0.765, 'bottom': 0.235} size 0.0514 upper 0.743 caption-like False
+on-screen: 4.0s NS / 6.0s Creative Cu ts b A B | Stug io. NSR / 7.0s Creative Cuts by ADI | Studio.NSR / 13.0s COLUMBIAPICTURES | PRESENTS / 15.0s COLUMBIA PICTURES | PRESENTS / 19.0s 2.OENTERTAINMENT | PLAYSTATIONPRODUCTIONS/ | PRODUCTION / 21.0s 2.OENTERTAINMENT | PLAYSTATIONPRODUCTIONS | PRODUCTION / 72.0s BASED ONATRUE STORY. / 73.0s BASEDONATRUESTORY.
+
+## COKL6277.MP4  (slug COKL6277)
+1080x1920 60.0fps 18.547s | shots 21 cuts/min 64.7 median shot 1.0s p10 0.267 p90 1.033 | hook cuts(3s) 6
+flashes 0 black segs 2 (middle,end) blur-tr 3 zoom-tr 2 | shake 0.002 zoom-in 0.004 motion 0.377
+bright 87.05 contrast 45.85 black 14.37 white 175.64 sat 91.42 warm 13.34 teal-sh -7.69 orange-hi 16.86 hues ['orange', 'azure', 'red'] letterbox 0.0
+audio -8.9 LUFS peak 3.0 | tempo 123.0 | cut-on-beat 0.211 (chance 0.287) half 0.263 (chance 0.574) beats/shot 2.05 fade-out True
+text 0.421 pos {'top': 0.125, 'middle': 0.875, 'bottom': 0.0} size 0.0417 upper 0.105 caption-like True
+on-screen: 0.0s Nhy doesn't feels like home / 2.0s Why doesnt feels likehome / 5.0s FV / 7.0s 14277 / 11.0s Rebr / 12.0s ebook / 16.0s HaBingBag
+
+## ColorGraded_jerushaedit.mp4  (slug ColorGraded_jerushaedit)
+2160x3840 24.0fps 14.75s | shots 8 cuts/min 28.5 median shot 1.188s p10 0.071 p90 4.112 | hook cuts(3s) 1
+flashes 0 black segs 2 (middle,end) blur-tr 7 zoom-tr 3 | shake 0.063 zoom-in 0.281 motion 1.127
+bright 115.27 contrast 55.26 black 21.15 white 220.38 sat 76.98 warm -3.16 teal-sh 20.58 orange-hi 8.61 hues ['azure', 'lime', 'cyan'] letterbox 0.0
+audio -12.4 LUFS peak 2.7 | tempo 99.4 | cut-on-beat 0.167 (chance 0.232) half 0.167 (chance 0.464) beats/shot 2.28 fade-out True
+text 0.067 pos {'top': 0.0, 'middle': 1.0, 'bottom': 0.0} size 0.1489 upper 0.0 caption-like False
+on-screen: 14.0s @aditya, nsr | @why.sheje
+
+## Comp 1_2.mp4  (slug Comp_1_2)
+1080x1920 30.0fps 28.833s | shots 16 cuts/min 31.2 median shot 1.483s p10 1.05 p90 2.817 | hook cuts(3s) 2
+flashes 3 black segs 1 (end) blur-tr 4 zoom-tr 6 | shake 0.112 zoom-in 0.209 motion 0.619
+bright 67.07 contrast 53.29 black 15.62 white 203.35 sat 84.01 warm -4.36 teal-sh 16.28 orange-hi 38.58 hues ['cyan'] letterbox 0.0
+audio -14.9 LUFS peak -2.9 | tempo 123.0 | cut-on-beat 0.214 (chance 0.287) half 0.571 (chance 0.574) beats/shot 2.87 fade-out True
+text 0.276 pos {'top': 0.0, 'middle': 1.0, 'bottom': 0.0} size 0.0385 upper 1.0 caption-like False
+on-screen: 2.0s 84363 / 3.0s B4363 | TN61A / 8.0s TN61AB4363 / 11.0s VAMAHA / 17.0s B4363 | DTN61A / 18.0s TN61AB4363 / 21.0s YAMAHA
+
+## copy_015F5415-C1E1-4E39-A58C-65C0A3D41769.mov  (slug copy_015F5415-C1E1-4E39-A58C-65C0A3D41769)
+1080x1920 47.586fps 30.072s | shots 29 cuts/min 55.9 median shot 0.733s p10 0.7 p90 1.467 | hook cuts(3s) 0
+flashes 0 black segs 5 (start,middle,middle,middle) blur-tr 28 zoom-tr 16 | shake 0.242 zoom-in 0.19 motion 0.901
+bright 102.17 contrast 53.56 black 16.94 white 203.4 sat 77.45 warm 9.94 teal-sh -0.09 orange-hi 15.54 hues ['orange', 'cyan', 'yellow'] letterbox 0.035
+audio -10.2 LUFS peak 3.3 | tempo 80.7 | cut-on-beat 0.893 (chance 0.188) half 0.893 (chance 0.377) beats/shot 0.99 fade-out True
+text 0.267 pos {'top': 0.308, 'middle': 0.231, 'bottom': 0.462} size 0.0792 upper 0.25 caption-like False
+on-screen: 1.0s Dewind / 3.0s 2023.7 | Dewind / 4.0s 2023 | Dewind / 15.0s GF | SEGE / 16.0s HNOFEST / 23.0s @itzzaadhii | Avlo veri maaplaiku | Rip iPad / 29.0s @aditya.nsr
+
+## copy_1487B23A-748F-49C9-9705-BCE9593E7C0E.mov  (slug copy_1487B23A-748F-49C9-9705-BCE9593E7C0E)
+1920x1080 30.0fps 12.12s | shots 4 cuts/min 14.9 median shot 0.083s p10 0.043 p90 8.36 | hook cuts(3s) 2
+flashes 0 black segs 1 (start) blur-tr 3 zoom-tr 0 | shake 0.004 zoom-in 0.014 motion 0.115
+bright 165.49 contrast 50.66 black 18.22 white 222.53 sat 37.62 warm 17.32 teal-sh -17.62 orange-hi 18.97 hues ['orange', 'red', 'yellow'] letterbox 0.0
+audio -inf LUFS peak -180.0 | tempo 0.0 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out False
+text 0.5 pos {'top': 0.0, 'middle': 1.0, 'bottom': 0.0} size 0.124 upper 1.0 caption-like True
+on-screen: 6.0s AYENNAR / 7.0s #AMNNAD / 8.0s MUNNAR / 9.0s MUNINAR / 10.0s MUNCR / 11.0s 2026 | AR | MU
+
+## copy_58A1CD60-4B57-4F99-AD5B-BD115427CE89.mov  (slug copy_58A1CD60-4B57-4F99-AD5B-BD115427CE89)
+1080x1920 29.606fps 15.605s | shots 19 cuts/min 69.2 median shot 0.608s p10 0.574 p90 1.04 | hook cuts(3s) 1
+flashes 0 black segs 0 () blur-tr 18 zoom-tr 6 | shake 0.326 zoom-in 0.339 motion 1.12
+bright 128.72 contrast 54.0 black 21.88 white 211.87 sat 71.28 warm -1.47 teal-sh -8.5 orange-hi -11.67 hues ['azure', 'orange', 'red'] letterbox 0.0
+audio -7.7 LUFS peak 3.5 | tempo 103.4 | cut-on-beat 0.056 (chance 0.241) half 0.389 (chance 0.482) beats/shot 1.05 fade-out True
+text 0.188 pos {'top': 0.0, 'middle': 1.0, 'bottom': 0.0} size 0.0391 upper 0.22 caption-like False
+on-screen: 0.0s Pov: You love Trae] / 1.0s POV: You love Travelling | elass / 2.0s POV: You love Travelling
+
+## corrected video 2.mp4  (slug corrected_video_2)
+1080x1920 30.0fps 67.222s | shots 62 cuts/min 54.4 median shot 0.8s p10 0.1 p90 2.3 | hook cuts(3s) 1
+flashes 0 black segs 4 (start,middle,middle,end) blur-tr 28 zoom-tr 30 | shake 0.017 zoom-in 0.121 motion 0.298
+bright 92.79 contrast 49.87 black 14.6 white 198.71 sat 88.35 warm 23.45 teal-sh -13.75 orange-hi 46.89 hues ['red', 'orange', 'azure'] letterbox 0.009
+audio -15.0 LUFS peak 0.5 | tempo 112.3 | cut-on-beat 0.25 (chance 0.262) half 0.533 (chance 0.524) beats/shot 1.75 fade-out True
+text 0.313 pos {'top': 0.104, 'middle': 0.854, 'bottom': 0.042} size 0.0479 upper 0.434 caption-like False
+on-screen: 0.0s Joseph's Group of Institutiol | Presents / 1.0s Presents | St. Joseph's Group of Institutions / 5.0s S.CHOOLS / 6.0s 319 | SCHOOLS / 7.0s ALL OVER | TAMIL NADU / 12.0s THIRUVENKADAM | oep Mat.Hor Sea / 14.0s ABB / 15.0s Game | IF? | Incharge: | Toosha | Use your brain! | Varshini / 19.0s PROGRAM | SUMMER INTERNSHIP / 45.0s ABB / 49.0s AS:PRIZE MONEY | RS.L24.000 / 50.0s AS PRIZE MONEY | EVERYWEEK | RS.24,000 / 61.0s 30 | Vears of Excellence / 62.0s 30 | GROUP | Years of Excelience
+
+## Da Boizzz.mp4  (slug Da_Boizzz)
+1080x1920 30.0fps 38.034s | shots 29 cuts/min 44.2 median shot 1.2s p10 0.28 p90 2.0 | hook cuts(3s) 0
+flashes 1 black segs 3 (start,middle,end) blur-tr 15 zoom-tr 13 | shake 0.24 zoom-in 0.145 motion 0.656
+bright 103.98 contrast 55.16 black 14.97 white 210.98 sat 76.72 warm 5.69 teal-sh 0.33 orange-hi 7.83 hues ['orange', 'cyan', 'red'] letterbox 0.021
+audio -8.8 LUFS peak 3.9 | tempo 161.5 | cut-on-beat 0.321 (chance 0.377) half 0.75 (chance 0.754) beats/shot 3.14 fade-out True
+text 0.289 pos {'top': 0.642, 'middle': 0.358, 'bottom': 0.0} size 0.0406 upper 0.486 caption-like False
+on-screen: 1.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 2.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 3.0s (An Autonomous Institution) | 31 | BATCH-2024 | EARORIENTATI / 4.0s (An Autonomous Institution) | 31 | BATCH-2024 | EAR ORIENTAT / 5.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 6.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 7.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 9.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 11.0s (An Autonomous Institution) | (An Autonomous Institution) | 
+
+## Da Boizzz(1).mp4  (slug Da_Boizzz_1)
+1080x1920 30.0fps 38.034s | shots 29 cuts/min 44.2 median shot 1.2s p10 0.28 p90 2.0 | hook cuts(3s) 0
+flashes 1 black segs 3 (start,middle,end) blur-tr 15 zoom-tr 13 | shake 0.24 zoom-in 0.145 motion 0.656
+bright 103.98 contrast 55.16 black 14.97 white 210.98 sat 76.72 warm 5.69 teal-sh 0.33 orange-hi 7.83 hues ['orange', 'cyan', 'red'] letterbox 0.021
+audio -8.8 LUFS peak 3.9 | tempo 161.5 | cut-on-beat 0.321 (chance 0.377) half 0.75 (chance 0.754) beats/shot 3.14 fade-out True
+text 0.289 pos {'top': 0.642, 'middle': 0.358, 'bottom': 0.0} size 0.0406 upper 0.486 caption-like False
+on-screen: 1.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 2.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 3.0s (An Autonomous Institution) | 31 | BATCH-2024 | EARORIENTATI / 4.0s (An Autonomous Institution) | 31 | BATCH-2024 | EAR ORIENTAT / 5.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 6.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 7.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 9.0s (An Autonomous Institution) | (An Autonomous Institution) |  / 11.0s (An Autonomous Institution) | (An Autonomous Institution) | 
+
+## Day 1 Glimpse.mp4  (slug Day_1_Glimpse)
+1080x1920 30.0fps 46.486s | shots 34 cuts/min 42.6 median shot 0.25s p10 0.077 p90 2.757 | hook cuts(3s) 1
+flashes 2 black segs 5 (start,middle,middle,middle) blur-tr 33 zoom-tr 23 | shake 0.024 zoom-in 0.072 motion 0.371
+bright 84.11 contrast 54.4 black 8.53 white 186.48 sat 57.3 warm 8.13 teal-sh -2.07 orange-hi 14.11 hues ['azure', 'orange', 'yellow'] letterbox 0.029
+audio -12.5 LUFS peak 1.4 | tempo 117.5 | cut-on-beat 0.25 (chance 0.274) half 0.438 (chance 0.548) beats/shot 0.59 fade-out True
+text 0.543 pos {'top': 0.341, 'middle': 0.659, 'bottom': 0.0} size 0.024 upper 0.765 caption-like True
+on-screen: 0.0s Department of CSE Presents. / 2.0s Department of CsE Presents. / 4.0s Hack-O-Mania 2K24 / 5.0s Hack-O-Mania 2K24^ / 6.0s we / 7.0s NOHE / 8.0s PHONE | PLEASE | ROTATE YOUR / 12.0s House Of | ming Expertise / 14.0s CK-O-7ANIAZK24 | COMPUTER SCIENCE&ENGINEERING | GROHTH | HAC / 15.0s CK-O-ANIAZK24 | COMPUTER SCIENCE&ENGINEERING | GROWTH | HACK / 16.0s HACK-O / 17.0s COMPUTERSCIENCE&EN | DA | DEPARTMENTO | E: | HACK-0 | HACK-O / 18.0s 10:02 | COMPUTERSCIENCE&EN | DA | DEPARTMENTO | E: | HACK-0  / 19.0s A Part of Inter | DA | DEPARTMENT | E: | HACK-0 | HACK-O- | 
+
+## director rocked whole social media shocked.mp4  (slug director_rocked_whole_social_media_shocked)
+1080x1920 30.0fps 18.135s | shots 3 cuts/min 6.6 median shot 6.067s p10 1.8 p90 10.28 | hook cuts(3s) 0
+flashes 0 black segs 1 (middle) blur-tr 2 zoom-tr 0 | shake 0.039 zoom-in 0.011 motion 0.241
+bright 90.66 contrast 55.69 black 13.12 white 218.4 sat 79.39 warm 20.16 teal-sh -21.42 orange-hi 15.35 hues ['red', 'orange', 'blue'] letterbox 0.0
+audio -16.8 LUFS peak 0.9 | tempo 117.5 | cut-on-beat 0.5 (chance 0.274) half 0.5 (chance 0.548) beats/shot None fade-out False
+text 1.0 pos {'top': 0.0, 'middle': 0.721, 'bottom': 0.279} size 0.024 upper 0.648 caption-like True
+on-screen: 0.0s Celebrations | JOSEPH'S | JOSEPHS | Jcinus forthe | OLLEGE O / 1.0s Celebrations | JOSEPH' | JOSEPH'S | Join usforthe | OLLEGE O / 2.0s Celebrations | JOSEPH'S | JOSEPH'S | Jein usforthe | OLLEGE  / 3.0s Celebrations | JOSEPH'S | Jeinusfor the | OLLEGE OF ENG | RO / 4.0s Baomo | Celebrations | JOSEPH'S | Jeinusforthe | OLLEGE OF E / 5.0s Celebrations | JOSEPH'S | Joinus forthe | OLLEGE OF ENGI | O / 6.0s Celebrations | JOSEPH'S | JOSEPH'S | Ncinusforthe | OLLEGE O / 7.0s Celebrations | GROUP OF INSTITUTIONS | JOSEPHLS | Joinusfort / 8.0s Celebrations | JOSEPH'S | JOSEPHS | Join us forthe | OLLEGE  / 9.0s Celebrations | JOSEPH'S | Jcinusforthe | OLLEGE OF ENG | ROU / 10.0s Celebrations | DLLEGE OF ENGI | JOSEPH'S | JOSEPH'S | St.JOS / 11.0s Celcbral | EPHK | ISTIUTIONS | LLEGE | SEPH'S | na | usforth / 12.0s Celebrations | EPH'S | EPHS | LLEGE OF ENGIN | STITUTIONS |  / 13.0s Celebrations | H'S | LEGE OE ENGIN | TIONS | nam | rthe
+
+## DPIIT_Render_1.mp4  (slug DPIIT_Render_1)
+1080x1920 30.0fps 52.152s | shots 19 cuts/min 20.7 median shot 1.667s p10 0.093 p90 5.773 | hook cuts(3s) 2
+flashes 0 black segs 7 (start,middle,middle,middle) blur-tr 16 zoom-tr 5 | shake 0.061 zoom-in 0.053 motion 0.288
+bright 60.55 contrast 37.69 black 11.01 white 147.69 sat 78.49 warm -8.63 teal-sh 10.36 orange-hi -3.16 hues ['azure', 'orange', 'red'] letterbox 0.006
+audio -10.3 LUFS peak 2.6 | tempo 143.6 | cut-on-beat 0.438 (chance 0.335) half 0.75 (chance 0.67) beats/shot 3.99 fade-out True
+text 0.673 pos {'top': 0.195, 'middle': 0.78, 'bottom': 0.025} size 0.0339 upper 0.5 caption-like True
+on-screen: 1.0s St. Joseph's College of Engineering | presents / 4.0s Accociarionvitp | Strtupi / 5.0s In Association with / 6.0s In Association with | StArtupTN / 9.0s PIT- TN Globa | Startup Event / 10.0s DPIIT- TN Global | Startup Event / 14.0s 2025 | Honble Chief Minster | STARTUP | SUMMIT | StArtupTI | / 15.0s 2025 | @TheStartupTN | Enroll Yourself | Governmentof Tamil  / 17.0s FOR | GROWTI | INNOVATION / 18.0s FOR | GROWT | INNOVATION / 21.0s E-CELL | SUCCESS / 22.0s SUCCESS | StertupTN / 23.0s April25,2025 | Head,Periyar SocialJustice | Manick | Startup / 24.0s E-CEL | OSIArtupTN | TECHENNAI
+
+## DPIIT_Render_2.mp4  (slug DPIIT_Render_2)
+1080x1920 30.0fps 88.538s | shots 23 cuts/min 14.9 median shot 3.467s p10 0.1 p90 9.78 | hook cuts(3s) 2
+flashes 0 black segs 8 (start,middle,middle,middle) blur-tr 20 zoom-tr 7 | shake 0.019 zoom-in 0.046 motion 0.216
+bright 81.44 contrast 45.6 black 12.74 white 171.83 sat 78.14 warm -2.68 teal-sh 8.26 orange-hi 0.13 hues ['azure', 'red', 'orange'] letterbox 0.004
+audio -11.7 LUFS peak 2.6 | tempo 136.0 | cut-on-beat 0.45 (chance 0.317) half 0.7 (chance 0.635) beats/shot 7.86 fade-out True
+text 0.607 pos {'top': 0.116, 'middle': 0.84, 'bottom': 0.044} size 0.0323 upper 0.366 caption-like True
+on-screen: 1.0s St. Joseph's College of Engineering | presents / 4.0s Accociarionvitp | Strtupi / 5.0s In Association with / 6.0s In Association with | StArtupTN / 9.0s PIT- TN Globa | Startup Event / 10.0s DPIIT- TN Global | Startup Event / 14.0s 2025 | Honble Chief Minster | STARTUP | SUMMIT | StArtupTI | / 15.0s 2025 | @TheStartupTN | Enroll Yourself | Governmentof Tamil  / 17.0s FOR | GROWTI | INNOVATION / 18.0s FOR | GROWT | INNOVATION / 21.0s E-CELL | SUCCESS / 22.0s SUCCESS | StertupTN / 23.0s April25,2025 | Head,Periyar SocialJustice | Manick | Startup / 24.0s E-CEL | OSIArtupTN | TECHENNAI
+
+## ec73a30a-9ae1-405b-ab78-eeb263a80f5c.mp4  (slug ec73a30a-9ae1-405b-ab78-eeb263a80f5c)
+2050x1080 30.0fps 76.486s | shots 2 cuts/min 0.8 median shot 38.233s p10 7.727 p90 68.74 | hook cuts(3s) 1
+flashes 0 black segs 3 (start,middle,end) blur-tr 1 zoom-tr 0 | shake 0.0 zoom-in 0.017 motion 0.035
+bright 2.11 contrast 6.1 black 0.0 white 20.07 sat 11.7 warm 1.54 teal-sh -1.18 orange-hi 7.59 hues ['red', 'blue', 'rose'] letterbox 0.011
+audio -14.4 LUFS peak 2.8 | tempo 129.2 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out True
+text 0.224 pos {'top': 0.0, 'middle': 0.758, 'bottom': 0.242} size 0.0514 upper 0.734 caption-like False
+on-screen: 4.0s NS / 6.0s Creative Cu ts b A B | Stug io. NSR / 7.0s Creative Cuts by ADI | Studio.NSR / 13.0s COLUMBIAPICTURES | PRESENTS / 15.0s COLUMBIA PICTURES | PRESENTS / 19.0s 2.OENTERTAINMENT | PLAYSTATIONPRODUCTIONS/ | PRODUCTION / 21.0s 2.OENTERTAINMENT | PLAYSTATIONPRODUCTIONS | PRODUCTION / 73.0s BASEDONATRUESTORY.
+
+## EC742931-8353-4528-BDA1-B429D3FDC4B7.mov  (slug EC742931-8353-4528-BDA1-B429D3FDC4B7)
+1080x1920 30.0fps 14.9s | shots 26 cuts/min 100.7 median shot 0.367s p10 0.067 p90 1.533 | hook cuts(3s) 3
+flashes 2 black segs 2 (middle,end) blur-tr 3 zoom-tr 11 | shake 0.635 zoom-in 0.319 motion 0.952
+bright 100.15 contrast 54.4 black 10.0 white 203.04 sat 84.73 warm 31.33 teal-sh -13.09 orange-hi 3.59 hues ['red', 'azure', 'yellow'] letterbox 0.056
+audio -14.8 LUFS peak 3.1 | tempo 161.5 | cut-on-beat 0.28 (chance 0.377) half 0.76 (chance 0.754) beats/shot 0.99 fade-out True
+text 0.667 pos {'top': 0.077, 'middle': 0.846, 'bottom': 0.077} size 0.0469 upper 0.307 caption-like True
+on-screen: 0.0s HUIANT / 2.0s BAWAS FURNITURI | TN-19AV7616 / 6.0s Same editorbtw / 7.0s Same editor bhu / 8.0s ameed / 9.0s JANA | N91ANG6797 | Same editor btw / 10.0s Same editorbtw / 12.0s Sameeditor bt / 13.0s Same editor btw
+
+## edit.mp4  (slug edit)
+1080x1920 30.0fps 12.422s | shots 16 cuts/min 72.5 median shot 0.567s p10 0.383 p90 1.333 | hook cuts(3s) 0
+flashes 1 black segs 0 () blur-tr 8 zoom-tr 7 | shake 0.055 zoom-in 0.215 motion 0.533
+bright 116.84 contrast 57.62 black 12.78 white 217.1 sat 70.6 warm 2.73 teal-sh -1.4 orange-hi 4.85 hues ['orange', 'cyan', 'red'] letterbox 0.0
+audio -26.0 LUFS peak -7.5 | tempo 129.2 | cut-on-beat 0.267 (chance 0.301) half 0.267 (chance 0.603) beats/shot 1.22 fade-out True
+text 0.833 pos {'top': 0.135, 'middle': 0.577, 'bottom': 0.288} size 0.0396 upper 0.712 caption-like True
+on-screen: 0.0s JAWA | LET MEBE / 1.0s JAWA | LETMEBE / 2.0s JAWA | VERYCLEAR / 3.0s JAWA | TN91AHG797 / 4.0s I'lL NEVEr GIVE UP / 5.0s LASER TAG / 6.0s 西藏莫莫 / 8.0s 03 | 05 | 0? | A'SPIONEERIN | AIVENTURETACTO | AL VENTURET | / 9.0s +30 | +35 | Clain | G+1 | Victory | XP+3000 | Your rewards / 10.0s 04.04.2024 organized by IEEE Student Branch at Sathyabam | A
+
+## edit_1.mp4  (slug edit_1)
+1080x1920 30.0fps 1.137s | shots 1 cuts/min 0.0 median shot 1.133s p10 1.133 p90 1.133 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 0 zoom-tr 0 | shake 0.071 zoom-in 0.152 motion 0.507
+bright 121.4 contrast 47.46 black 29.14 white 182.88 sat 55.31 warm -6.86 teal-sh -33.07 orange-hi 10.14 hues ['cyan'] letterbox 0.0
+audio -38.8 LUFS peak -24.5 | tempo 143.6 | cut-on-beat None (chance None) half None (chance None) beats/shot None fade-out False
+text 0.0 pos None size None upper None caption-like None
+
+## Edit Again!.mp4  (slug Edit_Again)
+1080x1920 30.0fps 15.302s | shots 38 cuts/min 145.1 median shot 0.433s p10 0.237 p90 0.51 | hook cuts(3s) 6
+flashes 0 black segs 3 (middle,middle,middle) blur-tr 1 zoom-tr 8 | shake 0.274 zoom-in 0.232 motion 0.613
+bright 93.89 contrast 52.43 black 11.27 white 196.8 sat 84.07 warm 14.93 teal-sh -6.96 orange-hi 15.45 hues ['red', 'orange', 'azure'] letterbox 0.026
+audio -7.9 LUFS peak 3.0 | tempo 129.2 | cut-on-beat 0.389 (chance 0.301) half 0.583 (chance 0.603) beats/shot 0.93 fade-out False
+text 1.0 pos {'top': 0.053, 'middle': 0.947, 'bottom': 0.0} size 0.0396 upper 0.208 caption-like True
+on-screen: 0.0s Life Wlo Girlfriend>>> / 3.0s #st ylima qe | Life Wlo Girlfriend>>> | vlim / 4.0s Life w/o Girlfriend>>> / 5.0s Lifewlo Girlfriend>> | PLATFORM / 6.0s LifeWlo Girlfriend>>> / 7.0s Life W/o Girlfriend>>> / 12.0s LifeWlo Girlfriend>>> | YAMAHA / 13.0s Life W/o Girlfriend>>>
+
+## Edit corrected.mp4  (slug Edit_corrected)
+1080x1920 30.0fps 59.373s | shots 78 cuts/min 77.8 median shot 0.167s p10 0.167 p90 2.843 | hook cuts(3s) 0
+flashes 4 black segs 8 (start,middle,middle,middle) blur-tr 25 zoom-tr 7 | shake 0.063 zoom-in 0.102 motion 0.395
+bright 65.26 contrast 46.94 black 10.74 white 180.6 sat 100.8 warm 4.07 teal-sh 0.62 orange-hi 13.83 hues ['azure', 'cyan', 'orange'] letterbox 0.127
+audio -13.5 LUFS peak 2.6 | tempo 117.5 | cut-on-beat 0.338 (chance 0.274) half 0.571 (chance 0.548) beats/shot 0.33 fade-out True
+text 0.644 pos {'top': 0.306, 'middle': 0.667, 'bottom': 0.028} size 0.0474 upper 0.608 caption-like True
+on-screen: 0.0s TeFia / 1.0s 30 | St.JOEPH'S | The Final Dary / 2.0s 30 | Jhe Finul Da | St.JOPH'S / 3.0s ISSIONSOPE / 7.0s NDYEARSTUDENTS / 8.0s GINEERING | OLLEGE OF / 9.0s CGE OF L | NGINEERING / 10.0s NGINEERING / 12.0s St.JOSF / 18.0s St.Ja / 19.0s St.Jos / 20.0s Cauliflower | FIRST YFARORIFI | French Fries | Gobi Manchuri / 21.0s Cauliflower | French Fries | Gobi Manchurian | Kadhambam Ric / 24.0s (ACBSE School) | (AnAutonomous Institution) | (AnAutonomous 
+
+## edit duke 200.mp4  (slug edit_duke_200)
+1080x1920 30.0fps 16.347s | shots 11 cuts/min 36.7 median shot 0.367s p10 0.1 p90 2.6 | hook cuts(3s) 1
+flashes 1 black segs 1 (start) blur-tr 9 zoom-tr 4 | shake 0.315 zoom-in 0.107 motion 0.53
+bright 120.23 contrast 61.36 black 8.3 white 205.92 sat 62.63 warm -10.51 teal-sh 16.01 orange-hi -13.44 hues ['azure', 'cyan', 'yellow'] letterbox 0.0
+audio -7.1 LUFS peak 2.7 | tempo 107.7 | cut-on-beat 0.3 (chance 0.251) half 0.5 (chance 0.502) beats/shot 0.66 fade-out True
+text 0.562 pos {'top': 0.625, 'middle': 0.0, 'bottom': 0.375} size 0.0532 upper 0.365 caption-like True
+on-screen: 0.0s Recordingibruh | WTF areyou / 1.0s Recording bruh! | TN19AG4567 | WTF are you / 2.0s Recording.bruh! | TN19AG4567 | WTF are you / 3.0s Recording bruh! | TN19AG4567 | WTFareyou / 4.0s N19AG | Recording bruh! | WTF areyou / 5.0s Recording bruh! | TN19AG4567 | WTF are you / 6.0s EN | Recording bruh! | TN19AG4567 | WTF are you / 9.0s BANAS FURNITURE | TN·19AV7616 / 14.0s T819A7-7616
+
+## Edit for dolis who participated in aws conference .mp4  (slug Edit_for_dolis_who_participated_in_aws_conference)
+1080x1920 30.0fps 9.288s | shots 12 cuts/min 71.1 median shot 0.683s p10 0.2 p90 1.68 | hook cuts(3s) 2
+flashes 0 black segs 0 () blur-tr 10 zoom-tr 6 | shake 0.829 zoom-in 0.246 motion 1.63
+bright 88.3 contrast 53.83 black 14.8 white 210.26 sat 82.02 warm 8.03 teal-sh -4.53 orange-hi 16.38 hues ['cyan', 'azure', 'green'] letterbox 0.0
+audio -13.9 LUFS peak 1.0 | tempo 99.4 | cut-on-beat 0.364 (chance 0.232) half 0.545 (chance 0.464) beats/shot 0.83 fade-out True
+text 0.111 pos {'top': 0.0, 'middle': 0.0, 'bottom': 1.0} size 0.0938 upper 0.222 caption-like False
+on-screen: 2.0s St.Joseph's
+
+## Edit for dolis who participated in aws conference  (1)(1).mp4  (slug Edit_for_dolis_who_participated_in_aws_conference_1_1)
+1080x1920 30.0fps 9.288s | shots 12 cuts/min 71.1 median shot 0.683s p10 0.2 p90 1.68 | hook cuts(3s) 2
+flashes 0 black segs 0 () blur-tr 10 zoom-tr 6 | shake 0.829 zoom-in 0.246 motion 1.63
+bright 88.3 contrast 53.83 black 14.8 white 210.26 sat 82.02 warm 8.03 teal-sh -4.53 orange-hi 16.38 hues ['cyan', 'azure', 'green'] letterbox 0.0
+audio -13.9 LUFS peak 1.0 | tempo 99.4 | cut-on-beat 0.364 (chance 0.232) half 0.545 (chance 0.464) beats/shot 0.83 fade-out True
+text 0.111 pos {'top': 0.0, 'middle': 0.0, 'bottom': 1.0} size 0.0938 upper 0.222 caption-like False
+on-screen: 2.0s St.Joseph's
+
+## edit unfinished.mp4  (slug edit_unfinished)
+1080x1920 30.0fps 12.422s | shots 17 cuts/min 77.3 median shot 0.567s p10 0.333 p90 1.24 | hook cuts(3s) 0
+flashes 1 black segs 0 () blur-tr 8 zoom-tr 7 | shake 0.052 zoom-in 0.217 motion 0.534
+bright 116.76 contrast 57.59 black 12.77 white 216.93 sat 70.29 warm 2.89 teal-sh -1.47 orange-hi 4.88 hues ['orange', 'cyan', 'red'] letterbox 0.0
+audio -26.0 LUFS peak -7.5 | tempo 129.2 | cut-on-beat 0.25 (chance 0.301) half 0.25 (chance 0.603) beats/shot 1.22 fade-out True
+text 0.833 pos {'top': 0.137, 'middle': 0.569, 'bottom': 0.294} size 0.0375 upper 0.705 caption-like True
+on-screen: 0.0s JAWA | LET MEBE / 1.0s JAWA | LETMEBE / 2.0s JAWA | VERYCLEAR / 3.0s JAWA | TN91AHG797 / 4.0s I'lL NEVEr GIVE UP / 5.0s LASER TAG / 6.0s 西藏莫莫 / 8.0s 03 | 05 | 0? | A'SPIONEERIN | AIVENTURETACTO | AL VENTURET | / 9.0s +30 | +35 | Clain | G+1 | Victory | XP+3000 | Your rewards / 10.0s 04.04.2024 organized by IEEE Student Branch at Sathyabam | C
+
+## FFAN6964.MP4  (slug FFAN6964)
+1080x1920 50.0fps 36.014s | shots 7 cuts/min 10.0 median shot 4.7s p10 0.273 p90 9.227 | hook cuts(3s) 0
+flashes 0 black segs 2 (middle,middle) blur-tr 5 zoom-tr 1 | shake 0.032 zoom-in 0.095 motion 0.25
+bright 111.07 contrast 54.24 black 13.39 white 232.51 sat 90.52 warm -28.34 teal-sh 15.19 orange-hi -37.11 hues ['azure', 'cyan', 'orange'] letterbox 0.0
+audio -10.2 LUFS peak 3.2 | tempo 107.7 | cut-on-beat 0.167 (chance 0.251) half 0.333 (chance 0.502) beats/shot 7.6 fade-out True
+text 1.0 pos {'top': 0.221, 'middle': 0.593, 'bottom': 0.186} size 0.0708 upper 0.142 caption-like True
+on-screen: 0.0s siruga Siruga / 2.0s UnnilEnnai | siruga Siruga / 4.0s Sollaua... | Tholaithu Mozhi | UnnilEnnai | siruga Siruga / 5.0s Sollava... | Tholaithu Mozhi | UnnilEnnai | siruga Siruga / 7.0s Sollava... | Tholaithu Mozhi | UnniEnnai | siruga Siruga / 8.0s Sollal Sollum yennai | vaatum. / 9.0s la | llum yennai | tun / 10.0s Sclla | um yennai / 11.0s I n yennai | Solla / 12.0s Sollal S | nyennai | va: / 13.0s ALLAVAA. | Ranamum thaan / 14.0s ALLAVAA... | Ranamum thaan / 15.0s ALLAVAA.... | Ranamum thaan / 16.0s ALLAVAA... | Ranamum thaan
+
+## Fied out ah da thambi...hmmm.mp4  (slug Fied_out_ah_da_thambi...hmmm)
+1080x1920 30.0fps 14.884s | shots 30 cuts/min 116.9 median shot 0.333s p10 0.067 p90 0.903 | hook cuts(3s) 3
+flashes 2 black segs 2 (middle,end) blur-tr 3 zoom-tr 12 | shake 0.579 zoom-in 0.328 motion 0.999
+bright 100.94 contrast 55.03 black 10.09 white 205.37 sat 85.52 warm 31.5 teal-sh -12.84 orange-hi 3.63 hues ['red', 'azure', 'yellow'] letterbox 0.056
+audio -14.7 LUFS peak 3.0 | tempo 161.5 | cut-on-beat 0.345 (chance 0.377) half 0.759 (chance 0.754) beats/shot 0.85 fade-out True
+text 0.667 pos {'top': 0.154, 'middle': 0.769, 'bottom': 0.077} size 0.0469 upper 0.273 caption-like True
+on-screen: 0.0s HUIANT / 2.0s BAWAS FURNITURI | TN-19AV7616 / 6.0s Same editorbtw / 7.0s Same editor bhu / 8.0s Same editor btw / 9.0s Same editorbtw / 10.0s RE340640 | Same editor btw / 11.0s CFS | Same editor btw / 12.0s Same editor bhu / 13.0s ame editorbtw
+
+## Field out ah thambi.mp4  (slug Field_out_ah_thambi)
+1080x1920 30.0fps 14.884s | shots 29 cuts/min 112.9 median shot 0.333s p10 0.067 p90 1.04 | hook cuts(3s) 3
+flashes 2 black segs 1 (end) blur-tr 7 zoom-tr 11 | shake 0.693 zoom-in 0.341 motion 1.031
+bright 100.6 contrast 54.96 black 9.81 white 205.17 sat 85.88 warm 31.51 teal-sh -12.76 orange-hi 3.65 hues ['red', 'azure', 'yellow'] letterbox 0.056
+audio -14.6 LUFS peak 2.4 | tempo 161.5 | cut-on-beat 0.321 (chance 0.377) half 0.714 (chance 0.754) beats/shot 0.9 fade-out True
+text 0.267 pos {'top': 0.4, 'middle': 0.4, 'bottom': 0.2} size 0.049 upper 1.0 caption-like False
+on-screen: 0.0s HUIANT / 2.0s BAWAS FURNITURI | TN-19AV7616 / 10.0s RE340640 / 11.0s CFST
+
+## Final edit 5.mp4  (slug Final_edit_5)
+1080x1920 30.0fps 67.222s | shots 60 cuts/min 52.7 median shot 0.817s p10 0.1 p90 2.303 | hook cuts(3s) 1
+flashes 0 black segs 4 (start,middle,middle,end) blur-tr 27 zoom-tr 28 | shake 0.017 zoom-in 0.119 motion 0.286
+bright 94.35 contrast 48.09 black 17.95 white 201.06 sat 91.19 warm 26.15 teal-sh -13.7 orange-hi 51.65 hues ['red', 'orange', 'azure'] letterbox 0.009
+audio -15.0 LUFS peak 0.5 | tempo 112.3 | cut-on-beat 0.259 (chance 0.262) half 0.534 (chance 0.524) beats/shot 1.81 fade-out True
+text 0.343 pos {'top': 0.122, 'middle': 0.837, 'bottom': 0.041} size 0.0479 upper 0.425 caption-like False
+on-screen: 0.0s Joseph's Group of Institutiol | Presents / 1.0s Presents | St. Joseph's Group of Institutions / 5.0s S.CHOOLS / 6.0s 319 | SCHOOLS / 7.0s ALL OVER | TAMIL NADU / 12.0s TIRUVENKADAM | TasepMatHoSeo / 14.0s ABB / 15.0s Game | IF? | Incharge: | Toosha | Use your brain! | Varshini / 19.0s PROGRAM | SUMMER INTERNSHIP / 41.0s TIV / 43.0s A品品 / 45.0s ABB / 49.0s AS: PRIZE MONEY | R SH4.00.000 / 50.0s AS PRIZE MONEY | RS:4.00,000
+
+## Final Edit_killswitch Lullaby.mp4  (slug Final_Edit_killswitch_Lullaby)
+1080x1920 30.0fps 15.534s | shots 8 cuts/min 27.0 median shot 2.2s p10 1.56 p90 2.22 | hook cuts(3s) 1
+flashes 0 black segs 2 (start,end) blur-tr 1 zoom-tr 2 | shake 0.0 zoom-in 0.043 motion 0.191
+bright 92.85 contrast 61.57 black 4.96 white 202.09 sat 62.77 warm 13.58 teal-sh -2.56 orange-hi 25.01 hues ['orange', 'red', 'yellow'] letterbox 0.397
+audio -11.3 LUFS peak 2.5 | tempo 123.0 | cut-on-beat 0.333 (chance 0.287) half 0.667 (chance 0.574) beats/shot 4.51 fade-out False
+text 0.0 pos None size None upper None caption-like None
+
+## final edit last.mp4  (slug final_edit_last)
+1080x1920 30.0fps 24.149s | shots 43 cuts/min 104.4 median shot 0.467s p10 0.167 p90 0.933 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 13 zoom-tr 11 | shake 0.651 zoom-in 0.088 motion 1.249
+bright 99.06 contrast 55.45 black 15.09 white 208.21 sat 71.93 warm 14.92 teal-sh -7.88 orange-hi 10.44 hues ['orange', 'azure', 'cyan'] letterbox 0.0
+audio -10.6 LUFS peak 2.3 | tempo 117.5 | cut-on-beat 0.262 (chance 0.274) half 0.5 (chance 0.548) beats/shot 0.91 fade-out False
+text 0.208 pos {'top': 0.5, 'middle': 0.25, 'bottom': 0.25} size 0.0312 upper 1.0 caption-like False
+on-screen: 3.0s JENDR / 14.0s NVM·LH / 16.0s GSCIENCE FEST | MSUOSEPH | SCIENCE CAREER GUIDANCE | STELLAR / 22.0s @ADITYA.NSR
+
+## Final Edit Motive.mp4  (slug Final_Edit_Motive)
+1080x1920 30.0fps 12.422s | shots 17 cuts/min 77.3 median shot 0.533s p10 0.333 p90 1.24 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 4 zoom-tr 3 | shake 0.086 zoom-in 0.223 motion 0.56
+bright 105.99 contrast 53.24 black 11.0 white 206.36 sat 81.24 warm -1.55 teal-sh 1.83 orange-hi 2.81 hues ['cyan', 'orange', 'azure'] letterbox 0.0
+audio -26.0 LUFS peak -7.5 | tempo 129.2 | cut-on-beat 0.25 (chance 0.301) half 0.25 (chance 0.603) beats/shot 1.15 fade-out True
+text 0.917 pos {'top': 0.143, 'middle': 0.857, 'bottom': 0.0} size 0.0318 upper 1.0 caption-like True
+on-screen: 0.0s JAWA | LET MEBE / 1.0s JAWA | LETMEBE / 2.0s JAWA | VERYCLEAR / 4.0s I'LLNEVERGIVEUP / 5.0s LASER TAG / 6.0s 西藏莫莫 / 7.0s THE ONLYTRUE FAILUREISTHEFAILURE TOTRY / 8.0s THEONLYTRUEFAILUREISTHEFAILURETOTRY / 10.0s THEONLYTRUE FAILUREISTHE FAILURE TOTRY / 11.0s THEONLYTRUEFAILUREISTHEFAILURETOTRY
+
+## Final_out.mp4  (slug Final_out)
+1080x1920 30.0fps 18.622s | shots 9 cuts/min 25.8 median shot 2.033s p10 1.233 p90 2.633 | hook cuts(3s) 1
+flashes 0 black segs 0 () blur-tr 2 zoom-tr 1 | shake 0.0 zoom-in 0.019 motion 0.06
+bright 111.56 contrast 53.28 black 24.24 white 208.72 sat 63.28 warm 5.9 teal-sh 0.02 orange-hi 13.11 hues ['red', 'yellow', 'azure'] letterbox 0.0
+audio -11.0 LUFS peak 2.3 | tempo 117.5 | cut-on-beat 0.5 (chance 0.274) half 0.625 (chance 0.548) beats/shot 3.92 fade-out True
+text 0.105 pos {'top': 1.0, 'middle': 0.0, 'bottom': 0.0} size 0.0214 upper 1.0 caption-like False
+on-screen: 11.0s GAMES | RESTAURANT
+
+## final out(1).mp4  (slug final_out_1)
+1920x1080 30.0fps 9.868s | shots 16 cuts/min 91.2 median shot 0.333s p10 0.233 p90 1.45 | hook cuts(3s) 0
+flashes 0 black segs 0 () blur-tr 15 zoom-tr 6 | shake 0.425 zoom-in 0.147 motion 1.097
+bright 107.83 contrast 53.05 black 12.39 white 217.22 sat 58.53 warm 13.61 teal-sh -0.02 orange-hi 17.72 hues ['yellow', 'orange', 'azure'] letterbox 0.0
+audio -9.6 LUFS peak 2.7 | tempo 123.0 | cut-on-beat 0.267 (chance 0.287) half 0.533 (chance 0.574) beats/shot 0.65 fade-out False
+text 0.7 pos {'top': 0.0, 'middle': 0.5, 'bottom': 0.5} size 0.075 upper 1.0 caption-like False
+on-screen: 1.0s JAWA / 3.0s JAWA | NAH6797 / 4.0s EBOBBER / 6.0s JAWA
+
